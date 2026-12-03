@@ -1,0 +1,923 @@
+{
+  "gara": {
+    "oggetto": "Lavori di adeguamento sismico del complesso penitenziario della Casa circondariale di Avezzano (AQ), sulla base dell'aggiornamento della verifica di vulnerabilità sismica, in conformità alle NTC del D.M. 17/01/2018.",
+    "stazione_appaltante": "Ministero della Giustizia – Dipartimento dell'Amministrazione Penitenziaria – Direzione Generale per la gestione dei beni, dei servizi e degli interventi in materia di edilizia penitenziaria, Ufficio II – Gare e contratti (Largo Luigi Daga 2, 00164 Roma). RUP: Ing. Rita Innamorati; responsabile della fase di affidamento: dott.ssa Benedetta Capogna.",
+    "tipo_contratto": "lavori",
+    "procedura": "Procedura negoziata senza bando, su invito (disciplinare – lettera di invito), svolta interamente sul MePA. Numero gara 6348942, CPV 45223200-8.",
+    "criterio_aggiudicazione": "Minor prezzo: ribasso percentuale sull'importo a base di gara (contano fino a due decimali). Con almeno 5 offerte ammesse, esclusione automatica delle offerte anomale (metodo A, allegato II.2 al Codice).",
+    "cig": [
+      "BB67DE11DA"
+    ],
+    "cup": "J35D23000010001",
+    "importo_base": "€ 1.538.164,64 al netto di IVA, di cui € 1.479.802,05 per lavori a corpo (soggetti a ribasso) e € 58.362,59 per costi della sicurezza (non soggetti a ribasso). L'importo comprende costi della manodopera stimati in € 408.912,10 (27,63% dell'importo dei lavori).",
+    "durata": "280 giorni naturali e consecutivi dalla data del verbale di consegna dei lavori.",
+    "lotti": [],
+    "piattaforma": "MePA – Mercato elettronico della Pubblica Amministrazione (Consip), www.acquistinretepa.it. Accesso con SPID o altro mezzo eIDAS.",
+    "sopralluogo": {
+      "previsto": true,
+      "obbligatorio": false,
+      "dettagli": "Facoltativo. Da concordare con la Direzione della Casa circondariale di Avezzano, via San Francesco 8, 67051 Avezzano (AQ), tel. 0863/45021, e-mail cc.avezzano@giustizia.it, PEC prot.cc.avezzano@giustiziacert.it. La richiesta va fatta con almeno 2 giorni lavorativi di anticipo per i controlli di sicurezza sulla persona incaricata; se l'accesso viene negato si può ripetere la richiesta indicando un'altra persona. Può andare il legale rappresentante o il direttore tecnico (risultanti da visura camerale o SOA) con documento valido, oppure un delegato con delega, proprio documento e copia di quello del delegante. Un delegato non può rappresentare più concorrenti. Il disciplinare non fissa una data limite per il sopralluogo."
+    }
+  },
+  "riassunto": "Gara su invito per i lavori di adeguamento sismico del carcere di Avezzano (AQ), per € 1.538.164,64 IVA esclusa (di cui € 58.362,59 di oneri di sicurezza non ribassabili), da eseguire in 280 giorni. Possono partecipare solo le imprese invitate con attestazione SOA in OS 21 classifica IV (anche tramite RTI o avvalimento, ma in RTI l'impresa invitata deve essere la mandataria). Si vince con il massimo ribasso e, con almeno 5 offerte, le offerte anomale sono escluse in automatico. L'offerta va caricata sul MePA entro venerdì 3 luglio 2026 alle 15:00; i quesiti si chiudono già il 19 giugno 2026 alle 12:00. Il punto più delicato: entro la scadenza bisogna aver chiesto via PEC la documentazione di progetto con l'apposita istanza firmata digitalmente, altrimenti si è esclusi.",
+  "scadenze": [
+    {
+      "evento": "Invio delle lettere di invito",
+      "data": "2026-06-12",
+      "ora": "",
+      "note": "Da questa data decorrono i 3 mesi previsti per la durata del procedimento.",
+      "rif": {
+        "sezione": "Frontespizio; 1. Premesse, punto 7",
+        "pagina": 1
+      }
+    },
+    {
+      "evento": "Termine per inviare i quesiti di chiarimento",
+      "data": "2026-06-19",
+      "ora": "12:00",
+      "note": "Solo per iscritto, in italiano, tramite la sezione Comunicazioni del MePA. Solo 7 giorni dopo l'invio degli inviti.",
+      "rif": {
+        "sezione": "3.3 Chiarimenti",
+        "pagina": 5
+      }
+    },
+    {
+      "evento": "Richiesta di sopralluogo (facoltativo)",
+      "data": "",
+      "ora": "",
+      "note": "Almeno 2 giorni lavorativi prima della data desiderata, alla Direzione della Casa circondariale di Avezzano. Nessuna data limite fissata dal disciplinare.",
+      "rif": {
+        "sezione": "11. Facoltà di sopralluogo",
+        "pagina": 13
+      }
+    },
+    {
+      "evento": "Invio via PEC dell'istanza per acquisire la documentazione di progetto (obbligatoria)",
+      "data": "2026-07-03",
+      "ora": "",
+      "note": "Da inviare \"tempestivamente e comunque entro la data di scadenza\" delle offerte a ufficio2.dgrisorse.dap@giustiziacert.it. Il disciplinare non indica un orario: conviene inviarla subito, per avere il progetto in tempo utile per l'offerta. A pena di esclusione.",
+      "rif": {
+        "sezione": "3.2 Preventiva acquisizione obbligatoria del progetto",
+        "pagina": 5
+      }
+    },
+    {
+      "evento": "Termine di presentazione delle offerte sul MePA",
+      "data": "2026-07-03",
+      "ora": "15:00",
+      "note": "Termine perentorio, a pena di irricevibilità: la piattaforma non accetta offerte dopo quest'ora. Fino a quel momento l'offerta si può sostituire o ritirare; vale l'ultima inviata.",
+      "rif": {
+        "sezione": "13. Modalità di presentazione dell'offerta",
+        "pagina": 14
+      }
+    },
+    {
+      "evento": "Prima seduta: apertura della documentazione amministrativa",
+      "data": "2026-07-06",
+      "ora": "09:30",
+      "note": "Data del frontespizio. Al par. 18 il testo riporta \"6 luglio maggio 2026, alle ore 09:30\" (refuso).",
+      "rif": {
+        "sezione": "Frontespizio; 18. Svolgimento delle operazioni di gara",
+        "pagina": 1
+      }
+    },
+    {
+      "evento": "Risposta al soccorso istruttorio",
+      "data": "",
+      "ora": "",
+      "note": "7 giorni dalla richiesta della stazione appaltante. Se il termine scade inutilmente, si è esclusi.",
+      "rif": {
+        "sezione": "14. Soccorso istruttorio",
+        "pagina": 15
+      }
+    },
+    {
+      "evento": "Risposta a chiarimenti sull'offerta economica",
+      "data": "",
+      "ora": "",
+      "note": "Nel termine fissato dalla stazione appaltante, tra 5 e 10 giorni. I chiarimenti non possono modificare l'offerta.",
+      "rif": {
+        "sezione": "14. Soccorso istruttorio, comma 7",
+        "pagina": 15
+      }
+    },
+    {
+      "evento": "Sostituzione dell'impresa ausiliaria (solo in caso di avvalimento)",
+      "data": "",
+      "ora": "",
+      "note": "Entro 10 giorni dalla richiesta della stazione appaltante, se l'ausiliaria non ha i requisiti o ha cause di esclusione; il mancato rispetto comporta l'esclusione.",
+      "rif": {
+        "sezione": "8. Avvalimento",
+        "pagina": 12
+      }
+    },
+    {
+      "evento": "Comunicazione di eventuali esclusioni",
+      "data": "",
+      "ora": "",
+      "note": "Entro 5 giorni dall'adozione del provvedimento di esclusione.",
+      "rif": {
+        "sezione": "19. Verifica documentazione amministrativa",
+        "pagina": 21
+      }
+    },
+    {
+      "evento": "Apertura delle offerte economiche",
+      "data": "",
+      "ora": "",
+      "note": "Data e ora comunicate tramite piattaforma ai concorrenti ammessi.",
+      "rif": {
+        "sezione": "20. Valutazione delle offerte economiche",
+        "pagina": 21
+      }
+    },
+    {
+      "evento": "Giustificazioni in caso di offerta anormalmente bassa",
+      "data": "",
+      "ora": "",
+      "note": "Termine non superiore a 15 giorni dal ricevimento della richiesta.",
+      "rif": {
+        "sezione": "22. Verifica di anomalia delle offerte",
+        "pagina": 21
+      }
+    },
+    {
+      "evento": "Garanzia definitiva e attestazione dell'imposta di bollo (solo aggiudicatario)",
+      "data": "",
+      "ora": "",
+      "note": "Entro 15 giorni dalla richiesta, dopo l'aggiudicazione.",
+      "rif": {
+        "sezione": "23. Proposta di aggiudicazione, aggiudicazione e stipula del contratto, comma 9",
+        "pagina": 22
+      }
+    },
+    {
+      "evento": "Stipula del contratto",
+      "data": "",
+      "ora": "",
+      "note": "Entro 30 giorni dall'aggiudicazione. Non si applicano i termini dilatori (stand still). Il contratto si intende approvato se non c'è esito negativo entro 30 giorni dalla stipula.",
+      "rif": {
+        "sezione": "23. Proposta di aggiudicazione, aggiudicazione e stipula del contratto, commi 10 e 14",
+        "pagina": 22
+      }
+    },
+    {
+      "evento": "Comunicazione del conto corrente dedicato (tracciabilità)",
+      "data": "",
+      "ora": "",
+      "note": "Entro 7 giorni dall'accensione del conto o dal primo utilizzo per la commessa. Sanzione da 500 a 3.000 euro se omessa, tardiva o incompleta.",
+      "rif": {
+        "sezione": "24. Obblighi relativi alla tracciabilità dei flussi finanziari",
+        "pagina": 23
+      }
+    },
+    {
+      "evento": "Validità dell'offerta",
+      "data": "",
+      "ora": "",
+      "note": "L'offerta vincola per 180 giorni dalla scadenza del 3 luglio 2026 (secondo il nostro calcolo, fino al 30 dicembre 2026). Se la gara non è conclusa può essere chiesta una conferma; non rispondere equivale a rinunciare.",
+      "rif": {
+        "sezione": "13.1 Regole per la presentazione dell'offerta, comma 7",
+        "pagina": 15
+      }
+    },
+    {
+      "evento": "Ultimazione dei lavori",
+      "data": "",
+      "ora": "",
+      "note": "280 giorni naturali e consecutivi dal verbale di consegna dei lavori. Penale di 1 per mille al giorno per ritardo; premio di accelerazione per anticipo fino a 30 giorni.",
+      "rif": {
+        "sezione": "4.1 Durata",
+        "pagina": 6
+      }
+    },
+    {
+      "evento": "Relazione di genere e certificazione legge 68/1999 (imprese da 15 a 50 dipendenti)",
+      "data": "",
+      "ora": "",
+      "note": "Entro 6 mesi dalla conclusione del contratto, da consegnare alla stazione appaltante e trasmettere alle rappresentanze sindacali (e, per la relazione di genere, alla consigliera/al consigliere regionale di parità).",
+      "rif": {
+        "sezione": "5.1 Impegni dell'operatore economico, comma 3, lettere c) e d)",
+        "pagina": 9
+      }
+    }
+  ],
+  "requisiti": [
+    {
+      "categoria": "qualificazione_SOA",
+      "requisito": "Attestazione SOA in OS 21 – Opere strutturali speciali, classifica IV",
+      "dettaglio": "OS 21 è la categoria prevalente a qualificazione obbligatoria, pari al 100% dell'importo (€ 1.538.164,64). Non ci sono categorie scorporabili. La qualificazione vale fino alla propria classifica aumentata di un quinto; in RTI o consorzio l'aumento del quinto vale per ciascuna impresa solo se è qualificata per almeno un quinto dell'importo a base di gara.",
+      "dimostrazione": "Dati dell'attestazione SOA (categorie, classifiche, data di scadenza) dichiarati nella parte II del DGUE; verifica tramite FVOE.",
+      "rif": {
+        "sezione": "4.3 Categorie dei lavori; 7. Requisiti di ordine speciale",
+        "pagina": 7
+      }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Assenza delle cause di esclusione degli artt. 94 e 95 del Codice",
+      "dettaglio": "Requisito a pena di esclusione. Le cause dell'art. 94 escludono in automatico; quelle dell'art. 95 sono valutate in contraddittorio. Vanno dichiarati gli eventi rilevanti degli ultimi tre anni (gravi infrazioni, atti del pubblico ministero, sanzioni AGCM e altre autorità, ecc.), anche se impugnati. Ammesso il self cleaning, da indicare nel DGUE.",
+      "dimostrazione": "DGUE; verifica della stazione appaltante tramite FVOE.",
+      "rif": {
+        "sezione": "6. Requisiti di ordine generale ed altre cause di esclusione",
+        "pagina": 9
+      }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Nessun incarico a ex dipendenti pubblici in violazione del divieto di pantouflage",
+      "dettaglio": "Esclusione se l'impresa ha affidato incarichi, in violazione dell'art. 53, comma 16-ter, D.Lgs. 165/2001, a persone che negli ultimi tre anni hanno esercitato poteri autoritativi o negoziali presso l'amministrazione appaltante.",
+      "dimostrazione": "Dichiarazioni ulteriori (modello della stazione appaltante, par. 15.6).",
+      "rif": {
+        "sezione": "6.2 Altre cause di esclusione, comma 1",
+        "pagina": 10
+      }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Iscrizione alla white list antimafia della Prefettura (se si svolgono attività a rischio)",
+      "dettaglio": "Per le attività a maggior rischio di infiltrazione mafiosa (art. 1, comma 53, legge 190/2012) serve, pena l'esclusione, l'iscrizione nella white list della Prefettura della provincia in cui ha sede l'impresa. Il disciplinare non elenca quali lavorazioni dell'appalto rientrano in queste attività.",
+      "dimostrazione": "",
+      "rif": {
+        "sezione": "6.2 Altre cause di esclusione, comma 2",
+        "pagina": 10
+      }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Accettazione e rispetto del patto di integrità",
+      "dettaglio": "La mancata accettazione delle clausole del patto di integrità o il suo mancato rispetto sono causa di esclusione (art. 83-bis D.Lgs. 159/2011).",
+      "dimostrazione": "Patto di integrità sottoscritto per accettazione e caricato sul MePA (par. 15.8).",
+      "rif": {
+        "sezione": "6.2 Altre cause di esclusione, comma 3",
+        "pagina": 10
+      }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Presa visione obbligatoria della documentazione di progetto",
+      "dettaglio": "È un requisito di partecipazione: chi non richiede e non prende visione della documentazione di progetto viene escluso subito e senza deroghe. La richiesta va fatta con l'istanza conforme al modello di gara, entro la data di scadenza delle offerte.",
+      "dimostrazione": "Istanza firmata digitalmente dal legale rappresentante/procuratore, inviata via PEC a ufficio2.dgrisorse.dap@giustiziacert.it.",
+      "rif": {
+        "sezione": "3.2 Preventiva acquisizione obbligatoria del progetto",
+        "pagina": 5
+      }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Pagamento del contributo ANAC",
+      "dettaglio": "€ 165,00, a pena di esclusione, secondo la delibera ANAC n. 524 del 22 dicembre 2025. È condizione di ammissibilità dell'offerta.",
+      "dimostrazione": "Attestazione di pagamento generata dal sito ANAC, caricata sul MePA.",
+      "rif": {
+        "sezione": "12. Pagamento del contributo a favore dell'ANAC",
+        "pagina": 14
+      }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Strumenti digitali: SPID, firma digitale e domicilio digitale",
+      "dettaglio": "Servono: SPID (o altro mezzo eIDAS) per accedere alla piattaforma; certificato di firma digitale valido del legale rappresentante o di chi ha poteri di firma; domicilio digitale (PEC) presente negli indici ufficiali; un PC con connessione internet e browser adeguato.",
+      "dimostrazione": "",
+      "rif": {
+        "sezione": "2.2 Dotazioni tecniche",
+        "pagina": 4
+      }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Partecipazione in RTI solo come mandataria",
+      "dettaglio": "L'impresa invitata può partecipare da sola o in forma associata (art. 65 del Codice), ma in caso di raggruppamento temporaneo deve essere la mandataria. In RTI i requisiti si sommano tra le imprese; si possono associare imprese qualificate in altre categorie solo se i loro lavori non superano il 20% dell'importo complessivo.",
+      "dimostrazione": "Indicazione della forma di partecipazione in offerta; DGUE di ciascun componente; documenti del par. 15.4.",
+      "rif": {
+        "sezione": "5. Soggetti ammessi in forma singola e associata",
+        "pagina": 8
+      }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Applicazione del CCNL edilizia indicato dalla stazione appaltante (o equivalente)",
+      "dettaglio": "CCNL imprese edili ed affini e Cooperative (codice CNEL F012), ATECO 43.12.00. Considerati equivalenti il CCNL imprese artigiane e PMI industriali dell'edilizia (F015) e il CCNL piccole e medie industrie edili (F018), in base a dimensione o natura dell'impresa. Con un altro CCNL serve il prospetto di equivalenza delle tutele.",
+      "dimostrazione": "Dichiarazioni ulteriori (par. 15.6); eventuale prospetto dimostrativo dell'equivalenza (par. 16.1).",
+      "rif": {
+        "sezione": "4.4 Individuazione del contratto collettivo applicabile",
+        "pagina": 7
+      }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Dichiarazione di rispetto della legge 68/1999 (disabili)",
+      "dettaglio": "L'impresa deve dichiarare di aver assolto agli obblighi della legge 68/1999 sul collocamento dei disabili.",
+      "dimostrazione": "Dichiarazione dell'operatore economico (presumibilmente nel modello di dichiarazioni ulteriori: il disciplinare non indica il modulo).",
+      "rif": {
+        "sezione": "5.1 Impegni dell'operatore economico, comma 3, lett. a)",
+        "pagina": 8
+      }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Impegno al 30% di assunzioni di giovani e donne",
+      "dettaglio": "Impegno, in caso di aggiudicazione, a riservare una quota pari al 30% delle assunzioni necessarie per eseguire il contratto (o per attività connesse o strumentali) sia all'occupazione giovanile sia all'occupazione femminile.",
+      "dimostrazione": "Dichiarazione dell'operatore economico (modello dichiarazioni ulteriori – clausole sociali).",
+      "rif": {
+        "sezione": "5.1 Impegni dell'operatore economico, comma 3, lett. b)",
+        "pagina": 8
+      }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Rapporto sulla situazione del personale (imprese con più di 50 dipendenti)",
+      "dettaglio": "Chi ha più di 50 dipendenti deve trasmettere copia dell'ultimo rapporto redatto ai sensi dell'art. 46 D.Lgs. 198/2006, con attestazione di conformità a quello inviato alle RSA e alla consigliera/al consigliere regionale di parità (o di contestuale trasmissione, se non inviato nei termini).",
+      "dimostrazione": "Copia del rapporto con attestazione.",
+      "rif": {
+        "sezione": "5.1 Impegni dell'operatore economico, comma 2",
+        "pagina": 8
+      }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Impegni per imprese da 15 a 50 dipendenti",
+      "dettaglio": "Impegno a consegnare entro 6 mesi dalla conclusione del contratto: una relazione di genere sulla situazione del personale maschile e femminile; la certificazione dell'art. 17 legge 68/1999 e una relazione sugli obblighi della stessa legge e sulle eventuali sanzioni nel triennio precedente la scadenza delle offerte.",
+      "dimostrazione": "Dichiarazione di impegno in gara; relazioni dopo il contratto.",
+      "rif": {
+        "sezione": "5.1 Impegni dell'operatore economico, comma 3, lett. c) e d)",
+        "pagina": 8
+      }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Avvalimento obbligatorio per imprese in pre-concordato",
+      "dettaglio": "Tra il deposito della domanda (art. 40 Codice della crisi) e il decreto dell'art. 47 è sempre necessario l'avvalimento dei requisiti di un altro soggetto. Non serve in caso di ammissione al concordato preventivo.",
+      "dimostrazione": "Documentazione di avvalimento (par. 15.3).",
+      "rif": {
+        "sezione": "8. Avvalimento, comma 4",
+        "pagina": 12
+      }
+    }
+  ],
+  "documenti": [
+    {
+      "busta": "altro",
+      "documento": "Istanza per l'acquisizione della documentazione di progetto",
+      "descrizione": "Da inviare via PEC (non sul MePA) a ufficio2.dgrisorse.dap@giustiziacert.it, come documento informatico conforme al modello tra i \"documenti da consultare\" della gara. Tempestivamente e comunque entro la scadenza delle offerte. Senza presa visione del progetto si è esclusi.",
+      "obbligatorio": true,
+      "firma": "Firma digitale del legale rappresentante o del procuratore.",
+      "rif": {
+        "sezione": "3.2 Preventiva acquisizione obbligatoria del progetto",
+        "pagina": 5
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "DGUE – Documento di gara unico europeo",
+      "descrizione": "Sul modello della stazione appaltante, caricato nell'apposita sezione del MePA. Va indicato: tutti i soggetti dell'art. 94, comma 3; le dichiarazioni sulle cause di esclusione; gli eventi rilevanti per l'art. 95 negli ultimi tre anni; l'eventuale self cleaning; nella parte II i dati della SOA; le lavorazioni da subappaltare (categoria, descrizione e quota percentuale). Uno per ciascun componente in caso di RTI, consorzio ordinario o GEIE; per i consorzi b), c), d) uno del consorzio e uno per ciascuna consorziata esecutrice; per le reti, del soggetto con rappresentanza e delle imprese esecutrici.",
+      "obbligatorio": true,
+      "firma": "Firma digitale (preferibilmente PAdES) del legale rappresentante o di un procuratore con procura.",
+      "rif": {
+        "sezione": "15.1 Documento di gara unico europeo",
+        "pagina": 16
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione dettagliata sulle vicende rilevanti ai sensi dell'art. 95",
+      "descrizione": "In un documento separato dal DGUE, descrizione puntuale e completa di vicende, atti e fatti degli ultimi tre anni potenzialmente rilevanti (gravi infrazioni, azioni penali, sanzioni AGCM, altri comportamenti ex art. 98), anche se impugnati. Serve solo se ci sono vicende da dichiarare.",
+      "obbligatorio": false,
+      "firma": "Firma digitale del legale rappresentante o del procuratore.",
+      "rif": {
+        "sezione": "15.1 Documento di gara unico europeo, commi 6-8",
+        "pagina": 16
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dati dell'attestazione SOA (capacità economico-finanziaria e tecnico-professionale)",
+      "descrizione": "Non è un file a parte: nella parte II del DGUE si dichiarano l'attestazione SOA, le categorie e classifiche (OS 21, classifica IV) e la data di scadenza. In caso di RTI o consorzi, nel DGUE di ciascun soggetto.",
+      "obbligatorio": true,
+      "firma": "Come il DGUE.",
+      "rif": {
+        "sezione": "15.5 Documentazione per la capacità economico-finanziaria e tecnico-professionale",
+        "pagina": 18
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazioni ulteriori (modello della stazione appaltante)",
+      "descrizione": "Indica il CCNL applicato al personale, il rispetto della quota minima di subappalto a micro e PMI (o la diversa soglia motivata), le clausole sociali e l'assenza delle cause di esclusione del par. 6.2 (pantouflage, white list, patto di integrità). In RTI/consorzi si applicano le regole del DGUE (dati di ciascun partecipante, consorziata per cui si concorre).",
+      "obbligatorio": true,
+      "firma": "Firma digitale (preferibilmente PAdES) del legale rappresentante o del procuratore.",
+      "rif": {
+        "sezione": "15.6 Dichiarazioni ulteriori",
+        "pagina": 18
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Attestazione di pagamento del contributo ANAC",
+      "descrizione": "Ricevuta del versamento di € 165,00 generata dal sito ANAC. Il pagamento è a pena di esclusione.",
+      "obbligatorio": true,
+      "firma": "",
+      "rif": {
+        "sezione": "15.7 Attestazione di pagamento del contributo all'ANAC",
+        "pagina": 18
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Patto di integrità sottoscritto per accettazione",
+      "descrizione": "Patto di integrità (art. 1, comma 17, legge 190/2012) firmato per accettazione e caricato sul MePA. Non accettarlo è causa di esclusione.",
+      "obbligatorio": true,
+      "firma": "Firma digitale del concorrente singolo; per RTI/consorzi/GEIE costituiti della mandataria/capofila; per quelli non ancora costituiti di tutti i componenti; per le reti secondo i casi del par. 15.8.",
+      "rif": {
+        "sezione": "15.8 Accettazione del patto di integrità",
+        "pagina": 18
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Procura",
+      "descrizione": "Copia conforme all'originale, se i documenti (anche l'offerta economica) sono firmati da un procuratore. Non serve se i poteri del procuratore risultano espressamente dalla visura camerale.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15. Documentazione amministrativa, lett. i); 15.1, comma 15",
+        "pagina": 17
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Copia dell'ultimo rapporto sulla situazione del personale (imprese con più di 50 dipendenti)",
+      "descrizione": "Rapporto ex art. 46 D.Lgs. 198/2006 con attestazione di conformità a quello trasmesso alle RSA e alla consigliera/al consigliere regionale di parità. Il disciplinare non lo elenca tra i documenti del par. 15 né dice in quale sezione caricarlo.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "5.1 Impegni dell'operatore economico, comma 2",
+        "pagina": 8
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione sul concordato preventivo con continuità aziendale",
+      "descrizione": "Solo per imprese ammesse al concordato: estremi del provvedimento di ammissione e di quello di autorizzazione a partecipare alle gare; dichiarazione che le altre imprese del raggruppamento non sono soggette a procedure concorsuali.",
+      "obbligatorio": false,
+      "firma": "Dichiarazione sostitutiva ai sensi degli artt. 46 e 47 DPR 445/2000, con firma digitale.",
+      "rif": {
+        "sezione": "15.2 Dichiarazioni degli operatori ammessi al concordato preventivo",
+        "pagina": 17
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Relazione del professionista (concordato preventivo)",
+      "descrizione": "Solo per imprese in concordato: relazione di un professionista con i requisiti dell'art. 2, comma 1, lett. o), D.Lgs. 14/2019 che attesta la conformità al piano e la ragionevole capacità di eseguire il contratto.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.2 Dichiarazioni degli operatori ammessi al concordato preventivo, comma 2",
+        "pagina": 17
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "DGUE dell'impresa ausiliaria (avvalimento)",
+      "descrizione": "Solo in caso di avvalimento: DGUE proprio dell'ausiliaria, con i requisiti generali e quelli speciali prestati.",
+      "obbligatorio": false,
+      "firma": "Firma digitale del legale rappresentante dell'ausiliaria.",
+      "rif": {
+        "sezione": "15.3 Documentazione in caso di avvalimento; 8. Avvalimento, comma 7",
+        "pagina": 17
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione di avvalimento",
+      "descrizione": "Solo in caso di avvalimento, una per ciascuna ausiliaria. Comprende l'impegno dell'ausiliaria a mettere a disposizione le risorse per tutta la durata dell'appalto.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.3 Documentazione in caso di avvalimento",
+        "pagina": 17
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Contratto di avvalimento",
+      "descrizione": "Nativo digitale, con indicazione precisa delle risorse strumentali e umane messe a disposizione (se mancano, il contratto è nullo e non si può sanare). Deve essere stipulato prima della scadenza delle offerte: si raccomanda la marca temporale per provarne la data certa.",
+      "obbligatorio": false,
+      "firma": "Firma digitale di entrambe le parti (concorrente e ausiliaria).",
+      "rif": {
+        "sezione": "8. Avvalimento, commi 2, 8, 10 e 11",
+        "pagina": 12
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Attestazione SOA dell'impresa ausiliaria",
+      "descrizione": "Solo in caso di avvalimento, per ciascuna ausiliaria.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.3 Documentazione in caso di avvalimento",
+        "pagina": 17
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Mandato collettivo irrevocabile con rappresentanza (RTI già costituiti)",
+      "descrizione": "Copia del mandato conferito alla mandataria per atto pubblico o scrittura privata autenticata.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.4 Documentazione ulteriore per i soggetti associati, comma 1",
+        "pagina": 17
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Atto costitutivo e statuto (consorzi ordinari o GEIE già costituiti)",
+      "descrizione": "Copia, con l'indicazione del soggetto designato come capofila.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.4 Documentazione ulteriore per i soggetti associati, comma 2",
+        "pagina": 17
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione delle categorie e percentuali di lavori eseguite da ciascun componente (RTI, consorzi, GEIE, reti)",
+      "descrizione": "Indica quali categorie di lavori e quale percentuale eseguirà ciascuna impresa riunita, consorziata o aggregata in rete.",
+      "obbligatorio": false,
+      "firma": "Per le reti con soggettività giuridica è richiesta espressamente la firma digitale.",
+      "rif": {
+        "sezione": "15.4 Documentazione ulteriore per i soggetti associati",
+        "pagina": 17
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione di impegno a costituire il raggruppamento (RTI, consorzi ordinari o GEIE non ancora costituiti)",
+      "descrizione": "Indica a chi sarà conferito il mandato (che deve essere l'impresa invitata), l'impegno a conferire mandato collettivo speciale con rappresentanza in caso di aggiudicazione (art. 68 del Codice) e le categorie e percentuali eseguite da ciascuno.",
+      "obbligatorio": false,
+      "firma": "Sottoscritta da ciascun concorrente del futuro raggruppamento.",
+      "rif": {
+        "sezione": "15.4 Documentazione ulteriore per i soggetti associati, comma 3",
+        "pagina": 18
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Contratto di rete (aggregazioni di retisti)",
+      "descrizione": "Copia del contratto di rete; se la rete ha soggettività giuridica, con l'indicazione dell'organo comune che la rappresenta.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.4 Documentazione ulteriore per i soggetti associati, commi 4 e 5",
+        "pagina": 18
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione delle imprese per cui la rete concorre (rete con soggettività giuridica)",
+      "descrizione": "Indica per quali imprese retiste la rete partecipa alla gara.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.4 Documentazione ulteriore per i soggetti associati, comma 4, lett. b)",
+        "pagina": 18
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Mandato collettivo irrevocabile all'organo comune (rete senza soggettività giuridica)",
+      "descrizione": "Copia del mandato con rappresentanza conferito all'organo comune della rete.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.4 Documentazione ulteriore per i soggetti associati, comma 5, lett. b)",
+        "pagina": 18
+      }
+    },
+    {
+      "busta": "economica",
+      "documento": "Offerta economica – ribasso percentuale",
+      "descrizione": "Ribasso percentuale sull'importo a base di gara (contano fino a due decimali), inserito nella sezione dedicata del MePA. A pena di esclusione. Non sono ammesse offerte in aumento, parziali, plurime, condizionate o alternative. L'offerta economica non si può sanare con il soccorso istruttorio.",
+      "obbligatorio": true,
+      "firma": "Firma digitale del legale rappresentante o di un procuratore; per RTI/consorzi/GEIE costituiti della mandataria/capofila; per quelli non ancora costituiti di tutti i componenti; per i consorzi b), c), d) del consorzio; per le reti secondo i casi del par. 16.",
+      "rif": {
+        "sezione": "16. Offerta economica, comma 1, lett. a)",
+        "pagina": 19
+      }
+    },
+    {
+      "busta": "economica",
+      "documento": "Indicazione dei costi della manodopera e dei costi aziendali per la sicurezza",
+      "descrizione": "Stima dei propri costi della manodopera e dei costi aziendali per la salute e sicurezza sul lavoro (art. 108, comma 9, del Codice). A pena di esclusione. La stazione appaltante stima la manodopera in € 408.912,10: se indichi meno, devi poterlo giustificare (organizzazione più efficiente o sgravi) e scatta la verifica di congruità.",
+      "obbligatorio": true,
+      "firma": "Come l'offerta economica.",
+      "rif": {
+        "sezione": "16. Offerta economica, comma 1, lett. b) e comma 2",
+        "pagina": 19
+      }
+    },
+    {
+      "busta": "economica",
+      "documento": "Prospetto dimostrativo dell'equivalenza delle tutele del CCNL",
+      "descrizione": "Solo se si applica un CCNL diverso da quelli indicati al par. 4.4. Due sezioni: A – tutele economiche (retribuzione globale annua del livello di inquadramento prevalente, almeno pari a quella del CCNL di riferimento) e B – tutele normative (confronto dei 12 parametri dell'allegato I.01, scostamenti solo marginali), con i riferimenti agli articoli/tabelle dei due CCNL.",
+      "obbligatorio": false,
+      "firma": "Come l'offerta economica.",
+      "rif": {
+        "sezione": "16. Offerta economica, comma 1, lett. c); 16.1 Prospetto dimostrativo dell'equivalenza delle tutele",
+        "pagina": 20
+      }
+    }
+  ],
+  "garanzie_e_costi": [
+    {
+      "voce": "Garanzia provvisoria",
+      "importo": "Non richiesta",
+      "note": "Per partecipare non serve la garanzia provvisoria. Nota: al par. 13.1, comma 8, il disciplinare cita comunque la \"garanzia prestata in sede di gara\" in caso di proroga della validità delle offerte.",
+      "rif": {
+        "sezione": "10. Garanzia provvisoria",
+        "pagina": 13
+      }
+    },
+    {
+      "voce": "Contributo ANAC",
+      "importo": "€ 165,00",
+      "note": "A pena di esclusione, secondo la delibera ANAC n. 524 del 22 dicembre 2025 (istruzioni su https://www.anticorruzione.it/-/gestione-contributi-gara). L'attestazione va caricata sul MePA.",
+      "rif": {
+        "sezione": "12. Pagamento del contributo a favore dell'ANAC",
+        "pagina": 14
+      }
+    },
+    {
+      "voce": "Garanzia definitiva",
+      "importo": "5% dell'importo contrattuale",
+      "note": "Solo per l'aggiudicatario, entro 15 giorni dalla richiesta. Il disciplinare non indica riduzioni né altre polizze (es. assicurazioni di cantiere): verificare nel capitolato speciale d'appalto.",
+      "rif": {
+        "sezione": "23. Proposta di aggiudicazione, aggiudicazione e stipula del contratto, comma 9",
+        "pagina": 22
+      }
+    },
+    {
+      "voce": "Imposta di bollo sul contratto",
+      "importo": "Non indicato nel disciplinare: misura dovuta ai sensi dell'allegato I.4 al Codice",
+      "note": "Solo per l'aggiudicatario: attestazione del versamento entro 15 giorni dalla richiesta, insieme alla garanzia definitiva.",
+      "rif": {
+        "sezione": "23. Proposta di aggiudicazione, aggiudicazione e stipula del contratto, comma 9",
+        "pagina": 22
+      }
+    }
+  ],
+  "valutazione": {
+    "punteggio_tecnico": 0,
+    "punteggio_economico": 0,
+    "soglia_sbarramento": "",
+    "criteri": []
+  },
+  "attenzione": [
+    {
+      "livello": "esclusione",
+      "titolo": "Presa visione del progetto obbligatoria, via PEC",
+      "spiegazione": "Se non richiedi e non prendi visione della documentazione di progetto sei escluso subito, senza deroghe. Invia appena possibile l'istanza (modello tra i documenti di gara), firmata digitalmente, a ufficio2.dgrisorse.dap@giustiziacert.it: il termine ultimo è la data di scadenza delle offerte, ma senza progetto non puoi preparare il ribasso. Conserva la ricevuta PEC.",
+      "rif": {
+        "sezione": "3.2 Preventiva acquisizione obbligatoria del progetto",
+        "pagina": 5
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Scadenza offerte: 3 luglio 2026 ore 15:00, nessuna tolleranza",
+      "spiegazione": "Dopo le 15:00 il MePA non accetta l'offerta (irricevibile). Il caricamento è a rischio del concorrente: inizia con largo anticipo. Se la piattaforma non funziona, documenta il problema, scrivi via PEC a ufficio2.dgrisorse.dap@giustiziacert.it (in copia stefano.rinaudo@giustizia.it) e apri un ticket con l'assistenza.",
+      "rif": {
+        "sezione": "13. Modalità di presentazione dell'offerta; 2.1 Piattaforma telematica",
+        "pagina": 14
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "SOA OS 21 classifica IV obbligatoria",
+      "spiegazione": "Tutto l'appalto (€ 1.538.164,64) è in OS 21, categoria a qualificazione obbligatoria, classifica IV. Se non ce l'hai devi entrare in RTI (come mandataria) o usare l'avvalimento. Il mancato possesso dei requisiti non si può sanare.",
+      "rif": {
+        "sezione": "4.3 Categorie dei lavori; 7. Requisiti di ordine speciale",
+        "pagina": 7
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Contributo ANAC da pagare prima di offrire",
+      "spiegazione": "Il pagamento di € 165,00 è condizione di ammissibilità dell'offerta, a pena di esclusione. Paga prima della scadenza e carica l'attestazione generata dal sito ANAC.",
+      "rif": {
+        "sezione": "12. Pagamento del contributo a favore dell'ANAC",
+        "pagina": 14
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Offerta economica completa: ribasso più costi della manodopera e della sicurezza",
+      "spiegazione": "L'offerta deve indicare, a pena di esclusione, il ribasso percentuale e i propri costi della manodopera e della sicurezza aziendale. Gli errori dell'offerta economica non si possono correggere con il soccorso istruttorio. Le offerte in aumento sono inammissibili.",
+      "rif": {
+        "sezione": "16. Offerta economica; 14. Soccorso istruttorio",
+        "pagina": 19
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Esclusione automatica delle offerte anomale",
+      "spiegazione": "Con 5 o più offerte ammesse, i ribassi pari o superiori alla soglia di anomalia (metodo A, allegato II.2 al Codice) sono esclusi in automatico. Un ribasso troppo aggressivo può farti perdere la gara.",
+      "rif": {
+        "sezione": "21. Esclusione automatica delle offerte anomale",
+        "pagina": 21
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Patto di integrità da firmare",
+      "spiegazione": "Se non accetti il patto di integrità (o non lo rispetti) sei escluso. Firmalo per accettazione e caricalo sul MePA; in RTI non ancora costituito deve firmarlo ogni componente.",
+      "rif": {
+        "sezione": "6.2 Altre cause di esclusione; 15.8 Accettazione del patto di integrità",
+        "pagina": 10
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Soccorso istruttorio: solo 7 giorni per rispondere",
+      "spiegazione": "Le carenze dei documenti amministrativi si possono sanare, ma hai 7 giorni dalla richiesta: se il termine scade sei escluso. Le false dichiarazioni e il mancato possesso dei requisiti non sono sanabili. Controlla spesso la PEC e le comunicazioni del MePA dopo la scadenza.",
+      "rif": {
+        "sezione": "14. Soccorso istruttorio",
+        "pagina": 15
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Avvalimento: contratto con risorse indicate e data certa",
+      "spiegazione": "Il contratto di avvalimento deve essere nativo digitale, firmato digitalmente da entrambe le parti e indicare le risorse messe a disposizione: se mancano, il contratto è nullo e non si sana. Se manca il contratto, si sana solo se era stato stipulato prima della scadenza con data certa: applica la marca temporale.",
+      "rif": {
+        "sezione": "8. Avvalimento, commi 8-11",
+        "pagina": 12
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "White list antimafia per le attività a rischio",
+      "spiegazione": "Per le attività a maggior rischio di infiltrazione mafiosa (art. 1, comma 53, legge 190/2012) serve l'iscrizione alla white list della Prefettura, pena l'esclusione. Il disciplinare non dice quali lavorazioni dell'appalto rientrano: verifica la tua posizione e, se hai dubbi, chiedi un chiarimento entro il 19 giugno.",
+      "rif": {
+        "sezione": "6.2 Altre cause di esclusione, comma 2",
+        "pagina": 10
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "In RTI l'impresa invitata deve essere la mandataria",
+      "spiegazione": "Puoi partecipare in raggruppamento, ma l'impresa che ha ricevuto l'invito deve essere la capogruppo mandataria. Non puoi entrare come mandante di un'altra impresa. Partecipare in più forme (singola e in RTI, o in più RTI) può portare all'esclusione.",
+      "rif": {
+        "sezione": "5. Soggetti ammessi in forma singola e associata",
+        "pagina": 8
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Termine breve per i chiarimenti: 19 giugno 2026 ore 12:00",
+      "spiegazione": "Hai solo 7 giorni dall'invito per fare domande, e il progetto va prima richiesto via PEC. Richiedi subito la documentazione, leggila e invia i quesiti dalla sezione Comunicazioni del MePA entro il termine.",
+      "rif": {
+        "sezione": "3.3 Chiarimenti",
+        "pagina": 5
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Subappalto limitato e senza subappalto a cascata",
+      "spiegazione": "Le lavorazioni della categoria prevalente OS 21 (cioè tutto l'appalto) si possono subappaltare per meno del 50%. Il subappaltatore non può a sua volta subappaltare, per ragioni di sicurezza del carcere. Almeno il 20% delle prestazioni subappaltabili va affidato a PMI, salvo soglia diversa motivata. Per poter subappaltare devi indicare nel DGUE categorie, lavorazioni e quote percentuali.",
+      "rif": {
+        "sezione": "9. Subappalto",
+        "pagina": 13
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Costi della manodopera sotto la stima: scatta la verifica",
+      "spiegazione": "La stazione appaltante stima la manodopera in € 408.912,10 (27,63% dei lavori). Se dichiari un importo inferiore, o applichi un CCNL diverso senza presunzione di equivalenza, verrà verificata la congruità dell'offerta: avrai al massimo 15 giorni per giustificare.",
+      "rif": {
+        "sezione": "16. Offerta economica, comma 2; 22. Verifica di anomalia delle offerte",
+        "pagina": 19
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "CCNL edile obbligatorio o prospetto di equivalenza",
+      "spiegazione": "Va applicato il CCNL imprese edili (F012) o uno degli equivalenti (F015, F018). Se applichi un CCNL diverso devi presentare il prospetto di equivalenza delle tutele economiche e normative; un'offerta senza tutele equivalenti viene esclusa in sede di verifica.",
+      "rif": {
+        "sezione": "4.4 Individuazione del contratto collettivo applicabile; 16.1 Prospetto dimostrativo",
+        "pagina": 7
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Clausole sociali: 30% di assunzioni a giovani e donne",
+      "spiegazione": "Ti impegni a riservare il 30% delle assunzioni per l'appalto sia a giovani sia a donne. Con più di 50 dipendenti devi presentare il rapporto sul personale; tra 15 e 50 dipendenti devi consegnare relazioni entro 6 mesi dal contratto.",
+      "rif": {
+        "sezione": "5.1 Impegni dell'operatore economico",
+        "pagina": 8
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Penali per ritardo e tempi stretti",
+      "spiegazione": "I lavori vanno ultimati in 280 giorni dalla consegna. La penale è dell'1,00 per mille al giorno dell'importo netto contrattuale, fino al 10%. Considera che si lavora in un carcere in funzione, con detenuti e polizia penitenziaria presenti e protocolli di sicurezza per gli accessi.",
+      "rif": {
+        "sezione": "27. Penali; 4.1 Durata",
+        "pagina": 24
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Dopo l'aggiudicazione: garanzia in 15 giorni e contratto in 30",
+      "spiegazione": "L'aggiudicatario deve presentare entro 15 giorni dalla richiesta la garanzia definitiva del 5% e la prova del pagamento del bollo. Il contratto si firma entro 30 giorni dall'aggiudicazione, senza stand still. Se la firma salta per colpa tua, l'aggiudicazione può essere revocata.",
+      "rif": {
+        "sezione": "23. Proposta di aggiudicazione, aggiudicazione e stipula del contratto",
+        "pagina": 22
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Offerta vincolante per 180 giorni",
+      "spiegazione": "L'offerta resta valida 180 giorni dalla scadenza. Se ti chiedono di confermarla e non rispondi in tempo, sei considerato rinunciatario.",
+      "rif": {
+        "sezione": "13.1 Regole per la presentazione dell'offerta",
+        "pagina": 15
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Sopralluogo facoltativo ma da prenotare in anticipo",
+      "spiegazione": "Non è obbligatorio, ma in un carcere è utile per stimare i costi. Va chiesto almeno 2 giorni lavorativi prima: la persona incaricata viene controllata e l'accesso può essere negato. Un delegato non può andare per più concorrenti.",
+      "rif": {
+        "sezione": "11. Facoltà di sopralluogo",
+        "pagina": 13
+      }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Domanda di partecipazione e PassOE non elencati",
+      "spiegazione": "L'elenco dei documenti amministrativi (par. 15) non comprende né la domanda di partecipazione né il PassOE, ma il par. 16, comma 6, parla di procura da allegare \"alla domanda\". Controlla sul MePA quali documenti chiede la piattaforma e, se serve, chiedi un chiarimento.",
+      "rif": {
+        "sezione": "15. Documentazione amministrativa; 16. Offerta economica, comma 6",
+        "pagina": 15
+      }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Refuso sulla data della prima seduta",
+      "spiegazione": "Il par. 18 indica la prima sessione al \"6 luglio maggio 2026, alle ore 09:30\". Il frontespizio indica lunedì 6 luglio 2026 ore 09.30, data coerente con la scadenza delle offerte.",
+      "rif": {
+        "sezione": "18. Svolgimento delle operazioni di gara",
+        "pagina": 20
+      }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Rinvii interni errati nel testo",
+      "spiegazione": "Il par. 4.4 ha commi numerati 1, 15 e 16 ma rinvia ai \"commi 8 e 9\"; i par. 16 e 16.1 rinviano al \"paragrafo 4.4, comma 3\" e all'\"articolo 4, commi 8 e 9\". Il par. 12 rinvia al par. 15.8 per l'attestazione ANAC, che invece è al par. 15.7. Il senso è comprensibile, ma in caso di dubbio chiedi un chiarimento.",
+      "rif": {
+        "sezione": "4.4 Individuazione del contratto collettivo applicabile; 12; 16.1",
+        "pagina": 7
+      }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Il disciplinare prevale sul capitolato",
+      "spiegazione": "In caso di contrasto tra disciplinare e capitolato speciale o altri documenti di progetto, vale il disciplinare. La documentazione di gara è riservata: va usata solo per partecipare.",
+      "rif": {
+        "sezione": "1.1 Interpretazione dei documenti di gara",
+        "pagina": 3
+      }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Revisione prezzi oltre il 3%",
+      "spiegazione": "La revisione prezzi scatta in automatico se l'indice sintetico varia di oltre il 3% rispetto al mese di aggiudicazione; viene riconosciuto il 90% della parte eccedente il 3%, sulle prestazioni ancora da eseguire.",
+      "rif": {
+        "sezione": "4.2 Revisione prezzi",
+        "pagina": 6
+      }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Premio di accelerazione",
+      "spiegazione": "Se finisci prima dei 280 giorni hai un premio, per massimo 30 giorni di anticipo: 0,5 per mille al giorno dell'importo contrattuale dal 1° al 10° giorno, 0,8 per mille dall'11° al 20°, 1 per mille per gli ulteriori 10 giorni, nei limiti dei fondi per imprevisti. Pagato dopo il collaudo.",
+      "rif": {
+        "sezione": "26. Premio di accelerazione",
+        "pagina": 23
+      }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Quinto d'obbligo",
+      "spiegazione": "La stazione appaltante può aumentare o ridurre i lavori fino a un quinto dell'importo del contratto alle stesse condizioni, senza che tu possa chiedere la risoluzione.",
+      "rif": {
+        "sezione": "25. Modificazioni al contratto",
+        "pagina": 23
+      }
+    }
+  ]
+}

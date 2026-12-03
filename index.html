@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GaraChiara</title>
+  <meta name="description" content="Carica il disciplinare di gara e ricevi in pochi minuti la checklist di requisiti, documenti, scadenze e cause di esclusione.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" data-home>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      GaraChiara
+    </a>
+    <a class="btn btn-small" href="#accesso">Richiedi accesso</a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <p class="eyebrow">Per le imprese che partecipano a gare pubbliche</p>
+      <h1>Il disciplinare di gara, in una checklist.</h1>
+      <p class="lead">Carichi il PDF del disciplinare. In pochi minuti ricevi requisiti, documenti da allegare, scadenze e cause di esclusione, ognuno con la pagina da cui è stato preso.</p>
+
+      <div class="upload" id="upload">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0l-4.5 4.5M12 4l4.5 4.5M4 15v3a2 2 0 002 2h12a2 2 0 002-2v-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div>
+          <strong>Trascina qui il disciplinare (PDF)</strong>
+          <span>Nella demo il caricamento non è attivo: prova con una delle gare reali qui sotto.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="examples">
+      <h2>Prova con una gara reale</h2>
+      <p class="muted">Disciplinari pubblicati da stazioni appaltanti italiane nel 2026, analizzati automaticamente.</p>
+      <div class="cards" id="cards"><p class="muted">Caricamento…</p></div>
+    </section>
+
+    <section class="how">
+      <div><span class="num">1</span><h3>Carichi il PDF</h3><p>Il disciplinare così come lo scarichi dalla piattaforma della stazione appaltante.</p></div>
+      <div><span class="num">2</span><h3>L'AI lo legge tutto</h3><p>Ogni requisito, documento e scadenza viene estratto con il riferimento alla pagina.</p></div>
+      <div><span class="num">3</span><h3>Spunti e partecipi</h3><p>Lavori sulla checklist con il tuo team, senza rileggere 50 pagine.</p></div>
+    </section>
+
+    <section class="cta" id="accesso">
+      <h2>Vuoi provarlo sulle tue gare?</h2>
+      <p>Stiamo aprendo l'accesso a un piccolo gruppo di imprese e consulenti. Mandaci il disciplinare di una gara a cui stai lavorando: ti restituiamo la checklist gratis.</p>
+      <a class="btn" id="cta-link" href="#">Richiedi accesso</a>
+    </section>
+  </main>
+
+  <main id="viewer" hidden></main>
+
+  <footer class="footer">
+    <p>Prototipo dimostrativo. La checklist è generata automaticamente e può contenere errori: verifica sempre sul documento originale, usando i riferimenti di pagina.</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

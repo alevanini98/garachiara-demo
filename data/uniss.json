@@ -1,0 +1,818 @@
+{
+  "gara": {
+    "oggetto": "Concessione dei servizi di gestione del bar/caffetteria e del parcheggio esterno, con servizio di pulizia e guardiania, dell'edificio di Via Piandanna (2° lotto) dell'Università degli Studi di Sassari.",
+    "stazione_appaltante": "Università degli Studi di Sassari – Area Appalti ed Edilizia, Ufficio Appalti ed Economato (RUP: Ing. Simone Loddo, sloddo@uniss.it)",
+    "tipo_contratto": "concessione",
+    "procedura": "Gara europea a procedura aperta per l'affidamento in concessione (art. 176 e ss. D.Lgs. 36/2023), con inversione procedimentale (art. 107, c. 3)",
+    "criterio_aggiudicazione": "Offerta economicamente più vantaggiosa – miglior rapporto qualità/prezzo (70 tecnica / 30 economica)",
+    "cig": ["BC4FF8ADD2"],
+    "cup": "",
+    "importo_base": "Valore della concessione posto a base di gara per 6 anni: € 10.475.430,00 IVA esclusa (valore annuale € 1.745.905,00). Valore massimo stimato con opzione di rinnovo e proroga tecnica (8 anni): € 13.967.240,00 IVA esclusa. Il valore è stimato sui ricavi potenziali, presunti e non garantiti. Base d'asta degli elementi economici: canone annuo € 24.000,00 (€ 2.000,00/mese) al rialzo; aggio parcheggio 20% dei ricavi lordi al rialzo; listino bar (somma prezzi € 138,40) e tariffe parcheggio (somma tariffe € 87,60) al ribasso. Il disciplinare non indica oneri della sicurezza da interferenze.",
+    "durata": "6 anni + 1 anno opzionale (a giudizio della stazione appaltante) + 1 anno di eventuale proroga tecnica, massimo 8 anni dalla consegna del servizio",
+    "lotti": [],
+    "piattaforma": "PAD Acquisti in rete di Consip – Sistema ASP (https://www.acquistinretepa.it), numero gara ASP 6403232",
+    "sopralluogo": {
+      "previsto": true,
+      "obbligatorio": true,
+      "dettagli": "Obbligatorio e condizione di ammissione: senza sopralluogo l'offerta è inammissibile. Richiesta via PEC a protocollo@pec.uniss.it entro 15 giorni prima della scadenza delle offerte, indicando nome del concorrente, telefono, e-mail, nome e qualifica di chi farà il sopralluogo. Data, ora, luogo e referente vengono comunicati con almeno 24 ore di anticipo. Può farlo il legale rappresentante, il procuratore o il direttore tecnico con documento d'identità, oppure un delegato con delega, proprio documento e copia di quello del delegante. Un delegato non può rappresentare più concorrenti. Si riceve l'attestato MOD F da caricare nella busta amministrativa."
+    }
+  },
+  "riassunto": "L'Università di Sassari affida in concessione per 6 anni (fino a 8 con opzioni) il bar/caffetteria e il parcheggio dell'edificio di Via Piandanna, con l'obbligo di fare a proprie spese anche pulizie e guardiania dell'edificio: valore stimato € 10.475.430,00 IVA esclusa in 6 anni, ma i ricavi non sono garantiti e il rischio è tutto del gestore. Il gestore paga all'Università un canone minimo di € 24.000,00 l'anno più almeno il 20% dei ricavi lordi del parcheggio. Servono un fatturato globale di almeno € 2.000.000,00 (migliori 3 degli ultimi 5 anni), due servizi analoghi da almeno € 400.000,00 ciascuno (uno bar o parcheggio, uno pulizie o guardiania) e l'iscrizione (o la domanda) alla white list della Prefettura. Le offerte vanno caricate su Acquisti in rete entro le 12:00 del 10/09/2026, dopo un sopralluogo obbligatorio da richiedere via PEC almeno 15 giorni prima. Punti delicati: garanzia provvisoria alta (€ 280.000,00, riducibile), soglia di sbarramento di 45 punti tecnici su 70 e ricevuta ANAC da mettere nella busta tecnica.",
+  "scadenze": [
+    {
+      "evento": "Richiesta di sopralluogo (obbligatorio) via PEC",
+      "data": "",
+      "ora": "",
+      "note": "Entro 15 giorni prima della scadenza delle offerte. Calcolo indicativo: 26/08/2026 (data non scritta nel disciplinare, verificarla). Richiesta a protocollo@pec.uniss.it; data e ora del sopralluogo comunicate con almeno 24 ore di anticipo.",
+      "rif": { "sezione": "11. Sopralluogo", "pagina": 18 }
+    },
+    {
+      "evento": "Termine per inviare richieste di chiarimento",
+      "data": "",
+      "ora": "",
+      "note": "Almeno 10 giorni prima della scadenza delle offerte, solo per iscritto, in italiano, tramite l'area chiarimenti della PAD. Calcolo indicativo: 31/08/2026 (data non scritta nel disciplinare, verificarla).",
+      "rif": { "sezione": "2.2 Chiarimenti", "pagina": 7 }
+    },
+    {
+      "evento": "Pubblicazione delle risposte ai chiarimenti",
+      "data": "",
+      "ora": "",
+      "note": "Almeno 6 giorni prima della scadenza delle offerte, sulla PAD e sul sito uniss.it. Calcolo indicativo: 04/09/2026.",
+      "rif": { "sezione": "2.2 Chiarimenti", "pagina": 8 }
+    },
+    {
+      "evento": "Scadenza presentazione offerte",
+      "data": "2026-09-10",
+      "ora": "12:00",
+      "note": "Termine perentorio, a pena di irricevibilità. Fa fede l'orario registrato dalla PAD, che non accetta offerte tardive. Limite di 10 MB per singolo file.",
+      "rif": { "sezione": "13. Modalità di presentazione dell'offerta", "pagina": 19 }
+    },
+    {
+      "evento": "Prima seduta telematica",
+      "data": "2026-09-14",
+      "ora": "10:00",
+      "note": "Con inversione procedimentale: prima si valutano le offerte tecniche ed economiche, poi la documentazione amministrativa del primo in graduatoria. Data e ora di apertura delle offerte tecniche comunicate tramite la piattaforma.",
+      "rif": { "sezione": "20. Svolgimento delle operazioni di gara", "pagina": 39 }
+    },
+    {
+      "evento": "Richiesta di rettifica di errori materiali nell'offerta",
+      "data": "",
+      "ora": "",
+      "note": "Possibile fino al giorno fissato per l'apertura delle offerte tecniche o economiche, tramite la PAD. La rettifica non può modificare l'offerta nella sostanza.",
+      "rif": { "sezione": "13.1 Regole per la presentazione dell'offerta", "pagina": 21 }
+    },
+    {
+      "evento": "Risposta al soccorso istruttorio",
+      "data": "",
+      "ora": "",
+      "note": "Entro il termine fissato dalla stazione appaltante, tra 5 e 10 giorni. Se il termine scade senza risposta su domanda, DGUE o altri documenti necessari: esclusione.",
+      "rif": { "sezione": "14. Soccorso istruttorio", "pagina": 22 }
+    },
+    {
+      "evento": "Risposta a chiarimenti sull'offerta tecnica o economica",
+      "data": "",
+      "ora": "",
+      "note": "Entro 5 giorni dalla richiesta. I chiarimenti non possono modificare l'offerta.",
+      "rif": { "sezione": "14. Soccorso istruttorio", "pagina": 23 }
+    },
+    {
+      "evento": "Sostituzione dell'impresa ausiliaria (se richiesta)",
+      "data": "",
+      "ora": "",
+      "note": "Entro 7 giorni dalla richiesta se l'ausiliaria ha motivi di esclusione o non ha i requisiti; entro 10 giorni, pena l'esclusione, se l'ausiliaria ha reso una falsa dichiarazione.",
+      "rif": { "sezione": "7. Avvalimento", "pagina": 15 }
+    },
+    {
+      "evento": "Offerta migliorativa in caso di parità",
+      "data": "",
+      "ora": "",
+      "note": "Entro 5 giorni (termine perentorio) dalla richiesta, se due o più concorrenti hanno stesso punteggio complessivo e stessi punteggi parziali. Se la parità resta: sorteggio.",
+      "rif": { "sezione": "22. Valutazione delle offerte tecniche ed economiche", "pagina": 40 }
+    },
+    {
+      "evento": "Spiegazioni sull'offerta anomala",
+      "data": "",
+      "ora": "",
+      "note": "Entro il termine fissato dal RUP, non superiore a 15 giorni dal ricevimento della richiesta.",
+      "rif": { "sezione": "23. Verifica di anomalia delle offerte", "pagina": 41 }
+    },
+    {
+      "evento": "Validità della garanzia provvisoria",
+      "data": "",
+      "ora": "",
+      "note": "180 giorni dalla data di presentazione dell'offerta, con impegno del garante a rinnovarla per altri 60 giorni se l'aggiudicazione non è ancora avvenuta.",
+      "rif": { "sezione": "10. Garanzia provvisoria", "pagina": 17 }
+    },
+    {
+      "evento": "Validità dell'offerta",
+      "data": "",
+      "ora": "",
+      "note": "180 giorni dalla scadenza per la presentazione delle offerte. Se la gara è ancora in corso viene chiesto di confermarla: non rispondere in tempo equivale a rinunciare.",
+      "rif": { "sezione": "13.1 Regole per la presentazione dell'offerta", "pagina": 21 }
+    },
+    {
+      "evento": "Stipula del contratto",
+      "data": "",
+      "ora": "",
+      "note": "Non prima di 32 giorni dall'ultima comunicazione dell'aggiudicazione. Il termine massimo è lasciato in bianco nel disciplinare (\"entro … giorni\"). Contratto per atto notarile.",
+      "rif": { "sezione": "24. Aggiudicazione della concessione e stipula del contratto", "pagina": 42 }
+    },
+    {
+      "evento": "Comunicazione del conto corrente dedicato (tracciabilità)",
+      "data": "",
+      "ora": "",
+      "note": "Entro 7 giorni dall'apertura del conto o dal suo primo utilizzo per la commessa. Ritardo o omissione: sanzione da 500 a 3.000 euro.",
+      "rif": { "sezione": "25. Obblighi relativi alla tracciabilità dei flussi finanziari", "pagina": 43 }
+    }
+  ],
+  "requisiti": [
+    {
+      "categoria": "generale",
+      "requisito": "Assenza delle cause di esclusione (artt. 94 e 95 del Codice)",
+      "dettaglio": "Nessuna causa di esclusione automatica (art. 94) o non automatica (art. 95). Vanno dichiarati anche gravi illeciti e provvedimenti degli ultimi tre anni prima della pubblicazione del bando, con le eventuali misure di self cleaning. In RTI/consorzi/reti il requisito vale per ogni componente.",
+      "dimostrazione": "Dichiarazione nel DGUE; verifica tramite FVOE",
+      "rif": { "sezione": "5. Requisiti di ordine generale e altre cause di esclusione", "pagina": 11 }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Nessun incarico a ex dipendenti pubblici (pantouflage)",
+      "dettaglio": "Esclusi gli operatori che hanno dato incarichi, in violazione dell'art. 53, c. 16-ter, D.Lgs. 165/2001, a ex dipendenti che negli ultimi tre anni hanno esercitato poteri autoritativi o negoziali presso l'Università.",
+      "dimostrazione": "",
+      "rif": { "sezione": "5. Altre cause di esclusione, punto 1", "pagina": 12 }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Iscrizione alla white list antimafia della Prefettura",
+      "dettaglio": "A pena di esclusione: iscrizione nell'elenco dei fornitori non soggetti a tentativo di infiltrazione mafiosa (white list) della Prefettura della provincia della propria sede, oppure domanda di iscrizione già presentata. La gestione bar è attività a rischio (L. 190/2012, art. 1, c. 53). In RTI vale solo per il partecipante che esegue il servizio.",
+      "dimostrazione": "",
+      "rif": { "sezione": "5. Altre cause di esclusione, punto 2", "pagina": 12 }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Accettazione del Patto di integrità",
+      "dettaglio": "Non accettare o non rispettare le clausole del patto di integrità/protocollo di legalità è causa di esclusione (art. 83-bis D.Lgs. 159/2011).",
+      "dimostrazione": "MOD D firmato, nella busta amministrativa",
+      "rif": { "sezione": "5. Altre cause di esclusione, punto 3", "pagina": 13 }
+    },
+    {
+      "categoria": "idoneita_professionale",
+      "requisito": "Iscrizione al Registro delle Imprese o all'Albo delle Imprese artigiane",
+      "dettaglio": "Iscrizione per attività pertinenti con l'oggetto della gara (per imprese di altri Stati UE: registri dell'allegato II.11 del Codice). In RTI, consorzi ordinari, GEIE e reti la deve avere ogni componente; nei consorzi b), c), d) il consorzio e le consorziate esecutrici.",
+      "dimostrazione": "Acquisita d'ufficio tramite FVOE; le imprese di altri Stati UE caricano nel FVOE una dichiarazione ai sensi del DPR 445/2000",
+      "rif": { "sezione": "6.1 Requisiti di idoneità professionale", "pagina": 13 }
+    },
+    {
+      "categoria": "capacita_economica",
+      "requisito": "Fatturato globale minimo",
+      "dettaglio": "Fatturato globale di almeno € 2.000.000,00 IVA esclusa (nel testo \"€ 2.000.000.00…\") nei migliori tre anni degli ultimi cinque precedenti a quello di pubblicazione della gara. Per chi ha iniziato l'attività da meno di tre anni è rapportato al periodo di attività. In RTI basta il possesso del raggruppamento nel complesso.",
+      "dimostrazione": "Società di capitali: bilanci approvati con nota integrativa; imprese individuali e società di persone: Modello Unico o Dichiarazione IVA; oppure dichiarazione del collegio sindacale/revisore. Caricare nel FVOE se non già presenti.",
+      "rif": { "sezione": "6.2 Requisiti di capacità economica e finanziaria", "pagina": 13 }
+    },
+    {
+      "categoria": "capacita_tecnica",
+      "requisito": "Servizio analogo n. 1: gestione bar/punto di ristoro o gestione parcheggio",
+      "dettaglio": "Almeno 1 servizio di gestione bar/punto di ristoro o gestione parcheggio, di importo minimo € 400.000,00, eseguito negli ultimi dieci anni dalla pubblicazione della gara, anche per committenti privati o in autonomia. Fa parte del requisito di almeno 2 servizi analoghi. In RTI basta il possesso del raggruppamento nel complesso.",
+      "dimostrazione": "Certificati del committente pubblico o attestazioni del privato (oggetto, importo, periodo), oppure contratti con fatture quietanzate o prove di pagamento bancario. Se svolto in autonomia: fatturato totale di due anni consecutivi negli ultimi dieci.",
+      "rif": { "sezione": "6.3 Requisiti di capacità tecnica e professionale", "pagina": 13 }
+    },
+    {
+      "categoria": "capacita_tecnica",
+      "requisito": "Servizio analogo n. 2: servizio di pulizie o di guardiania",
+      "dettaglio": "Almeno 1 servizio di pulizie o di guardiania, di importo minimo € 400.000,00, eseguito negli ultimi dieci anni dalla pubblicazione della gara, anche per committenti privati o in autonomia. In RTI basta il possesso del raggruppamento nel complesso.",
+      "dimostrazione": "Certificati del committente pubblico o attestazioni del privato (oggetto, importo, periodo), oppure contratti con fatture quietanzate o prove di pagamento bancario. Se svolto in autonomia: fatturato totale di due anni consecutivi negli ultimi dieci.",
+      "rif": { "sezione": "6.3 Requisiti di capacità tecnica e professionale", "pagina": 13 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Sopralluogo obbligatorio",
+      "dettaglio": "Condizione di ammissione: senza sopralluogo l'offerta è inammissibile. Va richiesto via PEC entro 15 giorni prima della scadenza delle offerte.",
+      "dimostrazione": "Attestato MOD F rilasciato dall'Università",
+      "rif": { "sezione": "11. Sopralluogo", "pagina": 18 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Pagamento del contributo ANAC",
+      "dettaglio": "Contributo di € 220,00 (delibera ANAC n. 524 del 22/12/2025). Il pagamento è condizione di ammissibilità dell'offerta; se manca può essere regolarizzato con soccorso istruttorio, altrimenti l'offerta è inammissibile.",
+      "dimostrazione": "Ricevuta di pagamento nella busta tecnica",
+      "rif": { "sezione": "12. Pagamento del contributo a favore dell'ANAC", "pagina": 19 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Strumenti digitali per partecipare",
+      "dettaglio": "Servono: SPID, CIE o CNS per accedere alla PAD; firma digitale valida del legale rappresentante (o di chi ha poteri di firma); domicilio digitale (PEC) presente negli indici ufficiali; registrazione su acquistinretepa.it associata alla P.IVA dell'impresa.",
+      "dimostrazione": "",
+      "rif": { "sezione": "1.2 Dotazioni tecniche", "pagina": 5 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Divieto di partecipazione in più forme",
+      "dettaglio": "Esclusione se si partecipa in più di un RTI/consorzio/rete, sia da soli sia in RTI o rete, o come consorziata esecutrice e in altra forma, quando emergono indizi di un unico centro decisionale. Vietato partecipare a più di un consorzio stabile. I consorzi b), c), d) devono indicare in offerta le consorziate per cui concorrono.",
+      "dimostrazione": "",
+      "rif": { "sezione": "4. Soggetti ammessi in forma singola e associata", "pagina": 10 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Applicazione del CCNL indicato",
+      "dettaglio": "L'aggiudicatario deve applicare i CCNL indicati dalla stazione appaltante (\"Ristorazione collettiva\" H03A e \"Commercio e terziario Confcommercio\" H011) o un altro contratto con le stesse tutele economiche e normative, anche per i lavoratori in subappalto.",
+      "dimostrazione": "Eventuale dichiarazione di equivalenza delle tutele nella busta tecnica",
+      "rif": { "sezione": "9. Requisiti di partecipazione e/o condizioni di esecuzione", "pagina": 16 }
+    }
+  ],
+  "documenti": [
+    {
+      "busta": "amministrativa",
+      "documento": "Domanda di partecipazione (MOD A)",
+      "descrizione": "Modello della stazione appaltante. Nella domanda si dichiarano anche: l'impegno a subappaltare alle PMI almeno il 20% delle prestazioni subappaltate (o motivare una quota inferiore), le certificazioni che danno diritto alla riduzione della garanzia e le modalità di verifica telematica della fideiussione.",
+      "obbligatorio": true,
+      "firma": "Firma digitale (o altra firma elettronica qualificata/avanzata) del legale rappresentante o di un procuratore. RTI/consorzio costituito: mandataria/capofila. RTI non costituito: tutti i componenti. Consorzi b), c), d): il consorzio.",
+      "rif": { "sezione": "15.1 Domanda di partecipazione ed eventuale procura", "pagina": 23 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Procura",
+      "descrizione": "Copia conforme all'originale della procura, solo se firma un procuratore. Non serve se i poteri del procuratore risultano dalla visura camerale.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.1 Domanda di partecipazione ed eventuale procura", "pagina": 24 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "DGUE elettronico – Response.xml (da MOD B eDGUE Request.xml)",
+      "descrizione": "Si compila con lo strumento iDGUE su acquistinretepa.it caricando il file \"MOD B_eDgue Request.xml\" e generando la \"Response.xml\". Va indicato qui anche il subappalto (senza indicazione il subappalto non è ammesso). Lo presentano ogni componente di RTI/consorzio/GEIE/rete, i consorzi e le consorziate esecutrici o che prestano requisiti.",
+      "obbligatorio": true,
+      "firma": "Firma digitale che conserva il formato XML (es. CAdES, estensione .p7m) del legale rappresentante o di altro soggetto indicato al par. 15.1",
+      "rif": { "sezione": "15.3 Dichiarazioni da rendere nel DGUE", "pagina": 25 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Consenso al trattamento dei dati tramite FVOE (MOD C)",
+      "descrizione": "Consenso all'uso del Fascicolo virtuale dell'operatore economico per le verifiche sui requisiti. Senza consenso l'Università non può aggiudicare. Lo presentano anche tutti i componenti di RTI/consorzi/reti e le consorziate.",
+      "obbligatorio": true,
+      "firma": "Legale rappresentante o altro soggetto indicato al par. 15.1",
+      "rif": { "sezione": "15.6 Dichiarazione consenso trattamento dati tramite FVOE", "pagina": 28 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Patto di integrità (MOD D)",
+      "descrizione": "Accettazione delle clausole del patto di integrità: non accettarle è causa di esclusione.",
+      "obbligatorio": true,
+      "firma": "",
+      "rif": { "sezione": "15. Domanda di partecipazione e documentazione amministrativa (tabella)", "pagina": 23 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Attestato di avvenuto sopralluogo (MOD F)",
+      "descrizione": "Rilasciato dall'Università dopo il sopralluogo, da ricaricare nella busta amministrativa. Se manca non c'è esclusione (l'attestato resta agli atti dell'Università), ma il sopralluogo deve essere stato fatto.",
+      "obbligatorio": true,
+      "firma": "",
+      "rif": { "sezione": "11. Sopralluogo", "pagina": 18 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Garanzia provvisoria",
+      "descrizione": "€ 280.000,00 (2% del valore), a pena di esclusione, costituita con data certa prima della scadenza delle offerte. Cauzione (bonifico sul conto IT96F0101517203000000013500 o PagoPA Uniss con causale \"Cauzione provvisoria ex art. 106 per gara CIG BC4FF8ADD2\") oppure fideiussione bancaria/assicurativa/intermediario ex art. 106 TUB, conforme allo schema tipo DM 193/2022, valida 180 giorni, con rinuncia alla preventiva escussione e all'eccezione ex art. 1957 c.c., pagabile entro 15 giorni a semplice richiesta, con impegno del garante a rinnovarla per 60 giorni. In RTI/consorzio ordinario intestata a tutti i componenti.",
+      "obbligatorio": true,
+      "firma": "Fideiussione emessa e firmata digitalmente da un soggetto con poteri per impegnare il garante",
+      "rif": { "sezione": "10. Garanzia provvisoria", "pagina": 16 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Certificazioni per la riduzione della garanzia",
+      "descrizione": "Copia delle certificazioni (es. qualità serie UNI CEI ISO 9000) che danno diritto alla riduzione della garanzia, se non già presenti nel FVOE. Il possesso va dichiarato anche nella domanda.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "10. Garanzia provvisoria", "pagina": 18 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazioni per concordato preventivo con continuità aziendale",
+      "descrizione": "Solo per imprese in concordato: estremi del provvedimento di ammissione e dell'autorizzazione a partecipare alle gare, più relazione di un professionista che attesti la conformità al piano e la capacità di eseguire il contratto.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.2 Dichiarazioni per operatori ammessi al concordato preventivo", "pagina": 24 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione di avvalimento",
+      "descrizione": "Solo in caso di avvalimento, per ogni impresa ausiliaria. Non è ammesso l'avvalimento per requisiti generali e iscrizione alla Camera di commercio.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.4 Documentazione in caso di avvalimento", "pagina": 26 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Contratto di avvalimento per i requisiti di partecipazione",
+      "descrizione": "Deve indicare le risorse umane e strumentali messe a disposizione (se mancano il contratto è nullo e non sanabile) e la finalità dell'avvalimento. Deve essere nativo digitale.",
+      "obbligatorio": false,
+      "firma": "Firma digitale di entrambe le parti",
+      "rif": { "sezione": "7. Avvalimento", "pagina": 15 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "DGUE dell'impresa ausiliaria (Response.xml)",
+      "descrizione": "Compilato dall'ausiliaria nelle parti pertinenti (Parte II sez. A-B, Parte III sez. A-D, Parte IV per i requisiti prestati, Parte VI).",
+      "obbligatorio": false,
+      "firma": "Firma digitale in formato CAdES (.p7m)",
+      "rif": { "sezione": "15.3 Dichiarazioni da rendere nel DGUE", "pagina": 25 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Consenso FVOE dell'impresa ausiliaria (MOD C)",
+      "descrizione": "Per ogni impresa ausiliaria, consenso al trattamento dei dati tramite FVOE.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.4 Documentazione in caso di avvalimento", "pagina": 26 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Mandato collettivo irrevocabile (RTI già costituito)",
+      "descrizione": "Copia del mandato con rappresentanza conferito alla mandataria (atto pubblico o scrittura privata autenticata), più dichiarazione delle parti del servizio (o percentuali) eseguite da ciascun componente.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.5 Documentazione ulteriore per i soggetti associati", "pagina": 26 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Atto costitutivo e statuto (consorzio ordinario o GEIE già costituito)",
+      "descrizione": "Con indicazione del capofila, più dichiarazione firmata delle parti del servizio (o percentuali) eseguite da ciascun consorziato.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.5 Documentazione ulteriore per i soggetti associati", "pagina": 26 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione di impegno a costituire RTI/consorzio/GEIE",
+      "descrizione": "Resa da ciascun componente di un RTI non ancora costituito: chi sarà la mandataria, impegno a conferire mandato collettivo speciale in caso di aggiudicazione, parti del servizio (o percentuali) di ciascuno.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.5 Documentazione ulteriore per i soggetti associati", "pagina": 26 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Contratto di rete e documenti dell'aggregazione di retisti",
+      "descrizione": "Copia del contratto di rete; a seconda del tipo di rete anche mandato all'organo comune o alla mandataria, dichiarazione delle imprese per cui la rete concorre e delle parti del servizio di ciascuna.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.5 Documentazione ulteriore per i soggetti associati", "pagina": 26 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "DGUE e dichiarazioni delle consorziate (consorzi art. 65 c. 2 lett. b, c, d)",
+      "descrizione": "DGUE di ogni consorziata esecutrice e di ogni consorziata che presta i requisiti, più dichiarazione su white list, eventuale self cleaning, concordato, sequestri, non partecipazione in più forme e consenso FVOE.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.5 Documentazione ulteriore per i soggetti associati", "pagina": 27 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Relazione tecnica (elementi discrezionali D)",
+      "descrizione": "A pena di esclusione. Massimo 20 pagine A4, copertina esclusa. Deve trattare tutti i servizi in concessione, con capitoli distinti per i criteri 1 (Modello organizzativo), 2 (Allestimento locali bar), 3 (Varietà e modularità dei menù) e 6 (Gestione emergenze). Il progetto di allestimento deve includere l'elenco di arredi e attrezzature. Nessun dato economico.",
+      "obbligatorio": true,
+      "firma": "Come la domanda (par. 15.1): legale rappresentante o procuratore, firma digitale",
+      "rif": { "sezione": "16. Offerta tecnica", "pagina": 29 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Scheda tecnica di offerta – elementi tabellari T (MOD Y)",
+      "descrizione": "A pena di esclusione. Dichiarazioni sui criteri tabellari 4 (filiera corta), 5 (pulizie: presidio bagni, ore di pulizie straordinarie, Ecolabel) e 7 (strumenti di pagamento). I punti sono assegnati automaticamente in base a quanto dichiarato.",
+      "obbligatorio": true,
+      "firma": "Come la domanda (par. 15.1)",
+      "rif": { "sezione": "16. Offerta tecnica", "pagina": 29 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Ricevuta di pagamento del contributo ANAC",
+      "descrizione": "Ricevuta del pagamento di € 220,00. Attenzione: va nella busta TECNICA, non in quella amministrativa; il disciplinare la elenca tra i documenti richiesti a pena di esclusione.",
+      "obbligatorio": true,
+      "firma": "",
+      "rif": { "sezione": "16. Offerta tecnica", "pagina": 29 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Copia oscurata dell'offerta tecnica e dichiarazione motivata",
+      "descrizione": "Solo se si vuole proteggere segreti tecnici o commerciali: versione con le parti riservate oscurate e dichiarazione firmata con le motivazioni.",
+      "obbligatorio": false,
+      "firma": "Dichiarazione firmata",
+      "rif": { "sezione": "16. Offerta tecnica", "pagina": 29 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Dichiarazione di equivalenza delle tutele CCNL (art. 11, c. 4)",
+      "descrizione": "Solo se si applica un CCNL diverso da quelli indicati dalla stazione appaltante (H03A Ristorazione collettiva, H011 Commercio e terziario). Verificata prima dell'aggiudicazione: se le tutele non sono equivalenti l'offerta è esclusa.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "16. Offerta tecnica", "pagina": 29 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Contratto di avvalimento premiale",
+      "descrizione": "Solo in caso di avvalimento per migliorare l'offerta (premiale o misto). Nativo digitale. In questo caso ausiliata e ausiliaria non possono partecipare alla stessa gara, salvo prova di assenza di collegamenti.",
+      "obbligatorio": false,
+      "firma": "Firma digitale delle parti",
+      "rif": { "sezione": "15.4 Documentazione in caso di avvalimento", "pagina": 26 }
+    },
+    {
+      "busta": "economica",
+      "documento": "Offerta economica generata dal Sistema",
+      "descrizione": "PDF \"Documento di Offerta Economica\" generato dalla PAD con i valori inseriti a sistema: scaricarlo, firmarlo digitalmente e ricaricarlo. A pena di esclusione. I valori devono coincidere con i modelli MOD E: in caso di differenza prevalgono i modelli.",
+      "obbligatorio": true,
+      "firma": "Firma digitale secondo il par. 15.1",
+      "rif": { "sezione": "17. Offerta economica", "pagina": 30 }
+    },
+    {
+      "busta": "economica",
+      "documento": "MOD E1 – Offerta al rialzo sul canone concessorio",
+      "descrizione": "Percentuale di rialzo (solo rialzo) sul canone annuo di € 24.000,00.",
+      "obbligatorio": true,
+      "firma": "Firma digitale secondo il par. 15.1",
+      "rif": { "sezione": "17. Offerta economica", "pagina": 30 }
+    },
+    {
+      "busta": "economica",
+      "documento": "MOD E2 – Offerta al rialzo sull'aggio parcheggio",
+      "descrizione": "Percentuale di rialzo (solo rialzo) sull'aggio del 20% dei ricavi lordi della gestione parcheggio.",
+      "obbligatorio": true,
+      "firma": "Firma digitale secondo il par. 15.1",
+      "rif": { "sezione": "17. Offerta economica", "pagina": 30 }
+    },
+    {
+      "busta": "economica",
+      "documento": "MOD E3 – Offerta al ribasso sui prezzi dei prodotti bar e caffetteria",
+      "descrizione": "File Excel: indicare ogni singolo prezzo (solo ribasso) rispetto al listino base (somma prezzi € 138,40). Prezzi solo in multipli di € 0,05: altrimenti vengono arrotondati dall'Università. Convertire in PDF e firmare prima del caricamento.",
+      "obbligatorio": true,
+      "firma": "Firma digitale secondo il par. 15.1 (sul PDF)",
+      "rif": { "sezione": "17. Offerta economica", "pagina": 30 }
+    },
+    {
+      "busta": "economica",
+      "documento": "MOD E4 – Offerta al ribasso sulle tariffe orarie del parcheggio",
+      "descrizione": "File Excel: indicare ogni singola tariffa (solo ribasso) rispetto alle tariffe base (somma € 87,60). Convertire in PDF e firmare prima del caricamento (il testo cita per errore il MOD E3).",
+      "obbligatorio": true,
+      "firma": "Firma digitale secondo il par. 15.1 (sul PDF)",
+      "rif": { "sezione": "17. Offerta economica", "pagina": 31 }
+    },
+    {
+      "busta": "economica",
+      "documento": "MOD E5 – Offerta al ribasso sulle tariffe standard pulizie",
+      "descrizione": "Un unico ribasso percentuale sulle tariffe €/mq/mese: Uffici/Laboratori 2,30; Aule 2,35; Biblioteche/Musei/Aree espositive 2,45; Magazzini/Archivi/Depositi/Locali tecnici 1,10; Aree esterne/Parcheggi/Terrazzi/Cortili 0,30. Le tariffe servono solo per pulizie aggiuntive o modifiche.",
+      "obbligatorio": true,
+      "firma": "Firma digitale secondo il par. 15.1",
+      "rif": { "sezione": "17. Offerta economica", "pagina": 31 }
+    },
+    {
+      "busta": "economica",
+      "documento": "MOD E6 – Oneri di sicurezza aziendali e costo della manodopera",
+      "descrizione": "Indicare separatamente il costo della manodopera e gli oneri aziendali per la sicurezza. Costo manodopera stimato dall'Università: € 706.150,50 l'anno; un valore inferiore va giustificato.",
+      "obbligatorio": true,
+      "firma": "Firma digitale secondo il par. 15.1",
+      "rif": { "sezione": "17. Offerta economica", "pagina": 31 }
+    },
+    {
+      "busta": "economica",
+      "documento": "Giustificazioni analitiche del costo della manodopera",
+      "descrizione": "Richieste se il costo della manodopera offerto differisce da quello stimato dall'Università: numero di addetti, livello, ore annue, costo orario, più CCNL applicato e tabella ministeriale. Non sono ammesse giustificazioni sui minimi salariali.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "17. Offerta economica", "pagina": 31 }
+    },
+    {
+      "busta": "economica",
+      "documento": "Giustificazioni anticipate delle voci di prezzo e costo (anomalia)",
+      "descrizione": "Richieste per accelerare la verifica di anomalia: manodopera (con CCNL e tabella ministeriale), spese generali, prezzi delle forniture, utile atteso. Se non si presentano non c'è esclusione.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "23. Verifica di anomalia delle offerte", "pagina": 41 }
+    },
+    {
+      "busta": "altro",
+      "documento": "Dichiarazione sull'accesso agli atti",
+      "descrizione": "Dichiarazione di non opporsi all'accesso degli altri concorrenti a tutta la documentazione presentata, oppure dichiarazione motivata delle parti riservate con copia della relazione tecnica oscurata. Il disciplinare non indica in quale busta caricarla.",
+      "obbligatorio": true,
+      "firma": "Sottoscritta dall'operatore economico",
+      "rif": { "sezione": "27. Accesso agli atti", "pagina": 44 }
+    }
+  ],
+  "garanzie_e_costi": [
+    {
+      "voce": "Garanzia provvisoria",
+      "importo": "€ 280.000,00 (indicato come 2% del valore complessivo della concessione)",
+      "note": "A pena di esclusione. Cauzione (bonifico o PagoPA Uniss) o fideiussione valida 180 giorni con impegno di rinnovo per 60 giorni. Il 2% di € 13.967.240,00 sarebbe € 279.344,80 e il 2% di € 10.475.430,00 sarebbe € 209.508,60: l'importo di € 280.000,00 è quello scritto nel disciplinare. Svincolata alla stipula per l'aggiudicatario.",
+      "rif": { "sezione": "10. Garanzia provvisoria", "pagina": 16 }
+    },
+    {
+      "voce": "Riduzione garanzia – certificazione di qualità",
+      "importo": "-30%",
+      "note": "Con certificazione di qualità serie UNI CEI ISO 9000. In RTI/consorzio ordinario/GEIE/rete serve a tutti i componenti; nei consorzi b), c), d) basta il consorzio o una consorziata.",
+      "rif": { "sezione": "10. Garanzia provvisoria", "pagina": 17 }
+    },
+    {
+      "voce": "Riduzione garanzia – micro, piccole e medie imprese",
+      "importo": "-50%",
+      "note": "Per micro, piccole e medie imprese e per RTI/consorzi ordinari composti solo da PMI. Non cumulabile con la riduzione del 30% per ISO 9000.",
+      "rif": { "sezione": "10. Garanzia provvisoria", "pagina": 17 }
+    },
+    {
+      "voce": "Riduzione garanzia – fideiussione digitale",
+      "importo": "-10%",
+      "note": "Per fideiussioni gestite su piattaforme a registri distribuiti o verificabili telematicamente sul sito dell'emittente. Cumulabile con le riduzioni del 30% o del 50%.",
+      "rif": { "sezione": "10. Garanzia provvisoria", "pagina": 17 }
+    },
+    {
+      "voce": "Riduzione garanzia – altre certificazioni (allegato II.13)",
+      "importo": "",
+      "note": "Il disciplinare lascia in bianco percentuale e certificazioni (\"Riduzione del …. %\"): riduzione non utilizzabile così com'è, chiedere chiarimento.",
+      "rif": { "sezione": "10. Garanzia provvisoria", "pagina": 18 }
+    },
+    {
+      "voce": "Contributo ANAC",
+      "importo": "€ 220,00",
+      "note": "Condizione di ammissibilità dell'offerta. Ricevuta da caricare nella busta tecnica. Se manca, regolarizzabile con soccorso istruttorio.",
+      "rif": { "sezione": "12. Pagamento del contributo a favore dell'ANAC", "pagina": 19 }
+    },
+    {
+      "voce": "Canone annuo di concessione da versare all'Università",
+      "importo": "Base minima € 24.000,00 l'anno (€ 2.000,00 al mese), da offrire al rialzo",
+      "note": "Costo fisso per il gestore, aumentato del rialzo offerto con il MOD E1.",
+      "rif": { "sezione": "3.1 Valore e durata della concessione", "pagina": 9 }
+    },
+    {
+      "voce": "Aggio parcheggio da versare all'Università",
+      "importo": "Base minima 20% dei ricavi lordi della gestione parcheggio, da offrire al rialzo",
+      "note": "Quota obbligatoria delle riscossioni sugli stalli, aumentata del rialzo offerto con il MOD E2.",
+      "rif": { "sezione": "3.1 Valore e durata della concessione", "pagina": 9 }
+    },
+    {
+      "voce": "Costo dei servizi di pulizia a carico del concessionario",
+      "importo": "€ 392.037,74 l'anno (stima PEF)",
+      "note": "Pulizia e guardiania dell'edificio sono a carico del gestore e non pagate dall'Università. La stima delle pulizie considera manodopera all'80% e 11,5 mesi l'anno (Allegato 8).",
+      "rif": { "sezione": "3.1 Valore e durata della concessione", "pagina": 9 }
+    },
+    {
+      "voce": "Costo della manodopera stimato",
+      "importo": "€ 706.150,50 l'anno",
+      "note": "Stima della stazione appaltante nel PEF. Un costo inferiore è ammesso solo se giustificato (organizzazione più efficiente o sgravi) e viene verificato.",
+      "rif": { "sezione": "3.1 Valore e durata della concessione", "pagina": 9 }
+    },
+    {
+      "voce": "Imposta di bollo",
+      "importo": "",
+      "note": "Versata una tantum alla stipula, in proporzione al valore del contratto (art. 18, c. 10 e allegato I.4 D.Lgs. 36/2023): sostituisce i bolli su tutti gli atti della procedura. Importo non indicato nel disciplinare.",
+      "rif": { "sezione": "15.1 Domanda di partecipazione ed eventuale procura", "pagina": 24 }
+    },
+    {
+      "voce": "Garanzia definitiva",
+      "importo": "",
+      "note": "Da presentare alla stipula, calcolata sull'importo contrattuale secondo l'art. 117 del Codice. Importo non indicato nel disciplinare.",
+      "rif": { "sezione": "24. Aggiudicazione della concessione e stipula del contratto", "pagina": 43 }
+    },
+    {
+      "voce": "Polizza assicurativa",
+      "importo": "",
+      "note": "Indicata nel capitolato speciale, non nel disciplinare.",
+      "rif": { "sezione": "24. Aggiudicazione della concessione e stipula del contratto", "pagina": 43 }
+    },
+    {
+      "voce": "Spese contrattuali (atto notarile)",
+      "importo": "",
+      "note": "Il contratto è stipulato per atto notarile. Importo non indicato nel disciplinare.",
+      "rif": { "sezione": "24. Aggiudicazione della concessione e stipula del contratto", "pagina": 43 }
+    }
+  ],
+  "valutazione": {
+    "punteggio_tecnico": 70,
+    "punteggio_economico": 30,
+    "soglia_sbarramento": "45 punti tecnici su 70: con punteggio tecnico inferiore a 45 il concorrente è escluso",
+    "criteri": [
+      {
+        "codice": "1.1",
+        "criterio": "Modello organizzativo – Organigramma dell'organizzazione dedicata (dimensionamento, qualifiche, turni e sostituzioni, ruoli, esperienza del Responsabile del Servizio) – D",
+        "punti": 8,
+        "rif": { "sezione": "18.1 Criteri di valutazione dell'offerta tecnica", "pagina": 33 }
+      },
+      {
+        "codice": "1.2",
+        "criterio": "Modello organizzativo – Interazione tra figure chiave e Amministrazione (referente, numero dedicato con reperibilità, gestione reclami, tempi di risoluzione) – D",
+        "punti": 4,
+        "rif": { "sezione": "18.1 Criteri di valutazione dell'offerta tecnica", "pagina": 33 }
+      },
+      {
+        "codice": "1.3",
+        "criterio": "Modello organizzativo – Gestione dei servizi nelle ore di punta e negli eventi con forte afflusso (sessioni di laurea, convegni, test nazionali) – D",
+        "punti": 4,
+        "rif": { "sezione": "18.1 Criteri di valutazione dell'offerta tecnica", "pagina": 33 }
+      },
+      {
+        "codice": "2.1",
+        "criterio": "Allestimento locali Bar Caffetteria – progetto di allestimento (layout, funzionalità e comfort degli spazi, arredi, attrezzature, con elenco) – D",
+        "punti": 15,
+        "rif": { "sezione": "18.1 Criteri di valutazione dell'offerta tecnica", "pagina": 33 }
+      },
+      {
+        "codice": "3.1",
+        "criterio": "Varietà e modularità dei menù Bar Caffetteria (fasce orarie, take-away, diete, allergie e intolleranze, motivi religiosi, modalità di preparazione) – D",
+        "punti": 12,
+        "rif": { "sezione": "18.1 Criteri di valutazione dell'offerta tecnica", "pagina": 34 }
+      },
+      {
+        "codice": "4.1",
+        "criterio": "Prodotti a km zero e filiera corta (% in peso): 1-30% = 0,5 pt; 31-50% = 1 pt; 51-80% = 2 pt; 81-100% = 3 pt – T",
+        "punti": 3,
+        "rif": { "sezione": "18.1 Criteri di valutazione dell'offerta tecnica", "pagina": 34 }
+      },
+      {
+        "codice": "5.1",
+        "criterio": "Pulizie – presidio fisso gratuito dei bagni Area Aule durante le lezioni: SI 3 pt / NO 0 – T",
+        "punti": 3,
+        "rif": { "sezione": "18.1 Criteri di valutazione dell'offerta tecnica", "pagina": 34 }
+      },
+      {
+        "codice": "5.2",
+        "criterio": "Pulizie – ore annue di pulizie straordinarie a richiesta: 100 ore = 1 pt; 200 ore = 2 pt; 400 ore = 4 pt; nessuna = 0 – T",
+        "punti": 4,
+        "rif": { "sezione": "18.1 Criteri di valutazione dell'offerta tecnica", "pagina": 34 }
+      },
+      {
+        "codice": "5.3",
+        "criterio": "Pulizie – impegno a svolgere il servizio tramite divisione o impresa con licenza Ecolabel UE per servizi di pulizia (possesso non richiesto in gara): 4 pt / 0 – T",
+        "punti": 4,
+        "rif": { "sezione": "18.1 Criteri di valutazione dell'offerta tecnica", "pagina": 34 }
+      },
+      {
+        "codice": "5.4",
+        "criterio": "Pulizie – uso di detergenti Ecolabel UE o equivalenti UNI EN ISO 14024, privi di fragranze: SI 3 pt / NO 0 – T",
+        "punti": 3,
+        "rif": { "sezione": "18.1 Criteri di valutazione dell'offerta tecnica", "pagina": 35 }
+      },
+      {
+        "codice": "6.1",
+        "criterio": "Gestione delle emergenze e ripristino delle condizioni igienico-sanitarie (incendi, allagamenti, liquidi biologici, sversamento estintori) – D",
+        "punti": 5,
+        "rif": { "sezione": "18.1 Criteri di valutazione dell'offerta tecnica", "pagina": 35 }
+      },
+      {
+        "codice": "7.1",
+        "criterio": "Strumenti di pagamento aggiuntivi: tessera elettronica ricaricabile a scalare 2,5 pt; app per smartphone a scalare (es. Satispay) 2,5 pt – T",
+        "punti": 5,
+        "rif": { "sezione": "18.1 Criteri di valutazione dell'offerta tecnica", "pagina": 35 }
+      }
+    ]
+  },
+  "attenzione": [
+    {
+      "livello": "esclusione",
+      "titolo": "Sopralluogo obbligatorio da prenotare con anticipo",
+      "spiegazione": "Senza sopralluogo l'offerta è inammissibile. La richiesta va mandata via PEC a protocollo@pec.uniss.it entro 15 giorni prima della scadenza (indicativamente entro il 26/08/2026, in pieno agosto). Un delegato non può fare il sopralluogo per più concorrenti: in quel caso nessuno riceve l'attestato.",
+      "rif": { "sezione": "11. Sopralluogo", "pagina": 18 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Soglia di sbarramento: almeno 45 punti tecnici su 70",
+      "spiegazione": "Chi prende meno di 45 punti nell'offerta tecnica è escluso e la sua offerta economica non viene aperta. I punti tabellari sono facili da prendere (fino a 22 punti tra filiera corta, pulizie e pagamenti): conviene assicurarseli per avvicinarsi alla soglia.",
+      "rif": { "sezione": "18.1 Criteri di valutazione dell'offerta tecnica – Soglia di sbarramento", "pagina": 35 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "White list antimafia obbligatoria",
+      "spiegazione": "Serve l'iscrizione alla white list della Prefettura (o almeno la domanda già presentata) a pena di esclusione, perché la gestione bar è attività a rischio. Se non l'avete, presentate subito la domanda alla Prefettura della vostra provincia.",
+      "rif": { "sezione": "5. Altre cause di esclusione, punto 2", "pagina": 12 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Garanzia provvisoria di € 280.000,00 firmata da soggetto autorizzato",
+      "spiegazione": "Obbligatoria a pena di esclusione e con data certa anteriore alla scadenza. Se la fideiussione è firmata da un soggetto non legittimato o non autorizzato, l'errore non è sanabile. Verificate prima che il garante sia autorizzato (comunicazione Banca d'Italia/IVASS/ANAC del 18/07/2025).",
+      "rif": { "sezione": "10. Garanzia provvisoria", "pagina": 16 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Nessun dato economico fuori dalla busta economica",
+      "spiegazione": "Indicare prezzi, rialzi o ribassi nella documentazione amministrativa o nell'offerta tecnica comporta l'esclusione. Attenzione soprattutto nella relazione tecnica e nel MOD Y.",
+      "rif": { "sezione": "13.1 Regole per la presentazione dell'offerta", "pagina": 20 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Ricevuta ANAC nella busta tecnica",
+      "spiegazione": "Insolito: la ricevuta di pagamento del contributo ANAC (€ 220,00) va caricata nella busta tecnica, che deve contenerla a pena di esclusione. Il pagamento è condizione di ammissibilità: se manca si può regolarizzare con soccorso istruttorio, ma se non si regolarizza in tempo l'offerta è inammissibile.",
+      "rif": { "sezione": "16. Offerta tecnica", "pagina": 29 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Offerta tecnica ed economica non correggibili dopo la scadenza",
+      "spiegazione": "Il soccorso istruttorio non vale per l'offerta tecnica ed economica. Relazione tecnica, MOD Y, offerta generata dal sistema e tutti i modelli MOD E1-E6 sono richiesti a pena di esclusione: controllate che ogni file sia caricato e firmato.",
+      "rif": { "sezione": "14. Soccorso istruttorio", "pagina": 21 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Scadenza perentoria 10/09/2026 ore 12:00 e file da max 10 MB",
+      "spiegazione": "La piattaforma non accetta offerte oltre l'orario. Ogni file può pesare al massimo 10 MB: dividete i file grandi. Iniziate il caricamento con giorni di anticipo, il rischio di problemi tecnici è a carico del concorrente.",
+      "rif": { "sezione": "13. Modalità di presentazione dell'offerta", "pagina": 19 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Patto di integrità da accettare",
+      "spiegazione": "Non accettare o non rispettare il patto di integrità (MOD D) è causa di esclusione.",
+      "rif": { "sezione": "5. Altre cause di esclusione, punto 3", "pagina": 13 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Solo rialzi sul canone e sull'aggio, solo ribassi sui prezzi",
+      "spiegazione": "Canone (MOD E1) e aggio (MOD E2) vanno offerti solo al rialzo; prezzi bar (MOD E3), tariffe parcheggio (MOD E4) e tariffe pulizie (MOD E5) solo al ribasso. Sono escluse le offerte condizionate, alternative, parziali o in aumento rispetto alla base di gara: la formula, pensata per gli appalti, è ambigua per una concessione con canone al rialzo. Rispettate esattamente il verso indicato per ogni modello.",
+      "rif": { "sezione": "22. Valutazione delle offerte tecniche ed economiche", "pagina": 41 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Costo della manodopera sotto la stima: rischio di esclusione",
+      "spiegazione": "L'Università stima la manodopera in € 706.150,50 l'anno. Se indicate un costo inferiore nel MOD E6, il RUP verifica le giustificazioni ed esclude l'offerta se ci sono penalizzazioni per i lavoratori o se si scende sotto i minimi salariali. Allegate subito le giustificazioni analitiche.",
+      "rif": { "sezione": "24. Aggiudicazione della concessione e stipula del contratto", "pagina": 41 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Relazione tecnica: massimo 20 pagine A4",
+      "spiegazione": "Massimo 20 pagine A4 copertina esclusa, con capitoli distinti per i criteri 1, 2, 3 e 6 e trattando tutti i servizi. Il disciplinare non dice cosa succede alle pagine in eccesso: restate nel limite.",
+      "rif": { "sezione": "16. Offerta tecnica", "pagina": 29 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Rischio operativo tutto a carico del gestore",
+      "spiegazione": "I ricavi stimati (€ 1.745.905,00 l'anno) non sono garantiti. Il gestore paga canone minimo € 24.000,00/anno e almeno il 20% dei ricavi lordi del parcheggio, e sostiene a proprie spese pulizie (stimate € 392.037,74/anno) e guardiania. Verificate la sostenibilità sul PEF (Allegato 4) prima di offrire rialzi.",
+      "rif": { "sezione": "3.1 Valore e durata della concessione", "pagina": 9 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Importo della garanzia non coerente con il 2%",
+      "spiegazione": "Il disciplinare dice 2% del valore complessivo e indica € 280.000,00, ma il 2% di € 13.967.240,00 è € 279.344,80 e il 2% di € 10.475.430,00 è € 209.508,60. Per sicurezza costituite € 280.000,00 (meno le riduzioni spettanti) o chiedete un chiarimento entro i termini.",
+      "rif": { "sezione": "10. Garanzia provvisoria", "pagina": 16 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Inversione procedimentale",
+      "spiegazione": "Si valutano prima le offerte tecniche ed economiche di tutti; la documentazione amministrativa si controlla solo per il primo in graduatoria. Un errore amministrativo emerge solo dopo, ma può comunque costare l'aggiudicazione e la garanzia.",
+      "rif": { "sezione": "20. Svolgimento delle operazioni di gara", "pagina": 39 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Subappalto da dichiarare nel DGUE",
+      "spiegazione": "Se non indicate nel DGUE le parti da subappaltare, il subappalto non è ammesso. Non si può subappaltare la parte prevalente delle prestazioni. Nella domanda va preso l'impegno a dare alle PMI almeno il 20% delle prestazioni subappaltate.",
+      "rif": { "sezione": "8. Subappalto", "pagina": 16 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Prezzi bar in multipli di 5 centesimi",
+      "spiegazione": "I prezzi del MOD E3 vanno indicati in multipli di € 0,05; altrimenti l'Università li arrotonda (es. 0,17 diventa 0,15) e il ribasso cambia. I file Excel MOD E3 e E4 vanno convertiti in PDF e firmati digitalmente.",
+      "rif": { "sezione": "17. Offerta economica", "pagina": 30 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Offerta generata dal sistema e modelli MOD E devono coincidere",
+      "spiegazione": "Se i valori inseriti in piattaforma sono diversi da quelli nei modelli MOD E, prevalgono i modelli. Contano fino a 2 decimali; tra cifre e lettere prevalgono le lettere.",
+      "rif": { "sezione": "17. Offerta economica", "pagina": 32 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Chiarimenti entro 10 giorni dalla scadenza",
+      "spiegazione": "I quesiti vanno inviati solo tramite la PAD almeno 10 giorni prima della scadenza (indicativamente entro il 31/08/2026). Le richieste inviate in altro modo non ricevono risposta.",
+      "rif": { "sezione": "2.2 Chiarimenti", "pagina": 7 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "CCNL di riferimento non univoci",
+      "spiegazione": "Il disciplinare indica come CCNL applicati \"Ristorazione collettiva\" H03A e \"Commercio e terziario Confcommercio\" H011, ma il PEF è calcolato su tabelle dei CCNL Pubblici esercizi, Guardiania e portierato e Sorveglianza antincendio. Se applicate un CCNL diverso allegate la dichiarazione di equivalenza delle tutele.",
+      "rif": { "sezione": "3.1 Valore e durata della concessione", "pagina": 10 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Costi di stipula",
+      "spiegazione": "In caso di aggiudicazione: contratto per atto notarile, imposta di bollo una tantum proporzionale al valore, garanzia definitiva (art. 117) e polizza assicurativa prevista dal capitolato. Mettete questi costi nel conto economico.",
+      "rif": { "sezione": "24. Aggiudicazione della concessione e stipula del contratto", "pagina": 43 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Tabella dei punteggi economici a pag. 32 sfalsata",
+      "spiegazione": "Nella tabella a pag. 32 i punti sembrano spostati di una riga. Fa fede la tabella del par. 18.3: canone 6, aggio 4, prezzi bar 10, tariffe parcheggio 6, tariffe pulizie 4 (totale 30), con formula proporzionale al rialzo/ribasso migliore.",
+      "rif": { "sezione": "18.3 Metodo di attribuzione del coefficiente per l'offerta economica", "pagina": 36 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Parti del disciplinare non compilate o con refusi",
+      "spiegazione": "Restano campi in bianco del modello: riduzione della garanzia per altre certificazioni (\"…. %\"), termine massimo per la stipula (\"entro … giorni\") e numero dei criteri nella formula del punteggio. Ci sono refusi: fatturato scritto \"€ 2.000.000.00…\", \"Dlgs 36/2026\" e \"Dlgs 136/2023\", il MOD E4 rimanda al MOD E3, il par. 15.6 parla di \"lotti\" in una gara senza lotti. Conviene chiedere chiarimenti.",
+      "rif": { "sezione": "10. Garanzia provvisoria", "pagina": 18 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Data di pubblicazione non indicata nel disciplinare",
+      "spiegazione": "Gli anni del fatturato (migliori 3 degli ultimi 5) e i dieci anni dei servizi analoghi si contano dalla pubblicazione della gara, indicata nel bando e non nel disciplinare. La determina è del 26/06/2026 e il disciplinare è firmato il 07/07/2026.",
+      "rif": { "sezione": "6.2 Requisiti di capacità economica e finanziaria", "pagina": 13 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Clausola sociale, penali e revisione prezzi nel capitolato",
+      "spiegazione": "Il disciplinare non prevede una clausola sociale e non riporta penali; la revisione prezzi è rinviata al capitolato speciale. Leggete il capitolato per obblighi di esecuzione e penali.",
+      "rif": { "sezione": "3.2 Revisione prezzi", "pagina": 10 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Offerta valida 180 giorni",
+      "spiegazione": "L'offerta vincola per 180 giorni dalla scadenza. Se la gara si allunga verrà chiesto di confermarla e di prorogare la garanzia: non rispondere vale come rinuncia. Durata prevista del procedimento: 9 mesi dalla pubblicazione del bando.",
+      "rif": { "sezione": "13.1 Regole per la presentazione dell'offerta", "pagina": 21 }
+    }
+  ]
+}

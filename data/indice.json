@@ -1,0 +1,74 @@
+[
+  {
+    "id": "siena-ex-macelli",
+    "titolo": "Riqualificazione del complesso ex Macelli – Monteroni d'Arbia",
+    "fonte": "https://www.provincia.siena.it/pubblicazioni/allegati/bandi/924_20260303/Disciplinare-RIQUALIFICAZIONE-DEL-COMPLESSO-EX-MACELLI.pdf",
+    "stazione_appaltante": "Provincia di Siena (SUA) per il Comune di Monteroni d'Arbia",
+    "tipo_contratto": "lavori",
+    "importo_breve": "€ 880.000,00",
+    "scadenza_offerte": "2026-04-03",
+    "n_requisiti": 18,
+    "n_documenti": 19,
+    "n_esclusione": 12
+  },
+  {
+    "id": "giustizia-avezzano",
+    "titolo": "Adeguamento sismico – Casa circondariale di Avezzano",
+    "fonte": "https://www.giustizia.it/cmsresources/cms/documents/dap_CCAvezzano_disciplinareGARA_2026.pdf",
+    "stazione_appaltante": "Ministero della Giustizia – DAP",
+    "tipo_contratto": "lavori",
+    "importo_breve": "€ 1.538.164,64",
+    "scadenza_offerte": "2026-07-03",
+    "n_requisiti": 15,
+    "n_documenti": 25,
+    "n_esclusione": 10
+  },
+  {
+    "id": "arezzo-autoparco",
+    "titolo": "Manutenzione e soccorso stradale dei veicoli comunali – Arezzo",
+    "fonte": "https://www.comune.arezzo.it/web/sites/default/files/2026-04/Disciplinare%20di%20gara%20manutenzione%20autoparco%202.0.pdf",
+    "stazione_appaltante": "Comune di Arezzo",
+    "tipo_contratto": "servizi",
+    "importo_breve": "€ 243.357,72",
+    "scadenza_offerte": "2026-04-27",
+    "n_requisiti": 14,
+    "n_documenti": 35,
+    "n_esclusione": 10
+  },
+  {
+    "id": "polimi-dsa",
+    "titolo": "Supporto tecnologico a studenti con disabilità e DSA – Politecnico di Milano",
+    "fonte": "https://www.polimi.it/fileadmin/user_upload/allegati_bandi/Disciplinare_di_gara_ServiziDSA_2026-2031.pdf",
+    "stazione_appaltante": "Politecnico di Milano",
+    "tipo_contratto": "servizi",
+    "importo_breve": "€ 138.600,00",
+    "scadenza_offerte": "2026-01-15",
+    "n_requisiti": 13,
+    "n_documenti": 33,
+    "n_esclusione": 11
+  },
+  {
+    "id": "uniss",
+    "titolo": "Gestione bar, parcheggio, pulizia e guardiania – Università di Sassari",
+    "fonte": "https://www.uniss.it/sites/default/files/2026-07/Disciplinare%20di%20gara%20__signed_signed_0.pdf",
+    "stazione_appaltante": "Università degli Studi di Sassari",
+    "tipo_contratto": "concessione",
+    "importo_breve": "€ 10.475.430,00",
+    "scadenza_offerte": "2026-09-10",
+    "n_requisiti": 13,
+    "n_documenti": 34,
+    "n_esclusione": 11
+  },
+  {
+    "id": "difesa-ristorazione",
+    "titolo": "Concessione distributori automatici – Scuola Telecomunicazioni FF.AA. Chiavari",
+    "fonte": "https://www.difesa.it/assets/allegati/108712/stelmilit_disciplinare_80_2026.pdf",
+    "stazione_appaltante": "Ministero della Difesa – STELMILIT Chiavari",
+    "tipo_contratto": "concessione",
+    "importo_breve": "€ 100.000,00",
+    "scadenza_offerte": "2026-09-12",
+    "n_requisiti": 12,
+    "n_documenti": 28,
+    "n_esclusione": 11
+  }
+]

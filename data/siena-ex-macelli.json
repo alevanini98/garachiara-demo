@@ -1,0 +1,598 @@
+{
+  "gara": {
+    "oggetto": "Lavori di riqualificazione del complesso ex Macelli a Monteroni d'Arbia (SI), in piazzale Alcide De Gasperi.",
+    "stazione_appaltante": "S.U.A. Provincia di Siena, per conto del Comune di Monteroni d'Arbia (ente committente)",
+    "tipo_contratto": "lavori",
+    "procedura": "Procedura aperta (art. 71 D.Lgs. 36/2023), con inversione procedimentale (art. 107, c. 3)",
+    "criterio_aggiudicazione": "Minor prezzo (ribasso unico percentuale), con esclusione automatica delle offerte anomale se le offerte ammesse sono almeno 5 (Metodo A, Allegato II.2)",
+    "cig": [],
+    "cup": "D98E22000430006",
+    "importo_base": "Importo complessivo € 880.000,00, di cui € 479.610,53 per lavori (ribassabili), € 323.291,71 costo della manodopera (compone la base d'asta) e € 77.097,76 oneri della sicurezza (non ribassabili). Base d'asta soggetta a ribasso (lavori + manodopera): € 802.902,24 oltre IVA.",
+    "durata": "536 giorni naturali e consecutivi dalla data del verbale di consegna dei lavori (o dall'ultimo verbale di consegna parziale)",
+    "lotti": [],
+    "piattaforma": "START - Sistema Telematico Acquisti Regionale della Toscana, https://start.toscana.it",
+    "sopralluogo": {
+      "previsto": false,
+      "obbligatorio": false,
+      "dettagli": "Il disciplinare dice solo \"Non è previsto il sopralluogo obbligatorio\" (art. 11). Non indica modalità per un eventuale sopralluogo facoltativo."
+    }
+  },
+  "riassunto": "Lavori di riqualificazione del complesso ex Macelli a Monteroni d'Arbia (SI), gara gestita dalla SUA della Provincia di Siena per il Comune: importo complessivo € 880.000,00, di cui € 802.902,24 di base d'asta soggetta a ribasso (compresi € 323.291,71 di manodopera) e € 77.097,76 di oneri della sicurezza, contratto a misura e 536 giorni di lavori. Servono la SOA OG1 classifica III e OG11 classifica I (per la OG11, sotto i 150.000 euro, bastano i requisiti dell'art. 28 dell'Allegato II.12); niente garanzia provvisoria, contributo ANAC di € 90,00. Vince il prezzo più basso (ribasso unico con tre decimali), con esclusione automatica delle offerte anomale se le offerte ammesse sono almeno 5 e apertura delle offerte economiche prima delle buste amministrative. Offerte su START entro le ore 12:00 del 03.04.2026, quesiti entro il 24.03.2026. I punti più delicati: indicare nell'offerta i costi della manodopera e gli oneri aziendali per la sicurezza e firmare l'impegno ad assumere giovani e donne (Modulo A.5), perché se mancano si è esclusi senza possibilità di rimediare.",
+  "scadenze": [
+    {
+      "evento": "Termine per inviare i quesiti (richieste di chiarimento)",
+      "data": "2026-03-24",
+      "ora": "",
+      "note": "Solo per iscritto, dalla sezione \"Richiesta chiarimenti\" di START, in italiano. Ora non indicata. Non sono ammesse richieste telefoniche e non si risponde a quesiti sul possesso dei requisiti.",
+      "rif": { "sezione": "2.2 Chiarimenti", "pagina": 6 }
+    },
+    {
+      "evento": "Pubblicazione delle risposte ai chiarimenti",
+      "data": "",
+      "ora": "",
+      "note": "Almeno 6 giorni prima della scadenza delle offerte, nella sezione \"CHIARIMENTI\" di START.",
+      "rif": { "sezione": "2.2 Chiarimenti", "pagina": 6 }
+    },
+    {
+      "evento": "Scadenza presentazione offerte",
+      "data": "2026-04-03",
+      "ora": "12:00",
+      "note": "A pena di inammissibilità. Solo tramite START: la piattaforma non accetta offerte dopo questo orario e fa fede l'orario registrato dal sistema.",
+      "rif": { "sezione": "13. Modalità di presentazione della documentazione", "pagina": 19 }
+    },
+    {
+      "evento": "Prima seduta di gara",
+      "data": "2026-04-07",
+      "ora": "09:00",
+      "note": "Presso la Provincia di Siena, Piazza Duomo 9, Siena. Senza pubblico: la gara si svolge su START. Variazioni e nuove sedute comunicate nel dettaglio gara su START.",
+      "rif": { "sezione": "17. Svolgimento delle operazioni di gara", "pagina": 27 }
+    },
+    {
+      "evento": "Risposta al soccorso istruttorio",
+      "data": "",
+      "ora": "",
+      "note": "Termine assegnato dalla stazione appaltante: non meno di 5 e non più di 10 giorni. Se scade inutilmente si è esclusi.",
+      "rif": { "sezione": "20. Soccorso istruttorio", "pagina": 31 }
+    },
+    {
+      "evento": "Sostituzione dell'impresa ausiliaria (se richiesta)",
+      "data": "",
+      "ora": "",
+      "note": "Entro il termine fissato dalla stazione appaltante, non oltre 10 giorni dalla richiesta. Il mancato rispetto comporta l'esclusione.",
+      "rif": { "sezione": "8. Avvalimento", "pagina": 17 }
+    },
+    {
+      "evento": "Giustificazioni in caso di verifica di anomalia",
+      "data": "",
+      "ora": "",
+      "note": "Massimo 15 giorni dal ricevimento della richiesta via PEC. Eventuale convocazione con almeno 3 giorni di anticipo.",
+      "rif": { "sezione": "18. Verifica di anomalia dell'offerta", "pagina": 29 }
+    },
+    {
+      "evento": "Validità dell'offerta",
+      "data": "",
+      "ora": "",
+      "note": "180 giorni dalla scadenza del termine di presentazione delle offerte, salvo proroghe richieste dalla stazione appaltante.",
+      "rif": { "sezione": "13. Modalità di presentazione della documentazione", "pagina": 20 }
+    },
+    {
+      "evento": "Stipula del contratto",
+      "data": "",
+      "ora": "",
+      "note": "Entro 30 giorni da quando l'aggiudicazione diventa efficace. Non si applica il termine dilatorio (stand still).",
+      "rif": { "sezione": "19. Aggiudicazione dell'appalto e stipula del contratto", "pagina": 29 }
+    },
+    {
+      "evento": "Pagamento dell'anticipazione del 20%",
+      "data": "",
+      "ora": "",
+      "note": "Entro 15 giorni dall'effettivo inizio dei lavori accertato dal RUP (rif. art. 23 del CSA).",
+      "rif": { "sezione": "5. Corrispettivo - Anticipazione - Pagamenti in acconto - Revisione dei prezzi", "pagina": 9 }
+    },
+    {
+      "evento": "Trasmissione del contratto di subappalto",
+      "data": "",
+      "ora": "",
+      "note": "Almeno 20 giorni prima dell'inizio effettivo delle prestazioni subappaltate, insieme alla dichiarazione del subappaltatore sui requisiti.",
+      "rif": { "sezione": "9. Subappalto", "pagina": 18 }
+    },
+    {
+      "evento": "Esecuzione dei lavori",
+      "data": "",
+      "ora": "",
+      "note": "536 giorni naturali e consecutivi dal verbale di consegna dei lavori (o dall'ultimo verbale di consegna parziale).",
+      "rif": { "sezione": "4.1 Termine di esecuzione dei lavori", "pagina": 9 }
+    },
+    {
+      "evento": "Consegna relazione di genere e certificazione disabili (imprese con 15-50 dipendenti)",
+      "data": "",
+      "ora": "",
+      "note": "Entro 6 mesi dalla conclusione del contratto: relazione sul personale maschile e femminile, certificazione art. 17 L. 68/1999 e relazione sugli obblighi della L. 68/1999.",
+      "rif": { "sezione": "7.2.4 Clausola sociale - lett. b) e c)", "pagina": 16 }
+    }
+  ],
+  "requisiti": [
+    {
+      "categoria": "generale",
+      "requisito": "Assenza delle cause di esclusione (artt. 94 e 95 del Codice)",
+      "dettaglio": "Le cause dell'art. 94 escludono automaticamente; quelle dell'art. 95 sono valutate in contraddittorio. In caso di consorzi valgono anche per le consorziate esecutrici e per quelle che prestano i requisiti. Ammesso il self cleaning (art. 96), da dichiarare nel DGUE.",
+      "dimostrazione": "DGUE (Parte III); verifica della stazione appaltante tramite FVOE 2.0",
+      "rif": { "sezione": "7.1 Requisiti di ordine generale e altre cause di esclusione", "pagina": 11 }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Nessun incarico a ex dipendenti pubblici (pantouflage)",
+      "dettaglio": "Esclusi gli operatori che hanno affidato incarichi, in violazione dell'art. 53, c. 16-ter, D.Lgs. 165/2001, a ex dipendenti che negli ultimi tre anni hanno esercitato poteri autoritativi o negoziali presso l'amministrazione affidante.",
+      "dimostrazione": "",
+      "rif": { "sezione": "7.1 - Altre cause di esclusione", "pagina": 11 }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Accettazione e rispetto del Patto di integrità",
+      "dettaglio": "La mancata accettazione delle clausole del patto di integrità o il loro mancato rispetto è causa di esclusione (art. 83-bis D.Lgs. 159/2011).",
+      "dimostrazione": "Patto d'integrità firmato digitalmente e caricato su START",
+      "rif": { "sezione": "7.1 - Altre cause di esclusione", "pagina": 12 }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Iscrizione alla white list della Prefettura (attività a rischio di infiltrazione mafiosa)",
+      "dettaglio": "Per lavorazioni rientranti nelle attività a maggior rischio (art. 1, c. 53, L. 190/2012): iscrizione nella white list della Prefettura della provincia della sede, oppure domanda di iscrizione già presentata. Pena l'esclusione. Vale anche per i subappaltatori.",
+      "dimostrazione": "Dichiarazione in gara (par. 7.2.3)",
+      "rif": { "sezione": "7.1 - Altre cause di esclusione", "pagina": 12 }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Regolarità con le norme sul lavoro dei disabili (L. 68/1999)",
+      "dettaglio": "Il legale rappresentante deve dichiarare, già in fase di offerta, di essere in regola con le norme sul diritto al lavoro delle persone con disabilità (art. 17 L. 68/1999).",
+      "dimostrazione": "Dichiarazione del legale rappresentante in sede di offerta",
+      "rif": { "sezione": "7.2.4 Clausola sociale", "pagina": 16 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Rapporto sulla situazione del personale (imprese con oltre 50 dipendenti)",
+      "dettaglio": "Chi occupa oltre 50 dipendenti deve consegnare in gara copia dell'ultimo rapporto periodico sul personale maschile e femminile (art. 46 D.Lgs. 198/2006), con attestazione di conformità a quello trasmesso alle RSA e alla consigliera/consigliere regionale di parità. Altrimenti esclusione (sanabile solo se il rapporto era già redatto e trasmesso prima della scadenza offerte).",
+      "dimostrazione": "Copia del rapporto in PDF firmata digitalmente dal legale rappresentante (par. 14.6)",
+      "rif": { "sezione": "7.1 - Altre cause di esclusione", "pagina": 12 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Relazione di genere in appalti precedenti (imprese con 15-50 dipendenti)",
+      "dettaglio": "Esclusi gli operatori con 15-50 dipendenti che, nei 12 mesi precedenti la scadenza offerte, non hanno consegnato alla stazione appaltante di un precedente appalto la relazione dell'art. 47, c. 3, D.L. 77/2021 (o art. 1, c. 2, Allegato II.3 del Codice).",
+      "dimostrazione": "",
+      "rif": { "sezione": "7.1 - Altre cause di esclusione", "pagina": 12 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Impegno ad assumere giovani e donne",
+      "dettaglio": "Impegno, in caso di aggiudicazione, a riservare almeno il 20% delle eventuali nuove assunzioni per l'appalto all'occupazione giovanile e almeno il 5% all'occupazione femminile. L'omissione è causa di esclusione non sanabile con soccorso istruttorio.",
+      "dimostrazione": "Modulo A.5 - Obbligo assunzione giovani e donne",
+      "rif": { "sezione": "7.2.4 Clausola sociale - lett. d)", "pagina": 16 }
+    },
+    {
+      "categoria": "idoneita_professionale",
+      "requisito": "Iscrizione al Registro delle Imprese o all'Albo delle Imprese artigiane",
+      "dettaglio": "Per attività pertinenti con l'oggetto della gara. Operatori di altri Stati UE: iscrizione in uno dei registri dell'Allegato II.11 del Codice. Non ammesso l'avvalimento per questo requisito.",
+      "dimostrazione": "Acquisita d'ufficio dalla stazione appaltante tramite FVOE 2.0",
+      "rif": { "sezione": "7.2.1 Requisiti di idoneità professionale", "pagina": 12 }
+    },
+    {
+      "categoria": "qualificazione_SOA",
+      "requisito": "SOA categoria OG1 classifica III (prevalente)",
+      "dettaglio": "OG1 Edifici civili e industriali, classifica III o superiore, per € 786.595,45 (categoria prevalente). Attestazione in corso di validità.",
+      "dimostrazione": "Attestazione SOA; DGUE (Parte IV); verifica tramite FVOE 2.0",
+      "rif": { "sezione": "7.2.2 Requisiti di capacità economico-finanziaria e tecnico-professionale", "pagina": 12 }
+    },
+    {
+      "categoria": "qualificazione_SOA",
+      "requisito": "SOA categoria OG11 classifica I (scorporabile) o requisiti alternativi",
+      "dettaglio": "OG11 Impianti tecnologici, classifica I o superiore, per € 93.404,55 (scorporabile, subappaltabile al 100%). Essendo sotto i 150.000 euro, in alternativa alla SOA bastano i requisiti dell'art. 28 dell'Allegato II.12.",
+      "dimostrazione": "Attestazione SOA, oppure autodichiarazione dei requisiti dell'art. 28 Allegato II.12 (in fase di gara)",
+      "rif": { "sezione": "3.6 Importo dell'appalto", "pagina": 8 }
+    },
+    {
+      "categoria": "qualificazione_SOA",
+      "requisito": "Se si subappalta la OG11: SOA OG1 che copra anche quell'importo",
+      "dettaglio": "In caso di subappalto della categoria scorporabile, l'operatore qualificato nella prevalente deve coprire con la propria qualifica anche l'importo subappaltato: serve la SOA OG1 classifica III o superiore.",
+      "dimostrazione": "Attestazione SOA",
+      "rif": { "sezione": "3.6 Importo dell'appalto", "pagina": 8 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Raggruppamenti e consorzi: requisiti posseduti nel complesso",
+      "dettaglio": "RTI e consorzi ordinari sono ammessi se nel complesso hanno i requisiti, fermo che ogni esecutore deve essere qualificato per la parte che esegue. L'incremento di un quinto della classifica vale per ogni impresa raggruppata solo se qualificata per almeno un quinto dell'importo a base di gara (non per la mandataria ai fini del requisito minimo dell'art. 30 Allegato II.12).",
+      "dimostrazione": "DGUE di ciascun componente",
+      "rif": { "sezione": "7.2.2 Requisiti di capacità economico-finanziaria e tecnico-professionale", "pagina": 13 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Cooptazione: limite del 20%",
+      "dettaglio": "Ammessa (art. 68, c. 12): le imprese cooptate possono eseguire lavori per non più del 20% dell'importo complessivo e devono avere qualificazioni almeno pari all'importo dei lavori loro affidati.",
+      "dimostrazione": "Modulo A.6 - Scheda cooptazione",
+      "rif": { "sezione": "6. Soggetti ammessi - Cooptazione", "pagina": 10 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Imprese in crisi: avvalimento obbligatorio in pendenza di concordato",
+      "dettaglio": "Tra il deposito della domanda (art. 40 Codice della crisi) e il decreto dell'art. 47 serve sempre l'avvalimento dei requisiti di un altro soggetto. Non serve dopo l'ammissione al concordato preventivo; in caso di concordato con continuità aziendale vanno dichiarati nel Modulo A.3 gli estremi dei provvedimenti.",
+      "dimostrazione": "Contratto di avvalimento; dichiarazioni nel Modulo A.3",
+      "rif": { "sezione": "8. Avvalimento", "pagina": 17 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Contratto collettivo applicato (CCNL edilizia)",
+      "dettaglio": "CCNL indicato: settore Edilizia, ATECO 43.39.00, codice CNEL F015. Sono considerati equivalenti F012, F015 e F018. Si può applicare un CCNL diverso se garantisce le stesse tutele. Va dichiarato il CCNL applicato.",
+      "dimostrazione": "Dichiarazione in gara (par. 7.2.3); se CCNL diverso, relazione di equivalenza nell'offerta economica (par. 15.3)",
+      "rif": { "sezione": "3.6 Importo dell'appalto", "pagina": 7 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Patente a punti per la sicurezza nei cantieri",
+      "dettaglio": "Le imprese con SOA in classifica inferiore alla III dovranno avere la \"patente a punti\" (art. 27 D.Lgs. 81/2008, D.M. 132/2024) per operare nel cantiere. Riguarda ad esempio mandanti o subappaltatori.",
+      "dimostrazione": "",
+      "rif": { "sezione": "21. Ulteriori informazioni - Patente a punti", "pagina": 32 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Dotazioni per partecipare su START",
+      "dettaglio": "Firma digitale valida del legale rappresentante (o di chi ha poteri di firma), SPID/CIE/CNS per l'accesso, domicilio digitale (PEC) presente negli indici ufficiali e registrato su START.",
+      "dimostrazione": "",
+      "rif": { "sezione": "1.2 Dotazioni tecniche", "pagina": 4 }
+    }
+  ],
+  "documenti": [
+    {
+      "busta": "amministrativa",
+      "documento": "Domanda di partecipazione (generata da START)",
+      "descrizione": "Si compila online su START (passo 1 \"Forma di partecipazione/Dati identificativi\" e passo 3 \"Modelli dinamici\"), si scarica, si firma e si ricarica. Indicare i dati di tutti i soggetti dell'art. 94, c. 3 (titolare, soci, amministratori, direttore tecnico, socio unico...). Va in bollo da € 16,00. In RTI costituendo ogni impresa presenta la propria domanda. Per modificarla bisogna rigenerarla dal form.",
+      "obbligatorio": true,
+      "firma": "Firma digitale del titolare, legale rappresentante o procuratore; in RTI/consorzio/GEIE non ancora costituiti, di tutti i componenti; se costituiti, della mandataria/capofila",
+      "rif": { "sezione": "14.1 Domanda di partecipazione", "pagina": 20 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "DGUE (compilato su START)",
+      "descrizione": "Compilato sulla piattaforma (Parti II, III, IV e VI), scaricato in PDF, firmato e ricaricato. Va presentato da ogni componente di RTI/consorzi ordinari/GEIE, da consorzio e consorziate esecutrici o che prestano i requisiti, dalle retiste e dall'impresa ausiliaria. Dichiarare i fatti dell'art. 95 degli ultimi tre anni e l'eventuale ricorso a subappalto e avvalimento.",
+      "obbligatorio": true,
+      "firma": "Firma digitale del titolare, legale rappresentante o procuratore",
+      "rif": { "sezione": "14.2 Modello DGUE", "pagina": 22 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Modulo A.3 - Dichiarazioni integrative al DGUE",
+      "descrizione": "Dichiarazioni integrative di ogni concorrente (e di ogni impresa del raggruppamento costituendo e dei consorzi stabili). Le imprese in concordato con continuità aziendale vi indicano gli estremi dei provvedimenti di ammissione e autorizzazione.",
+      "obbligatorio": true,
+      "firma": "Firma digitale del legale rappresentante o procuratore",
+      "rif": { "sezione": "14.3 Modulo A.3 - Dichiarazioni integrative al DGUE", "pagina": 23 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Modulo A.4 - Dichiarazioni consorziate/ausiliarie",
+      "descrizione": "Solo per consorziata esecutrice indicata dal consorzio o impresa ausiliaria: dati generali e dichiarazioni non contenute nel DGUE. Per l'ausiliaria contiene anche l'impegno a mettere a disposizione le risorse per tutta la durata dell'appalto.",
+      "obbligatorio": false,
+      "firma": "Firma digitale del legale rappresentante o procuratore della consorziata/ausiliaria",
+      "rif": { "sezione": "14.4 Modulo A.4 - Dichiarazioni consorziate - ausiliarie", "pagina": 23 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Modulo A.5 - Obbligo assunzione giovani e donne",
+      "descrizione": "Impegno a destinare almeno il 20% delle eventuali assunzioni a giovani e almeno il 5% a donne. Lo presenta ogni concorrente, ogni componente di RTI/consorzio ordinario/GEIE, le retiste e, per i consorzi stabili/cooperativi/artigiani, il consorzio. Se manca o è ambiguo: esclusione, non sanabile.",
+      "obbligatorio": true,
+      "firma": "Non specificato nel paragrafo; regola generale: firma digitale o altra firma elettronica qualificata/avanzata (art. 13)",
+      "rif": { "sezione": "14.5 Modulo A.5 Obbligo assunzione giovani e donne", "pagina": 23 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Copia dell'ultimo rapporto sulla situazione del personale",
+      "descrizione": "Solo per chi ha oltre 50 dipendenti: copia dell'ultimo rapporto ex art. 46 D.Lgs. 198/2006 con attestazione di conformità a quello trasmesso alle RSA e alla consigliera/consigliere regionale di parità (o della contestuale trasmissione, se in ritardo). In PDF.",
+      "obbligatorio": false,
+      "firma": "Firma digitale del legale rappresentante",
+      "rif": { "sezione": "14.6 Copia dell'ultimo rapporto sulla situazione del personale", "pagina": 23 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Ricevuta di pagamento dell'imposta di bollo (€ 16,00)",
+      "descrizione": "Bollo sulla domanda: F24 ELIDE (codice tributo 1573, con codici fiscali e CIG), marca cartacea annullata con il CIG (allegare copia PDF con numero seriale), @e.bollo, o bonifico per gli operatori esteri. In RTI costituendo paga solo la mandataria. Se manca non si è esclusi, ma si viene segnalati all'Agenzia delle Entrate.",
+      "obbligatorio": true,
+      "firma": "",
+      "rif": { "sezione": "14.8 Imposta di bollo", "pagina": 23 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Patto d'integrità",
+      "descrizione": "Scaricarlo, firmarlo per accettazione e caricarlo nello spazio \"Patto d'Integrità\". La mancata accettazione è causa di esclusione.",
+      "obbligatorio": true,
+      "firma": "Firma digitale (il paragrafo non specifica il firmatario)",
+      "rif": { "sezione": "14.10 Patto d'integrità", "pagina": 24 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Contratto di avvalimento",
+      "descrizione": "Solo in caso di avvalimento, per ogni ausiliaria. In originale o copia autentica, in forma scritta, deve indicare in modo specifico le risorse e i mezzi prestati, la durata e se serve ad acquisire un requisito o a migliorare l'offerta. Se mancano le risorse il contratto è nullo e non si può sanare.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "14 - Documentazione da presentare in casi specifici", "pagina": 24 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "DGUE dell'impresa ausiliaria",
+      "descrizione": "Solo in caso di avvalimento: DGUE di ciascuna ausiliaria.",
+      "obbligatorio": false,
+      "firma": "Firma digitale del legale rappresentante o procuratore dell'ausiliaria",
+      "rif": { "sezione": "14 - Documentazione da presentare in casi specifici", "pagina": 24 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Attestazione SOA dell'impresa ausiliaria",
+      "descrizione": "Solo in caso di avvalimento riguardante i lavori: scansione dell'attestazione SOA in corso di validità dell'ausiliaria.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "14 - Documentazione da presentare in casi specifici", "pagina": 24 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Mandato collettivo irrevocabile (RTI già costituito)",
+      "descrizione": "Copia del mandato collettivo irrevocabile con rappresentanza conferito alla mandataria, per atto pubblico o scrittura privata autenticata.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "14 - Documentazione da presentare in casi specifici", "pagina": 24 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Atto costitutivo e statuto (consorzio ordinario o GEIE già costituito)",
+      "descrizione": "Copia dell'atto costitutivo e dello statuto, con indicazione del capofila.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "14 - Documentazione da presentare in casi specifici", "pagina": 25 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione di impegno a costituire il raggruppamento (RTI/consorzio/GEIE non costituiti)",
+      "descrizione": "Resa da ciascun concorrente: a chi sarà conferito il mandato con rappresentanza e impegno a conformarsi all'art. 68 del Codice in caso di aggiudicazione.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "14 - Documentazione da presentare in casi specifici", "pagina": 25 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Contratto di rete e documenti della rete",
+      "descrizione": "Solo per aggregazioni di rete: copia del contratto di rete e, a seconda del tipo di rete, indicazione dell'organo comune, dichiarazione delle imprese per cui la rete concorre, mandato collettivo o dichiarazioni di impegno.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "14 - Documentazione da presentare in casi specifici", "pagina": 25 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Modulo A.6 - Scheda cooptazione",
+      "descrizione": "Solo in caso di cooptazione: dati generali dell'impresa cooptata (e del consorzio e consorziata esecutrice, se si coopta un consorzio). Lo carica il concorrente.",
+      "obbligatorio": false,
+      "firma": "Firma digitale del titolare, legale rappresentante o procuratore dell'impresa cooptata",
+      "rif": { "sezione": "14 - Documentazione da presentare in casi specifici - Cooptazione", "pagina": 25 }
+    },
+    {
+      "busta": "economica",
+      "documento": "Offerta economica (generata da START)",
+      "descrizione": "Ribasso percentuale in cifre con tre decimali sulla base di € 802.902,24 oltre IVA (comprende € 323.291,71 di manodopera). Indicare, a pena di esclusione, i costi della manodopera e gli oneri aziendali per la sicurezza. Si compila al passo 2 di START, si scarica, si firma senza modificarla e si ricarica. Non ammesse offerte in aumento, indeterminate o incomplete.",
+      "obbligatorio": true,
+      "firma": "Firma digitale del titolare, legale rappresentante o procuratore; in RTI/consorzio/GEIE non costituiti, di tutti i legali rappresentanti; se costituiti, basta la mandataria",
+      "rif": { "sezione": "15.1 Offerta economica", "pagina": 25 }
+    },
+    {
+      "busta": "economica",
+      "documento": "Pagamento del contributo ANAC",
+      "descrizione": "Il contributo di € 90,00 è inserito nella busta economica per permettere la verifica prima dell'apertura delle offerte.",
+      "obbligatorio": true,
+      "firma": "",
+      "rif": { "sezione": "15.2 Pagamento del contributo all'ANAC", "pagina": 26 }
+    },
+    {
+      "busta": "economica",
+      "documento": "Relazione di equivalenza del CCNL",
+      "descrizione": "Solo se si applica un CCNL diverso da quello indicato (Edilizia F015): relazione che dimostra l'equivalenza delle tutele, da caricare nello spazio \"Relazione equivalenza CCNL\". Il disciplinare \"invita\" ad allegarla.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.3 Relazione di equivalenza", "pagina": 26 }
+    }
+  ],
+  "garanzie_e_costi": [
+    {
+      "voce": "Garanzia provvisoria",
+      "importo": "Non richiesta",
+      "note": "Ai sensi dell'art. 53, c. 1, D.Lgs. 36/2023.",
+      "rif": { "sezione": "10. Garanzia a corredo dell'offerta", "pagina": 19 }
+    },
+    {
+      "voce": "Contributo ANAC",
+      "importo": "€ 90,00",
+      "note": "Da pagare secondo la delibera ANAC n. 598 del 30.12.2024 tramite il portale dei pagamenti ANAC. È condizione di ammissibilità: se manca si può regolarizzare con soccorso istruttorio, altrimenti l'offerta è inammissibile.",
+      "rif": { "sezione": "12. Pagamento del contributo a favore dell'ANAC", "pagina": 19 }
+    },
+    {
+      "voce": "Imposta di bollo sulla domanda",
+      "importo": "€ 16,00",
+      "note": "F24 ELIDE (codice tributo 1573), marca da bollo annullata con il CIG, @e.bollo o bonifico (solo esteri). In RTI costituendo paga solo la mandataria.",
+      "rif": { "sezione": "14.8 Imposta di bollo", "pagina": 23 }
+    },
+    {
+      "voce": "Garanzia definitiva",
+      "importo": "5% dell'importo contrattuale",
+      "note": "Richiesta all'aggiudicatario (art. 117 e art. 53, c. 4, del Codice).",
+      "rif": { "sezione": "19. Aggiudicazione dell'appalto e stipula del contratto", "pagina": 29 }
+    },
+    {
+      "voce": "Spese contrattuali e imposte",
+      "importo": "Non indicato",
+      "note": "A carico dell'aggiudicatario tutte le spese contrattuali e gli oneri fiscali, compresa l'eventuale imposta di registro.",
+      "rif": { "sezione": "19. Aggiudicazione dell'appalto e stipula del contratto", "pagina": 30 }
+    },
+    {
+      "voce": "Penali e premio di accelerazione",
+      "importo": "Indicato nel capitolato, non nel disciplinare",
+      "note": "Il disciplinare rimanda all'art. 18 del Capitolato speciale d'appalto.",
+      "rif": { "sezione": "3.8 Penali e premio di accelerazione", "pagina": 9 }
+    }
+  ],
+  "valutazione": {
+    "punteggio_tecnico": 0,
+    "punteggio_economico": 0,
+    "soglia_sbarramento": "",
+    "criteri": []
+  },
+  "attenzione": [
+    {
+      "livello": "esclusione",
+      "titolo": "Scadenza offerte: 03.04.2026 ore 12:00, solo su START",
+      "spiegazione": "La piattaforma non accetta offerte dopo l'orario e fa fede l'orario di sistema. Il caricamento è a rischio del concorrente: iniziare con anticipo (file max 150 MB ciascuno). L'offerta è presentata solo quando START mostra il messaggio di conferma di corretta ricezione.",
+      "rif": { "sezione": "13. Modalità di presentazione della documentazione", "pagina": 19 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Indicare costi della manodopera e oneri aziendali di sicurezza",
+      "spiegazione": "Nell'offerta economica vanno indicati, a pena di esclusione, i propri costi della manodopera e gli oneri aziendali per la sicurezza (art. 108, c. 9). Il soccorso istruttorio non vale per l'offerta economica.",
+      "rif": { "sezione": "15.1 Offerta economica", "pagina": 26 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Impegno assunzioni giovani (20%) e donne (5%): non sanabile",
+      "spiegazione": "Se il Modulo A.5 manca o l'impegno è ambiguo, si è esclusi senza possibilità di soccorso istruttorio. Va presentato da ogni impresa del raggruppamento.",
+      "rif": { "sezione": "7.2.4 Clausola sociale - lett. d)", "pagina": 16 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Esclusione automatica delle offerte anomale",
+      "spiegazione": "Se le offerte ammesse sono almeno 5, è escluso in automatico chi offre un ribasso pari o superiore alla soglia di anomalia calcolata con il Metodo A (Allegato II.2). Un ribasso troppo aggressivo fa perdere la gara. Con meno di 5 offerte si applica la verifica dell'art. 110 (giustificazioni entro 15 giorni).",
+      "rif": { "sezione": "16. Criterio di aggiudicazione", "pagina": 27 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Qualificazione SOA OG1 III + OG11 I",
+      "spiegazione": "Servono OG1 classifica III e OG11 classifica I (o i requisiti dell'art. 28 Allegato II.12 per la OG11). Se si vuole subappaltare la OG11 senza averla, la SOA OG1 deve coprire anche quell'importo (classifica III o superiore).",
+      "rif": { "sezione": "3.6 Importo dell'appalto", "pagina": 8 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Offerte in aumento o incomplete non ammesse",
+      "spiegazione": "Non sono ammesse offerte in aumento rispetto alla base d'asta, né espresse in modo indeterminato o incompleto. Il ribasso va scritto con tre cifre decimali.",
+      "rif": { "sezione": "15.1 Offerta economica", "pagina": 26 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "White list della Prefettura",
+      "spiegazione": "Per le lavorazioni a rischio di infiltrazione mafiosa bisogna essere iscritti alla white list della Prefettura o aver già presentato domanda, pena l'esclusione. Vale anche per i subappaltatori.",
+      "rif": { "sezione": "7.1 - Altre cause di esclusione", "pagina": 12 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Obblighi sul personale in base al numero di dipendenti",
+      "spiegazione": "Oltre 50 dipendenti: caricare in gara copia dell'ultimo rapporto sul personale (art. 46 D.Lgs. 198/2006), altrimenti esclusione (rimediabile solo se il rapporto era già redatto e trasmesso prima della scadenza). Da 15 a 50 dipendenti: esclusione se negli ultimi 12 mesi non si è consegnata la relazione di genere in un precedente appalto.",
+      "rif": { "sezione": "7.1 - Altre cause di esclusione", "pagina": 12 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Patto di integrità da firmare",
+      "spiegazione": "La mancata accettazione del patto di integrità è causa di esclusione. Scaricarlo, firmarlo digitalmente e caricarlo nello spazio dedicato.",
+      "rif": { "sezione": "7.1 - Altre cause di esclusione", "pagina": 12 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Contributo ANAC di € 90,00",
+      "spiegazione": "Il pagamento è condizione di ammissibilità e viene verificato per tutti prima di aprire le offerte economiche. Se manca si può regolarizzare con soccorso istruttorio, ma se non si rispetta il termine l'offerta è inammissibile. Pagare prima della scadenza.",
+      "rif": { "sezione": "12. Pagamento del contributo a favore dell'ANAC", "pagina": 19 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Non partecipare in più forme",
+      "spiegazione": "Partecipare sia da soli sia in RTI/consorzio/rete, o in più raggruppamenti, o come consorziata designata e in altra forma, porta all'esclusione se le offerte risultano riconducibili a un unico centro decisionale. Con avvalimento premiale ausiliaria e concorrente non possono partecipare entrambi.",
+      "rif": { "sezione": "6. Soggetti ammessi in forma singola e associata", "pagina": 9 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Contratto di avvalimento completo",
+      "spiegazione": "L'avvalimento non vale per requisiti generali e di idoneità professionale. Il contratto deve indicare in modo specifico le risorse prestate: se mancano è nullo e non sanabile. In caso di sostituzione dell'ausiliaria, il termine è al massimo 10 giorni, pena l'esclusione.",
+      "rif": { "sezione": "8. Avvalimento", "pagina": 17 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Subappalto: dichiararlo in gara, OG1 al massimo al 50%",
+      "spiegazione": "Le lavorazioni da subappaltare vanno indicate nei documenti di gara (DGUE), altrimenti il subappalto è vietato. OG1 subappaltabile al 50%, OG11 al 100%. Almeno il 20% delle prestazioni subappaltabili va affidato a PMI, salvo diversa soglia motivata nell'offerta.",
+      "rif": { "sezione": "9. Subappalto", "pagina": 18 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Inversione procedimentale: prima si aprono le offerte economiche",
+      "spiegazione": "Dopo la verifica del contributo ANAC si aprono le offerte economiche; la documentazione amministrativa viene controllata solo per il primo in graduatoria. Se si arriva primi, ogni errore nella busta amministrativa diventa decisivo: prepararla comunque completa.",
+      "rif": { "sezione": "17. Svolgimento delle operazioni di gara", "pagina": 28 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Quesiti entro il 24.03.2026, solo su START",
+      "spiegazione": "Ora non indicata: meglio inviarli prima. Niente quesiti telefonici. La stazione appaltante non risponde a domande sul possesso dei requisiti: sono valutati solo dal seggio di gara.",
+      "rif": { "sezione": "2.2 Chiarimenti", "pagina": 6 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Manodopera non ribassabile (€ 323.291,71)",
+      "spiegazione": "Il costo della manodopera fa parte della base d'asta ma non è ribassabile, salvo dimostrare che il ribasso deriva da una organizzazione aziendale più efficiente o da sgravi contributivi senza penalizzare i lavoratori.",
+      "rif": { "sezione": "15.1 Offerta economica", "pagina": 26 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "CCNL edilizia F015 o equivalente",
+      "spiegazione": "Il CCNL indicato è Edilizia (CNEL F015); equivalenti F012, F015, F018. Se si applica un contratto diverso, allegare la relazione di equivalenza delle tutele nell'offerta economica.",
+      "rif": { "sezione": "3.6 Importo dell'appalto", "pagina": 8 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "CIG non riportato nel disciplinare",
+      "spiegazione": "Il disciplinare non indica il CIG, che serve per il bollo (F24 ELIDE o marca annullata) e per il pagamento ANAC. Recuperarlo dal bando o dalla pagina della gara su START.",
+      "rif": { "sezione": "14.8 Imposta di bollo", "pagina": 24 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Tempi di esecuzione e penali nel capitolato",
+      "spiegazione": "I lavori durano 536 giorni dalla consegna. Penali e premio di accelerazione non sono nel disciplinare: leggere l'art. 18 del Capitolato prima di fare il prezzo.",
+      "rif": { "sezione": "3.8 Penali e premio di accelerazione", "pagina": 9 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Dopo l'aggiudicazione: garanzia del 5% e stipula in 30 giorni",
+      "spiegazione": "Garanzia definitiva pari al 5% dell'importo contrattuale. Stipula entro 30 giorni dall'aggiudicazione efficace, senza stand still; il ritardo per colpa dell'aggiudicatario può far revocare l'aggiudicazione. Spese contrattuali e imposte a carico dell'impresa.",
+      "rif": { "sezione": "19. Aggiudicazione dell'appalto e stipula del contratto", "pagina": 29 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Modificare documenti generati da START",
+      "spiegazione": "Domanda e offerta economica sono generate dal sistema: per cambiarle va ripetuta la compilazione del form e generato un nuovo documento. L'offerta economica va firmata senza modifiche. In RTI costituendo deve firmarla ogni impresa.",
+      "rif": { "sezione": "15. Note per l'inserimento dei dati e la presentazione dell'offerta", "pagina": 27 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Patente a punti per imprese con SOA sotto la III",
+      "spiegazione": "Le imprese con SOA in classifica inferiore alla III (es. mandanti o subappaltatori) dovranno avere la patente a punti per lavorare in cantiere.",
+      "rif": { "sezione": "21. Ulteriori informazioni - Patente a punti", "pagina": 32 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Anticipazione del 20% e revisione prezzi",
+      "spiegazione": "Prevista un'anticipazione del 20% del valore del contratto entro 15 giorni dall'inizio lavori. La revisione prezzi scatta per variazioni oltre il 3% dell'importo complessivo e copre il 90% dell'eccedenza. Contratto a misura.",
+      "rif": { "sezione": "5. Corrispettivo - Anticipazione - Pagamenti in acconto - Revisione dei prezzi", "pagina": 9 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Sopralluogo non obbligatorio",
+      "spiegazione": "Non è previsto il sopralluogo obbligatorio; il disciplinare non dice nulla su sopralluoghi facoltativi.",
+      "rif": { "sezione": "11. Sopralluogo", "pagina": 19 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Aggiudicazione anche con una sola offerta, parità a sorteggio",
+      "spiegazione": "Si può aggiudicare anche con una sola offerta valida. A parità di offerte si sorteggia, senza offerta migliorativa. La stazione appaltante può non aggiudicare se nessuna offerta è conveniente.",
+      "rif": { "sezione": "16. Criterio di aggiudicazione", "pagina": 27 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Incongruenze nel testo",
+      "spiegazione": "La garanzia provvisoria non è richiesta, ma il disciplinare parla comunque di \"validità della garanzia prestata in sede di gara\" (p. 20) e la cita tra le carenze sanabili (p. 30). Al par. 21 la validità dell'offerta è riferita a una \"Lettera\" (p. 31). La numerazione salta dal 14.8 al 14.10. L'indirizzo della piattaforma a p. 2 ha un refuso (\"htp://www.start.toscana.it\"): quello corretto è https://start.toscana.it.",
+      "rif": { "sezione": "13. Modalità di presentazione della documentazione", "pagina": 20 }
+    }
+  ]
+}

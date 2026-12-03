@@ -1,0 +1,786 @@
+{
+  "gara": {
+    "oggetto": "Servizi tecnici a supporto dell'Area Servizi ICT del Politecnico di Milano per l'assistenza tecnologica agli studenti con disabilità e DSA (profilo richiesto: 1 sistemista junior, 1 FTE standard), con servizio svolto a Milano.",
+    "stazione_appaltante": "Politecnico di Milano",
+    "tipo_contratto": "servizi",
+    "procedura": "Procedura aperta telematica (gara europea) ai sensi del D.Lgs. 36/2023",
+    "criterio_aggiudicazione": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo, art. 108 D.Lgs. 36/2023 (90 punti tecnica / 10 punti economica)",
+    "cig": ["B91FCB0C7C"],
+    "cup": "",
+    "importo_base": "€ 138.600,00 IVA esclusa per i primi 36 mesi (base di gara), oneri per la sicurezza da interferenze € 0,00. Valore globale stimato con tutte le opzioni: € 369.600,00 IVA esclusa.",
+    "durata": "36 mesi dalla firma del contratto o dall'avvio anticipato del servizio; opzione di proroga per ulteriori 36 mesi (durata massima 72 mesi), più eventuale proroga tecnica (art. 120 c. 11) fino a € 23.100 oltre IVA.",
+    "lotti": [],
+    "piattaforma": "Sintel, piattaforma di e-procurement di ARIA S.p.A. (Regione Lombardia): https://www.ariaspa.it",
+    "sopralluogo": {
+      "previsto": false,
+      "obbligatorio": false,
+      "dettagli": "Il disciplinare non prevede alcun sopralluogo."
+    }
+  },
+  "riassunto": "Il Politecnico di Milano cerca un fornitore che metta a disposizione un sistemista junior (1 FTE, 220 giorni/anno) per l'assistenza tecnologica agli studenti con disabilità e DSA: base di gara € 138.600,00 IVA esclusa per 36 mesi, prorogabili di altri 36 (valore globale € 369.600,00). Può partecipare solo chi ha almeno € 125.000,00 di fatturato in servizi strettamente analoghi, svolti presso organizzazioni con più di 25.000 utenti e con servizio 24h su 24, 7 giorni su 7 e intervento entro 4 ore, di cui almeno la metà con un solo contratto. Le offerte vanno caricate su Sintel entro il 15/01/2026 alle 14:00. Il prezzo vale solo 10 punti su 100: si vince sulla qualità, soprattutto sui CV del personale (50 punti), e chi resta sotto 35 punti sul criterio B1 o sotto 54 punti tecnici totali viene escluso.",
+  "scadenze": [
+    {
+      "evento": "Ultimo giorno per inviare quesiti (chiarimenti)",
+      "data": "",
+      "ora": "",
+      "note": "Almeno 10 giorni prima della scadenza delle offerte (calcolo indicativo: entro il 05/01/2026). Solo tramite la sezione chiarimenti di Sintel; PEC a pecateneo@cert.polimi.it solo se la piattaforma non funziona.",
+      "rif": { "sezione": "2.2 Chiarimenti", "pagina": 7 }
+    },
+    {
+      "evento": "Pubblicazione delle risposte ai chiarimenti",
+      "data": "",
+      "ora": "",
+      "note": "Almeno 6 giorni prima della scadenza delle offerte (calcolo indicativo: entro il 09/01/2026), su Sintel (\"Documentazione di gara\") e sul sito del Politecnico.",
+      "rif": { "sezione": "2.2 Chiarimenti", "pagina": 8 }
+    },
+    {
+      "evento": "Scadenza presentazione offerte su Sintel",
+      "data": "2026-01-15",
+      "ora": "14:00",
+      "note": "Termine perentorio, a pena di inammissibilità. La piattaforma non accetta offerte oltre l'orario.",
+      "rif": { "sezione": "2.3 Termine presentazione offerte", "pagina": 8 }
+    },
+    {
+      "evento": "Prima seduta telematica",
+      "data": "2026-01-15",
+      "ora": "14:15",
+      "note": "Verifica delle offerte ricevute e della validità della firma digitale.",
+      "rif": { "sezione": "26 Svolgimento delle operazioni di gara", "pagina": 44 }
+    },
+    {
+      "evento": "Apertura delle offerte tecniche",
+      "data": "",
+      "ora": "",
+      "note": "Data e ora comunicate tramite la piattaforma ai concorrenti ammessi.",
+      "rif": { "sezione": "28 Valutazione delle offerte tecniche ed economiche", "pagina": 45 }
+    },
+    {
+      "evento": "Risposta al soccorso istruttorio",
+      "data": "",
+      "ora": "",
+      "note": "Termine assegnato dalla stazione appaltante tra 5 e 10 giorni; se scade inutilmente si è esclusi.",
+      "rif": { "sezione": "15 Soccorso istruttorio", "pagina": 26 }
+    },
+    {
+      "evento": "Risposta ai chiarimenti sull'offerta tecnica o economica",
+      "data": "",
+      "ora": "",
+      "note": "Entro 10 giorni dalla richiesta; i chiarimenti non possono modificare l'offerta.",
+      "rif": { "sezione": "15 Soccorso istruttorio", "pagina": 26 }
+    },
+    {
+      "evento": "Sostituzione dell'impresa ausiliaria (se richiesta)",
+      "data": "",
+      "ora": "",
+      "note": "Entro 10 giorni dalla richiesta della stazione appaltante, pena l'esclusione.",
+      "rif": { "sezione": "7 Avvalimento", "pagina": 19 }
+    },
+    {
+      "evento": "Giustificazioni in caso di offerta anomala",
+      "data": "",
+      "ora": "",
+      "note": "Termine non superiore a 15 giorni dal ricevimento della richiesta del RUP.",
+      "rif": { "sezione": "29 Verifica di anomalia delle offerte", "pagina": 46 }
+    },
+    {
+      "evento": "Fine validità dell'offerta",
+      "data": "",
+      "ora": "",
+      "note": "L'offerta vincola per 180 giorni dalla scadenza del termine di presentazione (calcolo indicativo: fino al 14/07/2026). Se la gara è ancora in corso verrà chiesto di confermarla e di prorogare la garanzia.",
+      "rif": { "sezione": "14.1 Regole per la presentazione dell'offerta", "pagina": 25 }
+    },
+    {
+      "evento": "Invio documenti per la stipula (aggiudicatario)",
+      "data": "",
+      "ora": "",
+      "note": "Entro 10 giorni solari dalla richiesta (conto dedicato, garanzia definitiva, rimborso spese di registrazione, ecc.); altrimenti escussione della garanzia e revoca dell'aggiudicazione.",
+      "rif": { "sezione": "33 Adempimenti per la stipula del contratto", "pagina": 49 }
+    },
+    {
+      "evento": "Stipula del contratto",
+      "data": "",
+      "ora": "",
+      "note": "Non prima di 32 giorni dall'invio dell'ultima comunicazione di aggiudicazione e comunque entro 60 giorni dall'aggiudicazione.",
+      "rif": { "sezione": "30 Aggiudicazione dell'appalto e stipula del contratto", "pagina": 47 }
+    },
+    {
+      "evento": "Comunicazione del conto corrente dedicato",
+      "data": "",
+      "ora": "",
+      "note": "Entro 7 giorni dall'accensione del conto o dal suo primo utilizzo per la commessa; sanzione da 500 a 3.000 euro se omessa o tardiva.",
+      "rif": { "sezione": "31 Obblighi relativi alla tracciabilità dei flussi finanziari", "pagina": 48 }
+    },
+    {
+      "evento": "Relazione di genere e relazione sulla legge 68/1999 (imprese da 15 a 50 dipendenti)",
+      "data": "",
+      "ora": "",
+      "note": "In caso di aggiudicazione, entro 6 mesi dalla stipula del contratto.",
+      "rif": { "sezione": "16.1 Domanda di partecipazione ed eventuale procura", "pagina": 31 }
+    },
+    {
+      "evento": "Risposta alla richiesta di proroga del contratto",
+      "data": "",
+      "ora": "",
+      "note": "Il Politecnico comunica la proroga con almeno 8 mesi di preavviso sulla scadenza; l'appaltatore risponde entro 20 giorni (il silenzio vale come rifiuto) e la proroga si firma entro 60 giorni.",
+      "rif": { "sezione": "3.3 Modifica dei contratti in corso di esecuzione", "pagina": 12 }
+    }
+  ],
+  "requisiti": [
+    {
+      "categoria": "generale",
+      "requisito": "Assenza di cause di esclusione (artt. 94-98 del Codice)",
+      "dettaglio": "Nessuna causa di esclusione automatica (art. 94) o non automatica (art. 95). Vanno dichiarati gravi illeciti e provvedimenti degli ultimi 3 anni prima della pubblicazione del bando, anche se impugnati; è ammesso il self-cleaning (tranne per irregolarità contributive e fiscali).",
+      "dimostrazione": "Dichiarazioni nel DGUE e nella domanda; verifica tramite FVOE.",
+      "rif": { "sezione": "5 Requisiti di ordine generale e altre cause di esclusione", "pagina": 14 }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Divieto di pantouflage (art. 53, c. 16-ter, D.Lgs. 165/2001)",
+      "dettaglio": "Non aver affidato incarichi a ex dipendenti del Politecnico che negli ultimi 3 anni hanno esercitato poteri autoritativi o negoziali.",
+      "dimostrazione": "Dichiarazione nella domanda di partecipazione.",
+      "rif": { "sezione": "5 Requisiti di ordine generale e altre cause di esclusione", "pagina": 15 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Accettazione e rispetto dei Patti di integrità",
+      "dettaglio": "La mancata accettazione o il mancato rispetto dei Patti di integrità del Politecnico è causa di esclusione.",
+      "dimostrazione": "Caricamento dei Patti di integrità (All. 3) firmati digitalmente.",
+      "rif": { "sezione": "5 Requisiti di ordine generale e altre cause di esclusione", "pagina": 15 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Imprese con più di 50 dipendenti: rapporto sulla situazione del personale",
+      "dettaglio": "Consegna, al momento dell'offerta, dell'ultimo rapporto periodico sul personale maschile e femminile (art. 46 D.Lgs. 198/2006), con attestazione di conformità a quello trasmesso alle RSA e ai consiglieri regionali di parità (o di contestuale trasmissione). In RTI/consorzi lo carica ogni impresa obbligata.",
+      "dimostrazione": "Copia del rapporto nel FVOE e nella busta amministrativa (sezione \"ulteriore documentazione amministrativa\").",
+      "rif": { "sezione": "5 Requisiti di ordine generale e altre cause di esclusione", "pagina": 15 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Imprese da 15 a 50 dipendenti: relazione di genere su contratti precedenti",
+      "dettaglio": "Esclusione se, nei 12 mesi prima della scadenza delle offerte, l'impresa non ha consegnato a una stazione appaltante di un precedente contratto la relazione prevista dall'art. 1, c. 2, Allegato II.3 del Codice (o art. 47, c. 3, D.L. 77/2021 per appalti PNRR/PNC).",
+      "dimostrazione": "Dichiarazione nella domanda di partecipazione.",
+      "rif": { "sezione": "5 Requisiti di ordine generale e altre cause di esclusione", "pagina": 16 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Consenso all'accesso al FVOE",
+      "dettaglio": "La stazione appaltante chiede tramite il portale l'accesso al Fascicolo Virtuale dell'Operatore Economico: il mancato consenso o il diniego è motivo di esclusione.",
+      "dimostrazione": "Consenso nella domanda di partecipazione e risposta alla richiesta sul portale.",
+      "rif": { "sezione": "11 Fascicolo virtuale dell'operatore economico", "pagina": 23 }
+    },
+    {
+      "categoria": "idoneita_professionale",
+      "requisito": "Iscrizione al Registro delle Imprese o all'Albo delle Imprese artigiane",
+      "dettaglio": "Iscrizione per attività pertinenti con l'oggetto della gara (per imprese di altri Stati UE: registri dell'Allegato II.11 del Codice). In RTI/consorzi ordinari/GEIE/reti deve averla ogni componente; nei consorzi b), c), d) il consorzio e le consorziate esecutrici. Non si può ottenere con avvalimento.",
+      "dimostrazione": "Acquisita d'ufficio tramite FVOE.",
+      "rif": { "sezione": "6.1 Requisiti di idoneità", "pagina": 16 }
+    },
+    {
+      "categoria": "capacita_tecnica",
+      "requisito": "Fatturato specifico minimo in servizi analoghi",
+      "dettaglio": "Almeno € 125.000,00 (IVA esclusa) per prestazioni erogate nell'anno di pubblicazione del bando e nei nove anni precedenti, solo per servizi che rispettano tutte le condizioni delle righe seguenti. In caso di RTI il requisito deve essere posseduto dalla mandataria.",
+      "dimostrazione": "In fase di gara basta l'elenco dei contratti; dopo l'aggiudicazione si comprova con certificati di regolare esecuzione (o copia delle fatture quietanzate per i privati) tramite FVOE.",
+      "rif": { "sezione": "6.2 Requisiti di capacità tecnico-professionale", "pagina": 16 }
+    },
+    {
+      "categoria": "capacita_tecnica",
+      "requisito": "Servizi con contenuti tecnici strettamente analoghi",
+      "dettaglio": "Ogni contratto conteggiato nel fatturato specifico deve riguardare servizi con contenuti tecnici strettamente analoghi a quelli richiesti dalla gara.",
+      "dimostrazione": "Descrizione dell'oggetto di ciascun contratto nell'elenco dei contratti.",
+      "rif": { "sezione": "6.2 Requisiti di capacità tecnico-professionale", "pagina": 17 }
+    },
+    {
+      "categoria": "capacita_tecnica",
+      "requisito": "Clienti con più di 25.000 utenti",
+      "dettaglio": "I servizi devono essere stati svolti presso aziende o PA con più di 25.000 utenti registrati nel sistema di identità digitale e abilitati ai servizi, in qualunque momento del periodo di osservazione.",
+      "dimostrazione": "Descrizione del contesto del cliente nell'elenco dei contratti.",
+      "rif": { "sezione": "6.2 Requisiti di capacità tecnico-professionale", "pagina": 17 }
+    },
+    {
+      "categoria": "capacita_tecnica",
+      "requisito": "Servizio 24h su 24, 7 giorni su 7, con intervento entro 4 ore",
+      "dettaglio": "Clienti con elevati requisiti di continuità operativa e disaster recovery: operatività 24hx7 e reperibilità 24h del personale (festivi inclusi) con intervento entro 4 ore.",
+      "dimostrazione": "Indicazione dei requisiti di operatività e reperibilità per ciascun contratto dell'elenco.",
+      "rif": { "sezione": "6.2 Requisiti di capacità tecnico-professionale", "pagina": 17 }
+    },
+    {
+      "categoria": "capacita_tecnica",
+      "requisito": "Almeno metà del fatturato specifico con un solo contratto",
+      "dettaglio": "Almeno il 50% del fatturato minimo richiesto (cioè almeno € 62.500,00 su € 125.000,00) deve derivare da una sola fornitura.",
+      "dimostrazione": "Elenco dei contratti con importo scorporato per ciascun contratto.",
+      "rif": { "sezione": "6.2 Requisiti di capacità tecnico-professionale", "pagina": 17 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Applicazione del CCNL indicato (condizione di esecuzione)",
+      "dettaglio": "L'aggiudicatario deve applicare il CCNL Industria metalmeccanica privata e installazione di impianti (codice C011) o un contratto con tutele economiche e normative equivalenti, anche per i lavoratori in subappalto.",
+      "dimostrazione": "Dichiarazione nella domanda; verifica di equivalenza delle tutele prima dell'aggiudicazione se si applica un CCNL diverso.",
+      "rif": { "sezione": "9 Requisiti di partecipazione e/o condizioni di esecuzione", "pagina": 20 }
+    }
+  ],
+  "documenti": [
+    {
+      "busta": "amministrativa",
+      "documento": "Domanda di partecipazione (All. 1)",
+      "descrizione": "Redatta sul modello All. 1, con tutte le dichiarazioni elencate (soci, titolare effettivo, CCNL applicato, subappalto, IBAN per restituire la cauzione, dichiarazioni per numero di dipendenti, ecc.). Va indicata anche la forma di partecipazione.",
+      "obbligatorio": true,
+      "firma": "Firma digitale del legale rappresentante o di un procuratore; in RTI/consorzi non ancora costituiti firmano tutti i componenti.",
+      "rif": { "sezione": "16.1 Domanda di partecipazione ed eventuale procura", "pagina": 27 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Procura",
+      "descrizione": "Copia conforme della procura se la domanda è firmata da un procuratore. Non serve se i poteri risultano dalla visura camerale.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "16.1 Domanda di partecipazione ed eventuale procura", "pagina": 28 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Prova del pagamento dell'imposta di bollo (€ 16,00)",
+      "descrizione": "Ricevuta del pagamento (F24, bollo virtuale, @e.bollo o bonifico per operatori esteri) oppure copia in .pdf del contrassegno da € 16,00 con numero seriale riportato nella dichiarazione.",
+      "obbligatorio": true,
+      "firma": "",
+      "rif": { "sezione": "16.1 Domanda di partecipazione ed eventuale procura", "pagina": 28 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "DGUE Response in formato .xml (eDGUE)",
+      "descrizione": "Generato a partire dalla eDGUE Request della gara (es. con il Modulo Interoperabilità Appalti di Sintel) e caricato nella sezione \"DGUE\". Obbligatorio a pena di esclusione. Facoltativo aggiungere anche la versione .pdf firmata.",
+      "obbligatorio": true,
+      "firma": "Firma digitale, con le stesse modalità della domanda di partecipazione.",
+      "rif": { "sezione": "16.3 Documento di gara unico europeo", "pagina": 33 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Elenco dei contratti a comprova della capacità tecnico-professionale",
+      "descrizione": "Elenco dei principali contratti che soddisfano il requisito 6.2. Per ogni contratto con fatturato annuo di almeno € 10.000,00 (IVA esclusa) indicare: oggetto dettagliato (contesto, utenti, servizi, operatività e reperibilità), importo scorporato, committente, data di sottoscrizione, durata. Deve contenere la dichiarazione di regolare esecuzione (per i privati, in mancanza, fatture quietanzate).",
+      "obbligatorio": true,
+      "firma": "",
+      "rif": { "sezione": "6.2 Requisiti di capacità tecnico-professionale", "pagina": 17 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Garanzia provvisoria (€ 7.392,00, salvo riduzioni)",
+      "descrizione": "Cauzione con bonifico (allegare la ricevuta con l'IBAN di chi ha pagato) oppure fideiussione conforme allo schema tipo DM 193/2022, valida 180 giorni dalla presentazione dell'offerta, con le clausole richieste. Obbligatoria a pena di esclusione.",
+      "obbligatorio": true,
+      "firma": "La fideiussione deve essere firmata da un soggetto con i poteri per impegnare il garante.",
+      "rif": { "sezione": "10 Garanzia provvisoria", "pagina": 20 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Certificazioni per la riduzione della garanzia",
+      "descrizione": "Copia delle certificazioni (ISO 9000, SA 8000, ISO 14001/EMAS) o dichiarazione di essere PMI, se non già presenti nel FVOE.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "10 Garanzia provvisoria", "pagina": 22 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Pagamento del contributo ANAC (€ 33,00)",
+      "descrizione": "Pagamento tramite il portale pagamenti ANAC; verificato via FVOE. È condizione di ammissibilità dell'offerta.",
+      "obbligatorio": true,
+      "firma": "",
+      "rif": { "sezione": "12 Pagamento del contributo a favore dell'ANAC", "pagina": 23 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Patti di integrità (All. 3)",
+      "descrizione": "Copia dei Patti di integrità del Politecnico di Milano, a pena di esclusione.",
+      "obbligatorio": true,
+      "firma": "Firma digitale del concorrente; in caso di concorrenti associati, come per la domanda di partecipazione.",
+      "rif": { "sezione": "13 Patti di integrità", "pagina": 23 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Rapporto sulla situazione del personale (biennio 2022/2023)",
+      "descrizione": "Obbligatorio per le imprese con più di 50 dipendenti: ultimo rapporto ex art. 46 D.Lgs. 198/2006 con attestazione di conformità/trasmissione a RSA e consiglieri di parità. Si può allegare anche una copia oscurata nelle parti sensibili.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "16 Domanda di partecipazione e documentazione amministrativa – Step 1", "pagina": 27 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazioni per imprese in concordato preventivo con continuità aziendale",
+      "descrizione": "Estremi del provvedimento di ammissione al concordato e di autorizzazione a partecipare alle gare, più relazione di un professionista che attesta la ragionevole capacità di adempiere il contratto.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "16.2 Dichiarazioni operatori ammessi al concordato preventivo", "pagina": 32 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Contratto di avvalimento",
+      "descrizione": "Solo in caso di avvalimento: contratto nativo digitale che indica le risorse messe a disposizione dall'ausiliario (se mancano, il contratto è nullo e non sanabile). L'avvalimento premiale va invece nella busta tecnica.",
+      "obbligatorio": false,
+      "firma": "Firma digitale di entrambe le parti.",
+      "rif": { "sezione": "7 Avvalimento", "pagina": 19 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione di avvalimento dell'ausiliario (All. 5)",
+      "descrizione": "Solo in caso di avvalimento, per ciascuna impresa ausiliaria.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "16.4 Documentazione in caso di avvalimento", "pagina": 34 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "DGUE dell'impresa ausiliaria",
+      "descrizione": "Solo in caso di avvalimento: eDGUE dell'ausiliaria con i requisiti generali e quelli prestati.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "16.4 Documentazione in caso di avvalimento", "pagina": 34 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Consenso dell'ausiliaria al trattamento dei dati tramite FVOE",
+      "descrizione": "Solo in caso di avvalimento, per ciascuna impresa ausiliaria.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "16.4 Documentazione in caso di avvalimento", "pagina": 34 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Mandato collettivo irrevocabile (RTI già costituiti)",
+      "descrizione": "Copia del mandato conferito alla mandataria per atto pubblico o scrittura privata autenticata (anche per reti senza soggettività giuridica o che partecipano come RTI costituito).",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "16.5 Documentazione ulteriore per i soggetti associati", "pagina": 34 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Atto costitutivo e statuto (consorzi ordinari o GEIE già costituiti)",
+      "descrizione": "Con indicazione del soggetto designato come capofila.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "16.5 Documentazione ulteriore per i soggetti associati", "pagina": 34 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione di impegno a costituire il raggruppamento (RTI, consorzi o GEIE non ancora costituiti)",
+      "descrizione": "Resa da ciascun componente: a chi sarà conferito il mandato, impegno a conformarsi all'art. 68 del Codice, parti del servizio di ciascuno.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "16.5 Documentazione ulteriore per i soggetti associati", "pagina": 34 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione delle parti o percentuali del servizio (concorrenti associati)",
+      "descrizione": "Parti del servizio, o percentuali se indivisibile, eseguite da ciascun componente del RTI, consorzio, GEIE o rete.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "16.5 Documentazione ulteriore per i soggetti associati", "pagina": 34 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Contratto di rete (aggregazioni di imprese di rete)",
+      "descrizione": "Copia del contratto di rete; se la rete ha organo comune con soggettività giuridica, anche la dichiarazione delle imprese per cui la rete concorre.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "16.5 Documentazione ulteriore per i soggetti associati", "pagina": 34 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Ulteriore documentazione amministrativa",
+      "descrizione": "Facoltativa: ogni altro documento ritenuto utile. Più file nello stesso campo vanno caricati in un unico archivio .zip.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "16 Domanda di partecipazione e documentazione amministrativa – Step 1", "pagina": 27 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Relazione Tecnica (.pdf)",
+      "descrizione": "Proposta tecnico-organizzativa sui criteri B1-B4, secondo lo schema All. B. Massimo 40 pagine, carattere Arial 12, interlinea 1,0: le pagine in più non vengono lette. Proposte dettagliate e quantificate, che diventano obblighi contrattuali. Nessun riferimento al prezzo.",
+      "obbligatorio": true,
+      "firma": "Firma digitale del legale rappresentante o procuratore, a pena di esclusione; in caso di concorrenti associati, come per la domanda.",
+      "rif": { "sezione": "17 Offerta tecnica – Step 2", "pagina": 35 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Curriculum vitae anonimi del personale proposto (formato Europass)",
+      "descrizione": "Un CV anonimo per ogni figura professionale richiesta e per il Responsabile del Servizio, strutturato per la valutazione rispetto ai requisiti minimi dell'art. 5 del capitolato. Valgono fino a 50 punti (criterio B1).",
+      "obbligatorio": true,
+      "firma": "",
+      "rif": { "sezione": "21 Criterio di aggiudicazione – Criteri discrezionali B1", "pagina": 41 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Certificazione UNI/PdR 125:2022 (parità di genere)",
+      "descrizione": "Se posseduta, allegarla insieme alla Relazione tecnica: vale 1 punto (criterio B3.4). Deve essere in corso di validità e rilasciata da ente accreditato.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "21 Criterio di aggiudicazione – B3.4 Certificazione UNI PdR 125", "pagina": 40 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Dichiarazione sulle parti riservate dell'offerta tecnica (All. C) e copia oscurata della relazione",
+      "descrizione": "Indicazione motivata delle parti coperte da segreto tecnico o commerciale (art. 98 D.Lgs. 30/2005) più copia della relazione oscurata. Senza questa dichiarazione, in caso di accesso agli atti tutta l'offerta viene mostrata ai concorrenti.",
+      "obbligatorio": false,
+      "firma": "Firma digitale.",
+      "rif": { "sezione": "17 Offerta tecnica – Step 2", "pagina": 35 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Contratto di avvalimento premiale",
+      "descrizione": "Solo se l'avvalimento serve a migliorare l'offerta: va nello slot opzionale della busta tecnica.",
+      "obbligatorio": false,
+      "firma": "Firma digitale delle parti.",
+      "rif": { "sezione": "17 Offerta tecnica – Step 2", "pagina": 36 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Ulteriore documentazione tecnica",
+      "descrizione": "Facoltativa: altra documentazione tecnica ritenuta utile (senza elementi di prezzo).",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "17 Offerta tecnica – Step 2", "pagina": 36 }
+    },
+    {
+      "busta": "economica",
+      "documento": "Offerta economica inserita a sistema (campi Sintel)",
+      "descrizione": "Valore complessivo in euro IVA esclusa, massimo 5 decimali con la virgola, senza separatore delle migliaia; deve coincidere con la cella N15 dell'All. D. Vanno compilati anche i campi \"di cui costi della sicurezza afferenti l'attività\" e \"di cui costi del personale\". Non ammesse offerte pari a zero o superiori a € 138.600,00.",
+      "obbligatorio": true,
+      "firma": "",
+      "rif": { "sezione": "18 Offerta economica – Step 3", "pagina": 36 }
+    },
+    {
+      "busta": "economica",
+      "documento": "Dettaglio offerta economica (All. D)",
+      "descrizione": "Compilato seguendo il foglio \"istruzioni\" e caricato in .pdf. Se il totale non coincide con quello inserito a sistema, prevale l'All. D.",
+      "obbligatorio": true,
+      "firma": "Firma digitale, con le modalità della domanda (par. 16.1), a pena di esclusione.",
+      "rif": { "sezione": "18 Offerta economica – Step 3", "pagina": 37 }
+    },
+    {
+      "busta": "economica",
+      "documento": "Giustificazioni delle voci di prezzo e di costo",
+      "descrizione": "Facoltative in sede di offerta (la mancata presentazione non comporta esclusione); utili in caso di verifica di anomalia.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "29 Verifica di anomalia delle offerte", "pagina": 46 }
+    },
+    {
+      "busta": "altro",
+      "documento": "Documento d'offerta generato da Sintel (Step 4)",
+      "descrizione": "Pdf scaricato da Sintel con i dati inseriti, da firmare senza modificarlo e ricaricare. Solo dopo si può passare allo Step 5 e cliccare \"Invia offerta\".",
+      "obbligatorio": true,
+      "firma": "Firma digitale del legale rappresentante o di persona con poteri di firma (procura allegata nella busta amministrativa).",
+      "rif": { "sezione": "19 Riepilogo dell'offerta – Step 4", "pagina": 37 }
+    },
+    {
+      "busta": "altro",
+      "documento": "Dichiarazione sostitutiva familiari conviventi (All. 6)",
+      "descrizione": "Richiesta solo al primo in graduatoria, per le verifiche antimafia.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "30 Aggiudicazione dell'appalto e stipula del contratto", "pagina": 47 }
+    },
+    {
+      "busta": "altro",
+      "documento": "Dichiarazione del conto corrente dedicato (All. 4)",
+      "descrizione": "Richiesta all'aggiudicatario entro 10 giorni solari: estremi del conto dedicato e dati delle persone delegate a operarvi.",
+      "obbligatorio": false,
+      "firma": "Legale rappresentante o soggetto munito di procura.",
+      "rif": { "sezione": "33 Adempimenti per la stipula del contratto", "pagina": 49 }
+    }
+  ],
+  "garanzie_e_costi": [
+    {
+      "voce": "Garanzia provvisoria",
+      "importo": "€ 7.392,00 (2% del valore complessivo dell'appalto)",
+      "note": "Cauzione con bonifico sull'IBAN IT34T0569601620000001600X69 (Banca Popolare di Sondrio, Agenzia 21 Politecnico) con la causale indicata, oppure fideiussione bancaria/assicurativa valida 180 giorni. Obbligatoria a pena di esclusione.",
+      "rif": { "sezione": "10 Garanzia provvisoria", "pagina": 20 }
+    },
+    {
+      "voce": "Riduzione garanzia per certificazione ISO 9000",
+      "importo": "-30%",
+      "note": "In RTI/consorzi ordinari/GEIE/reti spetta solo se tutti i componenti sono certificati. Non cumulabile con la riduzione PMI.",
+      "rif": { "sezione": "10 Garanzia provvisoria", "pagina": 21 }
+    },
+    {
+      "voce": "Riduzione garanzia per micro, piccole e medie imprese",
+      "importo": "-50%",
+      "note": "Anche per RTI e consorzi ordinari composti solo da PMI. Non cumulabile con la riduzione ISO 9000. Per una PMI la garanzia scende quindi a € 3.696,00 (calcolo).",
+      "rif": { "sezione": "10 Garanzia provvisoria", "pagina": 22 }
+    },
+    {
+      "voce": "Riduzione garanzia per altre certificazioni (Allegato II.13)",
+      "importo": "fino a -20% (SA 8000: 10%; UNI EN ISO 14001/EMAS: 10%)",
+      "note": "Cumulabile con le riduzioni ISO 9000 o PMI. Dichiarare le certificazioni nella domanda e caricarne copia se non presenti nel FVOE.",
+      "rif": { "sezione": "10 Garanzia provvisoria", "pagina": 22 }
+    },
+    {
+      "voce": "Contributo ANAC",
+      "importo": "€ 33,00",
+      "note": "Condizione di ammissibilità. Se manca si può regolarizzare con soccorso istruttorio; se non si regolarizza nel termine, l'offerta è inammissibile.",
+      "rif": { "sezione": "12 Pagamento del contributo a favore dell'ANAC", "pagina": 23 }
+    },
+    {
+      "voce": "Imposta di bollo sulla domanda di partecipazione",
+      "importo": "€ 16,00",
+      "note": "F24, bollo virtuale, @e.bollo, bonifico (operatori esteri, IBAN IT07Y0100003245348008120501) oppure marca da bollo con copia del contrassegno in .pdf.",
+      "rif": { "sezione": "16.1 Domanda di partecipazione ed eventuale procura", "pagina": 28 }
+    },
+    {
+      "voce": "Garanzia definitiva",
+      "importo": "Secondo l'art. 117 del D.Lgs. 36/2023 (importo non indicato nel disciplinare)",
+      "note": "Da presentare alla stipula, calcolata sull'importo contrattuale. Se non viene costituita, l'aggiudicazione è annullata.",
+      "rif": { "sezione": "32 Garanzia definitiva", "pagina": 49 }
+    },
+    {
+      "voce": "Rimborso spese di registrazione del contratto",
+      "importo": "€ 320,00 (€ 120,00 imposta di bollo sul contratto + € 200,00 imposta di registro)",
+      "note": "A carico dell'aggiudicatario, con bonifico sull'IBAN IT34T0569601620000001600X69 entro 10 giorni solari dalla richiesta.",
+      "rif": { "sezione": "33 Adempimenti per la stipula del contratto", "pagina": 49 }
+    },
+    {
+      "voce": "Garanzia per l'anticipazione del prezzo (eventuale)",
+      "importo": "Pari all'anticipazione maggiorata del tasso di interesse legale",
+      "note": "Solo se si chiede l'anticipazione ai sensi dell'art. 125, c. 1, del Codice.",
+      "rif": { "sezione": "32 Garanzia definitiva", "pagina": 49 }
+    },
+    {
+      "voce": "Costi della manodopera stimati dalla stazione appaltante",
+      "importo": "€ 26.209,92 IVA esclusa (per 72 mesi)",
+      "note": "Calcolati sul CCNL metalmeccanico industria (C011), livello C2, € 24,82/ora, pari al 10% del FTE. Non sono ribassabili salvo dimostrate ragioni organizzative o fiscali.",
+      "rif": { "sezione": "3 Oggetto dell'appalto, importo e suddivisione in lotti", "pagina": 11 }
+    }
+  ],
+  "valutazione": {
+    "punteggio_tecnico": 90,
+    "punteggio_economico": 10,
+    "soglia_sbarramento": "Almeno 35 punti su 50 nel criterio B1 e almeno 54 punti su 90 nel punteggio tecnico complessivo, calcolati prima della riparametrazione; sotto anche una sola delle due soglie si è esclusi.",
+    "criteri": [
+      {
+        "codice": "B1.1",
+        "criterio": "Conoscenze del personale proposto: percorsi formativi, titoli di studio e certificazioni individuali (dai CV Europass)",
+        "punti": 25,
+        "rif": { "sezione": "21 Criterio di aggiudicazione – Tabella di valutazione", "pagina": 39 }
+      },
+      {
+        "codice": "B1.2",
+        "criterio": "Competenze del personale proposto: progetti realizzati e ruolo, competenze acquisite, skill professionali",
+        "punti": 25,
+        "rif": { "sezione": "21 Criterio di aggiudicazione – Tabella di valutazione", "pagina": 39 }
+      },
+      {
+        "codice": "B2.1",
+        "criterio": "Referenze aziendali: varietà, dimensione e articolazione degli interventi realizzati e ruolo del fornitore",
+        "punti": 5,
+        "rif": { "sezione": "21 Criterio di aggiudicazione – Tabella di valutazione", "pagina": 39 }
+      },
+      {
+        "codice": "B2.2",
+        "criterio": "Referenze aziendali: attinenza e rilevanza rispetto ai servizi richiesti",
+        "punti": 5,
+        "rif": { "sezione": "21 Criterio di aggiudicazione – Tabella di valutazione", "pagina": 39 }
+      },
+      {
+        "codice": "B2.3",
+        "criterio": "Referenze aziendali: significatività e non obsolescenza rispetto all'evoluzione tecnologica",
+        "punti": 5,
+        "rif": { "sezione": "21 Criterio di aggiudicazione – Tabella di valutazione", "pagina": 39 }
+      },
+      {
+        "codice": "B3.1",
+        "criterio": "Struttura organizzativa del team dedicato",
+        "punti": 3,
+        "rif": { "sezione": "21 Criterio di aggiudicazione – Tabella di valutazione", "pagina": 39 }
+      },
+      {
+        "codice": "B3.2",
+        "criterio": "Ripartizione delle competenze e delle responsabilità nel team",
+        "punti": 4,
+        "rif": { "sezione": "21 Criterio di aggiudicazione – Tabella di valutazione", "pagina": 40 }
+      },
+      {
+        "codice": "B3.3",
+        "criterio": "Risorse di supporto messe a disposizione dal fornitore (flessibilità, proattività, troubleshooting avanzato) e parità di genere",
+        "punti": 7,
+        "rif": { "sezione": "21 Criterio di aggiudicazione – Tabella di valutazione", "pagina": 40 }
+      },
+      {
+        "codice": "B3.4",
+        "criterio": "Certificazione UNI/PdR 125:2022 sulla parità di genere (tabellare: 1 punto se posseduta, 0 se no)",
+        "punti": 1,
+        "rif": { "sezione": "21 Criterio di aggiudicazione – Tabella di valutazione", "pagina": 40 }
+      },
+      {
+        "codice": "B4.1",
+        "criterio": "Formazione e aggiornamento del personale proposto e del personale del Politecnico (corsi verso certificazioni riconosciute, esami inclusi, migliorie rispetto al capitolato)",
+        "punti": 10,
+        "rif": { "sezione": "21 Criterio di aggiudicazione – Tabella di valutazione", "pagina": 40 }
+      }
+    ]
+  },
+  "attenzione": [
+    {
+      "livello": "esclusione",
+      "titolo": "Doppia soglia di sbarramento sull'offerta tecnica",
+      "spiegazione": "Si è esclusi con meno di 35 punti su 50 nel criterio B1 (CV del personale) o con meno di 54 punti su 90 nel tecnico totale. Il B1 si gioca quasi tutto sui CV Europass anonimi: preparate CV dettagliati, con titoli, certificazioni e progetti chiaramente collegati ai servizi richiesti.",
+      "rif": { "sezione": "21 Criterio di aggiudicazione", "pagina": 40 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Requisito di esperienza molto selettivo e non sanabile",
+      "spiegazione": "Servono € 125.000,00 di fatturato in servizi strettamente analoghi presso clienti con più di 25.000 utenti, con servizio 24hx7, reperibilità 24h e intervento entro 4 ore; almeno metà con un solo contratto. In RTI deve averlo la mandataria. Se manca non si rimedia con il soccorso istruttorio: verificate i contratti prima di iniziare.",
+      "rif": { "sezione": "6.2 Requisiti di capacità tecnico-professionale", "pagina": 16 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Nessun prezzo nelle buste amministrativa e tecnica",
+      "spiegazione": "Qualsiasi riferimento all'offerta economica nella documentazione amministrativa o tecnica porta all'esclusione per mancata separazione delle buste. Attenzione anche agli allegati facoltativi.",
+      "rif": { "sezione": "14.1 Regole per la presentazione dell'offerta", "pagina": 24 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Offerta economica: tetto, zero e campi obbligatori",
+      "spiegazione": "Escluse le offerte superiori alla base d'asta di € 138.600,00 e quelle pari a zero. A pena di esclusione l'offerta deve indicare anche i costi della sicurezza aziendali e i costi del personale nei campi di Sintel.",
+      "rif": { "sezione": "18 Offerta economica – Step 3", "pagina": 37 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Firme digitali obbligatorie",
+      "spiegazione": "Relazione tecnica, offerta tecnica, offerta economica (All. D) e DGUE .xml vanno firmati digitalmente dal legale rappresentante o procuratore, a pena di esclusione. Anche il Documento d'offerta dello Step 4 va firmato senza modificarlo. Controllate in anticipo che il certificato di firma sia valido.",
+      "rif": { "sezione": "17 Offerta tecnica – Step 2", "pagina": 36 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Garanzia provvisoria valida e firmata da chi ha i poteri",
+      "spiegazione": "La garanzia è richiesta a pena di esclusione. Se la firma un soggetto non autorizzato a rilasciare garanzie o a impegnare il garante, l'errore non è sanabile. Verificate il garante sui siti di Banca d'Italia/IVASS e la conformità allo schema DM 193/2022. Se manca, è sanabile solo se costituita prima della scadenza.",
+      "rif": { "sezione": "10 Garanzia provvisoria", "pagina": 22 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Scadenza perentoria e invio in 5 step su Sintel",
+      "spiegazione": "Le offerte vanno inviate entro il 15/01/2026 ore 14:00. L'offerta parte solo dopo aver completato tutti gli step, compreso il caricamento del Documento d'offerta firmato e il clic su \"Invia offerta\". Il caricamento è a rischio del concorrente: iniziate con largo anticipo.",
+      "rif": { "sezione": "2.3 Termine presentazione offerte", "pagina": 8 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "DGUE in formato .xml obbligatorio",
+      "spiegazione": "Va caricato il DGUE Response in .xml generato dalla eDGUE Request della gara e firmato digitalmente, a pena di esclusione. Il solo pdf non basta.",
+      "rif": { "sezione": "16.3 Documento di gara unico europeo", "pagina": 33 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Patti di integrità e accesso al FVOE",
+      "spiegazione": "I Patti di integrità firmati vanno caricati a pena di esclusione. Anche negare il consenso all'accesso al Fascicolo virtuale (FVOE) comporta l'esclusione.",
+      "rif": { "sezione": "13 Patti di integrità", "pagina": 23 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Obblighi legati al numero di dipendenti",
+      "spiegazione": "Oltre 50 dipendenti: allegare il rapporto sul personale (sanabile solo se già redatto e trasmesso prima della scadenza). Tra 15 e 50 dipendenti: esclusione se nei 12 mesi precedenti non avete consegnato la relazione di genere dovuta per un precedente appalto.",
+      "rif": { "sezione": "5 Requisiti di ordine generale e altre cause di esclusione", "pagina": 15 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Offerta tecnica conforme ai minimi del capitolato",
+      "spiegazione": "L'offerta tecnica deve rispettare le caratteristiche minime dei documenti di gara (in particolare i requisiti minimi del personale all'art. 5 del capitolato), pena l'esclusione. Leggete il capitolato tecnico, che non è riportato nel disciplinare.",
+      "rif": { "sezione": "17 Offerta tecnica – Step 2", "pagina": 36 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Il prezzo vale solo 10 punti su 100",
+      "spiegazione": "La gara si decide sulla qualità: 50 punti sui CV (B1), 15 sulle referenze aziendali, 15 sull'organizzazione del team, 10 sulla formazione. Anche il ribasso migliore porta al massimo 10 punti.",
+      "rif": { "sezione": "21 Criterio di aggiudicazione", "pagina": 38 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Relazione tecnica: massimo 40 pagine",
+      "spiegazione": "Massimo 40 pagine, Arial 12, interlinea 1,0, secondo lo schema All. B: le pagine oltre la 40ª non vengono valutate. Il disciplinare non chiarisce se i CV rientrano nel limite: chiedetelo con un quesito.",
+      "rif": { "sezione": "17 Offerta tecnica – Step 2", "pagina": 35 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Proposte tecniche vincolanti e con penali",
+      "spiegazione": "Ogni proposta deve essere dettagliata e quantificata: le offerte generiche non prendono punti. Quanto offerto diventa obbligatorio in esecuzione, con penali e possibile risoluzione se non mantenuto.",
+      "rif": { "sezione": "17 Offerta tecnica – Step 2", "pagina": 36 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Costi della manodopera: importo riferito a 72 mesi",
+      "spiegazione": "Il disciplinare stima € 26.209,92 di manodopera \"per la durata di 72 mesi\", mentre la base di gara (€ 138.600,00) copre 36 mesi. Chiarite con un quesito quale valore usare nel campo \"costi del personale\". La manodopera non è ribassabile salvo giustificazioni.",
+      "rif": { "sezione": "3 Oggetto dell'appalto, importo e suddivisione in lotti", "pagina": 11 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Subappalto da dichiarare subito",
+      "spiegazione": "Se nella domanda non indicate le prestazioni da subappaltare, il subappalto è vietato. In ogni caso non si può subappaltare l'intera prestazione né la parte prevalente.",
+      "rif": { "sezione": "8 Subappalto", "pagina": 20 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Importo a sistema e All. D devono coincidere",
+      "spiegazione": "Il valore inserito su Sintel deve corrispondere alla cella N15 dell'All. D; in caso di differenza prevale l'All. D. Usate la virgola, massimo 5 decimali e nessun separatore delle migliaia.",
+      "rif": { "sezione": "18 Offerta economica – Step 3", "pagina": 36 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Verifica di anomalia",
+      "spiegazione": "Viene verificata l'offerta che supera i 4/5 del punteggio massimo sia nel tecnico sia nell'economico. Le giustificazioni vanno date entro 15 giorni; conviene prepararle già in fase di offerta.",
+      "rif": { "sezione": "29 Verifica di anomalia delle offerte", "pagina": 46 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Applicazione del CCNL metalmeccanico",
+      "spiegazione": "Va applicato il CCNL Industria metalmeccanica (C011) o uno con tutele equivalenti, verificate prima dell'aggiudicazione. Il costo orario di riferimento è € 24,82 (livello C2).",
+      "rif": { "sezione": "9 Requisiti di partecipazione e/o condizioni di esecuzione", "pagina": 20 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Volumi non garantiti e prezzi bloccati in proroga",
+      "spiegazione": "L'importo è stimato e pagato a misura: il fornitore non può pretendere nulla se non vengono usate tutte le giornate. In caso di proroga (fino a 36 mesi) valgono gli stessi prezzi; si risponde entro 20 giorni e il silenzio vale come rifiuto.",
+      "rif": { "sezione": "3.1 Durata", "pagina": 12 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Documenti per la stipula in 10 giorni",
+      "spiegazione": "Dopo l'aggiudicazione avete 10 giorni solari per consegnare conto dedicato, garanzia definitiva, rimborso spese di € 320,00 e gli altri documenti; altrimenti rischiate l'escussione della garanzia e la revoca dell'aggiudicazione.",
+      "rif": { "sezione": "33 Adempimenti per la stipula del contratto", "pagina": 49 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Riservatezza dell'offerta tecnica",
+      "spiegazione": "Senza la dichiarazione All. C e la copia oscurata della relazione, in caso di accesso agli atti l'intera offerta tecnica viene mostrata ai concorrenti.",
+      "rif": { "sezione": "17 Offerta tecnica – Step 2", "pagina": 36 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Quesiti solo tramite Sintel e in italiano",
+      "spiegazione": "I chiarimenti si chiedono almeno 10 giorni prima della scadenza, solo dalla sezione dedicata di Sintel (PEC solo se la piattaforma non funziona). Le richieste inviate in altro modo non ricevono risposta.",
+      "rif": { "sezione": "2.2 Chiarimenti", "pagina": 7 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Periodo di riferimento del requisito legato alla data del bando",
+      "spiegazione": "Il fatturato specifico si calcola sull'anno di pubblicazione del bando e sui nove anni precedenti, ma il disciplinare non indica la data di pubblicazione: indicata nel bando, non nel disciplinare (la determina a contrarre è del 14/09/2025).",
+      "rif": { "sezione": "6.2 Requisiti di capacità tecnico-professionale", "pagina": 16 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Penali e garanzia definitiva non quantificate nel disciplinare",
+      "spiegazione": "Il disciplinare cita le penali contrattuali senza quantificarle e per la garanzia definitiva rinvia all'art. 117 del Codice: leggete capitolato (All. A) e schema di contratto (All. E) prima di formulare il prezzo.",
+      "rif": { "sezione": "32 Garanzia definitiva", "pagina": 49 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Formula economica non riportata per intero",
+      "spiegazione": "Il punteggio economico usa la formula \"bilineare\" con X = 0,90 e media dei ribassi come soglia, ma nel testo la formula non è scritta per esteso: verificatela nel PDF o con un quesito prima di decidere il ribasso.",
+      "rif": { "sezione": "23 Metodo di attribuzione del coefficiente per il calcolo del punteggio dell'offerta economica", "pagina": 43 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Rinvii interni errati e piccole incongruenze",
+      "spiegazione": "Alcuni rinvii sono sbagliati: il soccorso istruttorio è al par. 15 (non 14), la garanzia definitiva al par. 32 (non 24.1), gli step dell'offerta sono ai par. 16-20 (non 15-19). La fascia dei 15-50 dipendenti è descritta come \"non superiore a cinquanta\" al par. 5 e \"inferiore a 50\" al par. 16.1. Nessuna di queste incide sui requisiti, ma in caso di dubbio chiedete chiarimenti.",
+      "rif": { "sezione": "14.1 Regole per la presentazione dell'offerta", "pagina": 24 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "File multipli in un unico .zip",
+      "spiegazione": "Se in un campo di Sintel servono più file, vanno caricati in un'unica cartella compressa .zip. Dopo l'invio, per correggere un errore occorre inviare una nuova offerta completa (tutte e tre le buste).",
+      "rif": { "sezione": "14.1 Regole per la presentazione dell'offerta", "pagina": 24 }
+    }
+  ]
+}

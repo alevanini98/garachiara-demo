@@ -1,0 +1,1088 @@
+{
+  "gara": {
+    "oggetto": "Servizio di manutenzione (meccanica, elettrica e piccoli interventi di carrozzeria) e soccorso stradale dei veicoli del Comune di Arezzo, diviso in 3 lotti, per 4 anni.",
+    "stazione_appaltante": "Comune di Arezzo",
+    "tipo_contratto": "servizi",
+    "procedura": "Procedura aperta (gara europea) interamente telematica su START",
+    "criterio_aggiudicazione": "Offerta economicamente più vantaggiosa, miglior rapporto qualità/prezzo (art. 108 D.Lgs. 36/2023): 60 punti offerta tecnica / 40 punti offerta economica; criteri solo quantitativi e tabellari, senza commissione giudicatrice",
+    "cig": [
+      "BB15B06444",
+      "BB15B07517",
+      "BB15B085EA"
+    ],
+    "cup": "",
+    "importo_base": "Totale 3 lotti € 243.357,72 IVA esclusa (somma calcolata degli importi per lotto; il disciplinare non riporta il totale): Lotto 1 € 62.374,11, Lotto 2 € 112.950,82, Lotto 3 € 68.032,79. Costi della sicurezza da interferenze € 0,00. Gli importi comprendono i costi della manodopera stimati.",
+    "durata": "4 anni dalla sottoscrizione del contratto (presumibilmente dal 01/05/2026) o dalla consegna anticipata del servizio; uguale per i 3 lotti. Il contratto cessa prima se si esaurisce l'importo aggiudicato. Possibile proroga tecnica e variazione fino al quinto d'obbligo.",
+    "lotti": [
+      {
+        "numero": "1",
+        "descrizione": "Manutenzione Autovetture e Furgoni 'civili' (meccanica, elettrica e soccorso), CPV 50112000-3. Costi manodopera stimati € 26.278,40 (1.280 ore x € 20,53/ora). CCNL Artigiani Metalmeccanici e installazione impianti (Area Meccanica), codice CNEL C030.",
+        "importo": "€ 62.374,11 IVA esclusa (oneri sicurezza da interferenze € 0,00)",
+        "cig": "BB15B06444"
+      },
+      {
+        "numero": "2",
+        "descrizione": "Manutenzione Mezzi Operativi e Macchine Operatrici (mezzi d'opera con impianti idraulici e trasmissioni speciali), CPV 50100000-6. Costi manodopera stimati € 49.272,00 (2.400 ore x € 20,53/ora). CCNL codice CNEL C030.",
+        "importo": "€ 112.950,82 IVA esclusa (oneri sicurezza da interferenze € 0,00)",
+        "cig": "BB15B07517"
+      },
+      {
+        "numero": "3",
+        "descrizione": "Manutenzione Automezzi Polizia Locale (autovetture e furgoni, con esigenze di priorità assoluta), CPV 50110000-9. Costi manodopera stimati € 26.278,40 (1.280 ore x € 20,53/ora). CCNL codice CNEL C030.",
+        "importo": "€ 68.032,79 IVA esclusa (oneri sicurezza da interferenze € 0,00)",
+        "cig": "BB15B085EA"
+      }
+    ],
+    "piattaforma": "START - Sistema Telematico Acquisti Regionale della Toscana, https://start.toscana.it (accesso con SPID, CIE o CNS)",
+    "sopralluogo": {
+      "previsto": false,
+      "obbligatorio": false,
+      "dettagli": "Non è previsto sopralluogo."
+    }
+  },
+  "riassunto": "Il Comune di Arezzo affida per 4 anni la manutenzione e il soccorso stradale dei propri veicoli, in 3 lotti: auto e furgoni (€ 62.374,11), mezzi operativi e macchine operatrici (€ 112.950,82) e mezzi della Polizia Locale (€ 68.032,79), IVA esclusa. Possono partecipare officine iscritte al Registro Imprese o all'Albo artigiani per l'autoriparazione, anche su un solo lotto, ma il vincitore deve avere un'officina entro 15 km dall'autoparco comunale entro 15 giorni dall'aggiudicazione. Le offerte vanno caricate su START entro le ore 12:00 del 27/04/2026; non c'è sopralluogo e non ci sono requisiti di fatturato. Il punto delicato: i requisiti tecnici (servizi analoghi) e i criteri di punteggio (60 tecnica / 40 economica, solo automatici) non sono nel disciplinare ma nel Capitolato e nella Tabella dei criteri, da leggere prima di decidere.",
+  "scadenze": [
+    {
+      "evento": "Invio quesiti di chiarimento",
+      "data": "",
+      "ora": "",
+      "note": "Almeno 7 giorni prima della scadenza offerte, solo tramite l'area chiarimenti di START e in italiano. Calcolando sul 27/04/2026, entro il 20/04/2026 (data non scritta nel documento).",
+      "rif": {
+        "sezione": "2.2 Chiarimenti",
+        "pagina": 3
+      }
+    },
+    {
+      "evento": "Pubblicazione risposte ai chiarimenti",
+      "data": "",
+      "ora": "",
+      "note": "Almeno 5 giorni prima della scadenza offerte (calcolando, entro il 22/04/2026), sulla PAD START e sul sito del Comune.",
+      "rif": {
+        "sezione": "2.2 Chiarimenti",
+        "pagina": 3
+      }
+    },
+    {
+      "evento": "Costituzione della garanzia provvisoria",
+      "data": "",
+      "ora": "",
+      "note": "La garanzia deve avere data certa anteriore al termine di presentazione delle offerte (27/04/2026 ore 12:00).",
+      "rif": {
+        "sezione": "10. Garanzia provvisoria",
+        "pagina": 10
+      }
+    },
+    {
+      "evento": "Scadenza presentazione offerte",
+      "data": "2026-04-27",
+      "ora": "12:00",
+      "note": "A pena di irricevibilità. Fa fede l'orario registrato da START. Fino a questo momento si può sostituire o ritirare l'offerta.",
+      "rif": {
+        "sezione": "13. Modalità di presentazione dell'offerta",
+        "pagina": 11
+      }
+    },
+    {
+      "evento": "Prima sessione telematica di gara",
+      "data": "2026-04-28",
+      "ora": "10:00",
+      "note": "Nel testo la data è scritta '28(04/2026' (refuso). Data e ora di apertura delle offerte tecniche di ogni lotto saranno comunicate su START.",
+      "rif": {
+        "sezione": "20. Svolgimento delle operazioni di gara",
+        "pagina": 17
+      }
+    },
+    {
+      "evento": "Avvio presunto del contratto",
+      "data": "2026-05-01",
+      "ora": "",
+      "note": "Il documento indica 'presumibilmente dal 01/05/2026': data poco realistica rispetto alla prima seduta del 28/04/2026 e ai 32 giorni minimi prima della stipula.",
+      "rif": {
+        "sezione": "3.1 Durata",
+        "pagina": 5
+      }
+    },
+    {
+      "evento": "Risposta al soccorso istruttorio",
+      "data": "",
+      "ora": "",
+      "note": "5 giorni dalla richiesta della stazione appaltante; se il termine scade senza risposta si è esclusi.",
+      "rif": {
+        "sezione": "14. Soccorso istruttorio",
+        "pagina": 12
+      }
+    },
+    {
+      "evento": "Risposta a richieste di chiarimento sull'offerta tecnica o economica",
+      "data": "",
+      "ora": "",
+      "note": "5 giorni dalla richiesta.",
+      "rif": {
+        "sezione": "14. Soccorso istruttorio",
+        "pagina": 12
+      }
+    },
+    {
+      "evento": "Prova che offerte collegate non hanno influito sulla gara",
+      "data": "",
+      "ora": "",
+      "note": "Entro 5 giorni dalla comunicazione, se la stazione appaltante sospetta un unico centro decisionale.",
+      "rif": {
+        "sezione": "4. Soggetti ammessi e condizioni di partecipazione",
+        "pagina": 6
+      }
+    },
+    {
+      "evento": "Sostituzione dell'impresa ausiliaria",
+      "data": "",
+      "ora": "",
+      "note": "Entro 10 giorni dalla richiesta, pena l'esclusione.",
+      "rif": {
+        "sezione": "7. Avvalimento",
+        "pagina": 9
+      }
+    },
+    {
+      "evento": "Offerta migliorativa in caso di parità",
+      "data": "",
+      "ora": "",
+      "note": "Entro 5 giorni dalla richiesta, solo se due o più offerte hanno stesso punteggio totale e stessi punteggi parziali. Poi sorteggio.",
+      "rif": {
+        "sezione": "22. Valutazione delle offerte tecniche ed economiche",
+        "pagina": 18
+      }
+    },
+    {
+      "evento": "Spiegazioni sull'offerta anomala",
+      "data": "",
+      "ora": "",
+      "note": "Termine non superiore a 15 giorni dal ricevimento della richiesta del RUP.",
+      "rif": {
+        "sezione": "23. Verifica di anomalia delle offerte",
+        "pagina": 18
+      }
+    },
+    {
+      "evento": "Disponibilità dell'officina entro 15 km",
+      "data": "",
+      "ora": "",
+      "note": "Entro 15 giorni dall'aggiudicazione l'appaltatore deve disporre di una sede operativa (officina) entro 15 km dalle sedi dell'autoparco comunale del lotto.",
+      "rif": {
+        "sezione": "9. Condizioni di esecuzione",
+        "pagina": 10
+      }
+    },
+    {
+      "evento": "Stipula del contratto",
+      "data": "",
+      "ora": "",
+      "note": "Non prima di 32 giorni dall'ultima comunicazione dell'aggiudicazione ed entro 60 giorni dall'aggiudicazione. Alla stipula va presentata la garanzia definitiva.",
+      "rif": {
+        "sezione": "25. Aggiudicazione dell'appalto e stipula del contratto",
+        "pagina": 19
+      }
+    },
+    {
+      "evento": "Comunicazione del conto corrente dedicato (tracciabilità)",
+      "data": "",
+      "ora": "",
+      "note": "Entro 7 giorni dall'apertura del conto o dal suo primo utilizzo per la commessa.",
+      "rif": {
+        "sezione": "26. Obblighi relativi alla tracciabilità dei flussi finanziari",
+        "pagina": 20
+      }
+    },
+    {
+      "evento": "Scadenza validità dell'offerta",
+      "data": "",
+      "ora": "",
+      "note": "L'offerta vincola per 180 giorni dalla scadenza offerte (calcolando, fino al 24/10/2026). La garanzia provvisoria deve valere almeno 180 giorni dalla presentazione dell'offerta.",
+      "rif": {
+        "sezione": "13.1 Regole per la presentazione dell'offerta",
+        "pagina": 12
+      }
+    },
+    {
+      "evento": "Relazioni su personale e disabili dopo la conclusione del contratto",
+      "data": "",
+      "ora": "",
+      "note": "Entro 6 mesi dalla conclusione del contratto: relazione di genere (imprese da 15 a 50 dipendenti) e relazione sugli obblighi della Legge 68/1999 (imprese con almeno 15 dipendenti).",
+      "rif": {
+        "sezione": "9. Condizioni di esecuzione",
+        "pagina": 10
+      }
+    }
+  ],
+  "requisiti": [
+    {
+      "categoria": "generale",
+      "requisito": "Assenza delle cause di esclusione (artt. 94-98 del Codice)",
+      "dettaglio": "Le cause dell'art. 94 escludono automaticamente; quelle dell'art. 95 dopo contraddittorio. Vanno dichiarati gravi illeciti e provvedimenti dei 3 anni precedenti la pubblicazione del bando, anche se impugnati. È ammesso il self-cleaning (tranne per irregolarità contributive e fiscali).",
+      "dimostrazione": "DGUE compilato su START; verifica tramite FVOE",
+      "rif": {
+        "sezione": "5. Requisiti di ordine generale e altre cause di esclusione",
+        "pagina": 7
+      }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Nessun incarico a ex dipendenti del Comune (pantouflage)",
+      "dettaglio": "Esclusi gli operatori che hanno dato incarichi a ex dipendenti che negli ultimi 3 anni hanno esercitato poteri autoritativi o negoziali per il Comune di Arezzo (art. 53, c. 16-ter, D.Lgs. 165/2001).",
+      "dimostrazione": "Dichiarazione in domanda/DGUE",
+      "rif": {
+        "sezione": "5. Altre cause di esclusione",
+        "pagina": 7
+      }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Accettazione del Patto di Integrità del Comune di Arezzo",
+      "dettaglio": "La mancata accettazione o il mancato rispetto del Patto di Integrità è causa di esclusione.",
+      "dimostrazione": "",
+      "rif": {
+        "sezione": "5. Altre cause di esclusione",
+        "pagina": 7
+      }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Rapporto sulla situazione del personale (imprese con più di 50 dipendenti)",
+      "dettaglio": "Al momento dell'offerta va caricato nel FVOE (se non già presente) l'ultimo rapporto periodico sul personale maschile e femminile (art. 46 D.Lgs. 198/2006), con l'attestazione di trasmissione a RSA e consigliera/e regionale di parità.",
+      "dimostrazione": "Caricamento nel FVOE",
+      "rif": {
+        "sezione": "5. Altre cause di esclusione",
+        "pagina": 7
+      }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Relazione di genere su contratti precedenti (imprese da 15 a 50 dipendenti)",
+      "dettaglio": "Esclusi gli operatori da 15 a 50 dipendenti che, nei 12 mesi prima della scadenza offerte, non hanno consegnato a una stazione appaltante di un precedente appalto la relazione dell'art. 47, c. 3, DL 77/2021 (o art. 1, c. 2, Allegato II.3 del Codice).",
+      "dimostrazione": "",
+      "rif": {
+        "sezione": "5. Altre cause di esclusione",
+        "pagina": 7
+      }
+    },
+    {
+      "categoria": "idoneita_professionale",
+      "requisito": "Iscrizione per l'attività di autoriparazione",
+      "dettaglio": "Iscrizione al Registro delle Imprese o all'Albo delle Imprese artigiane per le attività di autoriparazione (meccanica, carrozzeria, elettrauto), Legge 122/1992. In RTI/consorzi ordinari/reti la deve avere ogni componente; nei consorzi b), c), d) il consorzio e le consorziate esecutrici. Attenzione: il par. 6.1 rimanda al Capitolato speciale per il testo completo del requisito ('indicato nel capitolato, non nel disciplinare').",
+      "dimostrazione": "DGUE; verifica tramite FVOE",
+      "rif": {
+        "sezione": "6.1 / 6.4 Requisiti di idoneità professionale",
+        "pagina": 8
+      }
+    },
+    {
+      "categoria": "capacita_economica",
+      "requisito": "Nessun requisito di fatturato",
+      "dettaglio": "Non sono previsti requisiti di capacità economica e finanziaria.",
+      "dimostrazione": "",
+      "rif": {
+        "sezione": "6.2 Requisiti di capacità economica e finanziaria",
+        "pagina": 8
+      }
+    },
+    {
+      "categoria": "capacita_tecnica",
+      "requisito": "Servizi analoghi di manutenzione e riparazione veicoli",
+      "dettaglio": "Il par. 6.3 rimanda al Capitolato speciale d'appalto: importi, periodo e numero dei servizi analoghi sono indicati nel capitolato, non nel disciplinare (il par. 6.5 parla di servizi analoghi 'nel decennio precedente'). Chi partecipa a più lotti deve sommare gli importi richiesti per ciascun lotto. In RTI il requisito va posseduto dal raggruppamento nel complesso.",
+      "dimostrazione": "DGUE; comprova tramite FVOE",
+      "rif": {
+        "sezione": "6.3 Requisiti di capacità tecnica e professionale",
+        "pagina": 8
+      }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Officina entro 15 km dall'autoparco comunale",
+      "dettaglio": "Condizione di esecuzione (art. 113 del Codice): entro 15 giorni dall'aggiudicazione bisogna disporre di una sede operativa (officina) entro un raggio di 15 km dalle sedi dell'autoparco comunale indicate per il lotto.",
+      "dimostrazione": "",
+      "rif": {
+        "sezione": "9. Condizioni di esecuzione",
+        "pagina": 10
+      }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Impegno su assunzioni di giovani e donne",
+      "dettaglio": "A pena di esclusione ci si impegna, se aggiudicatari, a riservare almeno il 15% delle assunzioni necessarie a giovani e almeno il 15% a donne. L'omesso impegno non è sanabile.",
+      "dimostrazione": "Dichiarazione nell'offerta tecnica",
+      "rif": {
+        "sezione": "9. Condizioni di esecuzione",
+        "pagina": 10
+      }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Applicazione del CCNL indicato e clausola sociale",
+      "dettaglio": "Applicare il CCNL Area Meccanica artigiani (codice CNEL C030) o un contratto con tutele equivalenti; assorbire prioritariamente il personale dell'appaltatore uscente (elenco nell'Allegato D - Elenco Personale del progetto di gara).",
+      "dimostrazione": "Progetto di assorbimento allegato all'offerta tecnica; eventuale dichiarazione di equivalenza delle tutele",
+      "rif": {
+        "sezione": "9. Condizioni di esecuzione",
+        "pagina": 9
+      }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Identità digitale per accedere a START",
+      "dettaglio": "SPID (livello 2 o superiore), CIE o CNS; per operatori esteri mezzi eIDAS con LoA pari o superiore a 3.",
+      "dimostrazione": "",
+      "rif": {
+        "sezione": "1.2 Dotazioni tecniche",
+        "pagina": 2
+      }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Domicilio digitale (PEC)",
+      "dettaglio": "Indirizzo PEC presente negli indici ufficiali INI-PEC o IPA (per operatori esteri un servizio SERCQ).",
+      "dimostrazione": "",
+      "rif": {
+        "sezione": "1.2 Dotazioni tecniche",
+        "pagina": 2
+      }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Firma digitale del legale rappresentante",
+      "dettaglio": "Certificato di firma digitale valido del legale rappresentante o di un procuratore con poteri; formati ammessi CAdES (.p7m) o PAdES (.pdf).",
+      "dimostrazione": "",
+      "rif": {
+        "sezione": "1.2 Dotazioni tecniche",
+        "pagina": 2
+      }
+    }
+  ],
+  "documenti": [
+    {
+      "busta": "amministrativa",
+      "documento": "Domanda di partecipazione",
+      "descrizione": "Compilata online su START sul modello del Comune; unica per tutti i lotti se i criteri di selezione sono gli stessi. Contiene anche il consenso al FVOE, l'eventuale indicazione delle prestazioni da subappaltare e la dichiarazione dei certificati per ridurre la garanzia.",
+      "obbligatorio": true,
+      "firma": "Firma digitale del legale rappresentante o procuratore; in RTI/consorzio/GEIE non costituito di tutti i componenti; in RTI costituito della mandataria",
+      "rif": {
+        "sezione": "15.1 Domanda di partecipazione ed eventuale procura",
+        "pagina": 13
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "DGUE",
+      "descrizione": "Compilato in formato elettronico su START. Va dichiarata ogni causa di esclusione avvenuta prima dell'offerta e le misure di self-cleaning.",
+      "obbligatorio": true,
+      "firma": "Firma digitale del legale rappresentante",
+      "rif": {
+        "sezione": "15.3 Dichiarazioni da rendere nel DGUE",
+        "pagina": 13
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Procura",
+      "descrizione": "Copia conforme della procura se firma un procuratore. Non serve se i poteri risultano dalla visura camerale.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.1 Domanda di partecipazione ed eventuale procura",
+        "pagina": 13
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Garanzia provvisoria",
+      "descrizione": "2% del valore di ciascun lotto (una per lotto o una unica con indicazione dei lotti e degli importi). Conforme allo schema tipo D.M. 193/2022, intestata al Comune di Arezzo, valida almeno 180 giorni, con rinuncia alla preventiva escussione e all'art. 1957 c.c., pagabile entro 15 giorni a semplice richiesta. Gestita su piattaforma conforme AgID o verificabile online (indicare in domanda come verificarla).",
+      "obbligatorio": true,
+      "firma": "Sottoscritta da un soggetto legittimato del garante (banca, assicurazione o intermediario art. 106 TUB)",
+      "rif": {
+        "sezione": "10. Garanzia provvisoria",
+        "pagina": 10
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Attestazione di pagamento dell'imposta di bollo (€ 16,00)",
+      "descrizione": "Ricevuta del pagamento elettronico (F24, bollo virtuale o @e.bollo), oppure numero seriale della marca da bollo inserito nella domanda e copia del contrassegno in .pdf (obbligatoria).",
+      "obbligatorio": true,
+      "firma": "",
+      "rif": {
+        "sezione": "15.1 Domanda di partecipazione ed eventuale procura",
+        "pagina": 13
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Certificazioni per la riduzione della garanzia",
+      "descrizione": "Per avere le riduzioni (ISO 9000, ISO 14001, PMI) si dichiara il possesso nella domanda e si inseriscono i certificati nel FVOE o si allegano in copia.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "10. Garanzia provvisoria",
+        "pagina": 11
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Relazione del professionista (concordato preventivo con continuità)",
+      "descrizione": "Solo per imprese in concordato con continuità aziendale: relazione di un professionista che attesta la conformità al piano e la capacità di eseguire il contratto; in domanda vanno indicati gli estremi dei provvedimenti di ammissione e di autorizzazione.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.2 Dichiarazioni operatori ammessi al concordato preventivo",
+        "pagina": 13
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "DGUE dell'impresa ausiliaria",
+      "descrizione": "Solo in caso di avvalimento: l'ausiliaria dichiara requisiti generali e requisiti prestati.",
+      "obbligatorio": false,
+      "firma": "Firma digitale del legale rappresentante dell'ausiliaria",
+      "rif": {
+        "sezione": "15.4 Documentazione in caso di avvalimento",
+        "pagina": 14
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Consenso al trattamento dati tramite FVOE dell'ausiliaria",
+      "descrizione": "Solo in caso di avvalimento, per ciascuna ausiliaria.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.4 Documentazione in caso di avvalimento",
+        "pagina": 14
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione di avvalimento",
+      "descrizione": "Solo in caso di avvalimento: impegno dell'ausiliaria verso concorrente e Comune a mettere a disposizione le risorse per tutta la durata dell'appalto.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.4 Documentazione in caso di avvalimento",
+        "pagina": 14
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Contratto di avvalimento (anche misto)",
+      "descrizione": "Deve indicare le risorse umane e strumentali prestate (se mancano il contratto è nullo e l'errore non è sanabile) e se serve per un requisito, per migliorare l'offerta o per entrambi. Deve essere nativo digitale.",
+      "obbligatorio": false,
+      "firma": "Firma digitale di entrambe le parti",
+      "rif": {
+        "sezione": "7. Avvalimento",
+        "pagina": 9
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Mandato collettivo irrevocabile (RTI già costituito)",
+      "descrizione": "Copia del mandato con rappresentanza alla mandataria, per atto pubblico o scrittura privata autenticata. Vale anche per reti con organo comune senza soggettività giuridica e per reti in forma di RTI costituito.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.5 Documentazione ulteriore per i soggetti associati",
+        "pagina": 14
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Atto costitutivo e statuto (consorzio ordinario o GEIE costituito)",
+      "descrizione": "Con indicazione del soggetto capofila.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.5 Documentazione ulteriore per i soggetti associati",
+        "pagina": 14
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione delle parti del servizio eseguite da ciascun componente",
+      "descrizione": "Per RTI, consorzi ordinari, GEIE e reti: quali parti del servizio (o quale percentuale) esegue ciascuna impresa.",
+      "obbligatorio": false,
+      "firma": "Per le reti con soggettività giuridica: firma digitale",
+      "rif": {
+        "sezione": "15.5 Documentazione ulteriore per i soggetti associati",
+        "pagina": 14
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione di impegno a costituire il raggruppamento (RTI, consorzio o GEIE non ancora costituiti)",
+      "descrizione": "Resa da ciascun componente: a chi sarà dato il mandato, impegno a rispettare l'art. 68 del Codice, parti del servizio eseguite da ognuno. Vale anche per le reti che partecipano come RTI costituendo.",
+      "obbligatorio": false,
+      "firma": "Ciascun componente",
+      "rif": {
+        "sezione": "15.5 Documentazione ulteriore per i soggetti associati",
+        "pagina": 14
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Contratto di rete",
+      "descrizione": "Copia del contratto di rete (con indicazione dell'organo comune, se ha soggettività giuridica). La partecipazione alle gare deve essere tra gli scopi del programma comune.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.5 Documentazione ulteriore per i soggetti associati",
+        "pagina": 15
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione delle imprese per cui la rete concorre",
+      "descrizione": "Solo per reti con organo comune dotato di rappresentanza e soggettività giuridica.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.5 Documentazione ulteriore per i soggetti associati",
+        "pagina": 15
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "DGUE delle consorziate esecutrici e di quelle che prestano i requisiti",
+      "descrizione": "Solo per consorzi di cooperative, di imprese artigiane e consorzi stabili (art. 65, c. 2, lett. b, c, d).",
+      "obbligatorio": false,
+      "firma": "Firma di ciascuna consorziata",
+      "rif": {
+        "sezione": "15.5 Documentazione ulteriore per i soggetti associati",
+        "pagina": 15
+      }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione delle consorziate esecutrici",
+      "descrizione": "Solo per consorzi b), c), d): self-cleaning, eventuale concordato o sequestro, non partecipazione a più consorzi stabili, non partecipazione in più forme, consenso al FVOE.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "15.5 Documentazione ulteriore per i soggetti associati",
+        "pagina": 15
+      }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Dichiarazione tecnica / scheda d'offerta (una per lotto)",
+      "descrizione": "Impegni sui criteri quantitativi e tabellari (tempestività e garanzia) della Tabella dei criteri di valutazione. Richiesta a pena di esclusione. Nessun elemento di prezzo.",
+      "obbligatorio": true,
+      "firma": "Come la domanda (par. 15.1): firma digitale del legale rappresentante o di tutti i componenti se RTI non costituito",
+      "rif": {
+        "sezione": "16. Offerta tecnica",
+        "pagina": 16
+      }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Certificazioni di qualità (ISO 9001, ISO 14001, UNI/PdR 125:2022 o equivalenti)",
+      "descrizione": "Servono per ottenere i punti automatici. Il testo le elenca tra i documenti richiesti 'a pena di esclusione': chi non le possiede farebbe bene a chiedere un chiarimento.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "16. Offerta tecnica",
+        "pagina": 16
+      }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Contratto di avvalimento premiale",
+      "descrizione": "Solo se ci si avvale di un'altra impresa per migliorare l'offerta (citato anche tra i documenti amministrativi al par. 15.4).",
+      "obbligatorio": false,
+      "firma": "Firma digitale di entrambe le parti",
+      "rif": {
+        "sezione": "16. Offerta tecnica",
+        "pagina": 16
+      }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Progetto di assorbimento del personale",
+      "descrizione": "Spiega come verrà applicata la clausola sociale, cioè come si assorbirà il personale dell'appaltatore uscente.",
+      "obbligatorio": true,
+      "firma": "",
+      "rif": {
+        "sezione": "16. Offerta tecnica",
+        "pagina": 16
+      }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Dichiarazione di impegno su occupazione giovanile e femminile",
+      "descrizione": "Impegno ad assicurare il 15% delle assunzioni a giovani e il 15% a donne. Se manca: esclusione, non sanabile.",
+      "obbligatorio": true,
+      "firma": "",
+      "rif": {
+        "sezione": "16. Offerta tecnica",
+        "pagina": 16
+      }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Dichiarazione di rispetto della Legge 68/1999",
+      "descrizione": "Dichiarazione sul rispetto degli obblighi di assunzione dei disabili.",
+      "obbligatorio": true,
+      "firma": "",
+      "rif": {
+        "sezione": "16. Offerta tecnica",
+        "pagina": 16
+      }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Versione oscurata dell'offerta tecnica e dichiarazione motivata",
+      "descrizione": "Solo se si vuole proteggere segreti tecnici o commerciali dall'accesso agli atti: oltre all'offerta in chiaro, copia con le parti oscurate e dichiarazione con le ragioni.",
+      "obbligatorio": false,
+      "firma": "Dichiarazione firmata",
+      "rif": {
+        "sezione": "16. Offerta tecnica",
+        "pagina": 16
+      }
+    },
+    {
+      "busta": "economica",
+      "documento": "Offerta economica: ribasso percentuale unico (una per lotto)",
+      "descrizione": "Ribasso sull'importo a base del lotto, al netto di IVA e oneri da interferenze; contano fino a 3 decimali. Deve essere coerente con il prezzo risultante dalla scheda di dettaglio. Richiesto a pena di esclusione; offerte sopra la base d'asta inammissibili.",
+      "obbligatorio": true,
+      "firma": "Come la domanda (par. 15.1)",
+      "rif": {
+        "sezione": "17. Offerta economica",
+        "pagina": 16
+      }
+    },
+    {
+      "busta": "economica",
+      "documento": "Offerta economica: oneri aziendali per la sicurezza",
+      "descrizione": "Indicazione degli oneri aziendali per salute e sicurezza sul lavoro. Richiesti a pena di esclusione.",
+      "obbligatorio": true,
+      "firma": "Come la domanda (par. 15.1)",
+      "rif": {
+        "sezione": "17. Offerta economica",
+        "pagina": 16
+      }
+    },
+    {
+      "busta": "economica",
+      "documento": "Offerta economica: costi della manodopera",
+      "descrizione": "Indicazione dei propri costi della manodopera, richiesti a pena di esclusione. Se più bassi della stima del Comune si possono allegare subito motivazioni e giustificativi (facoltativo).",
+      "obbligatorio": true,
+      "firma": "Come la domanda (par. 15.1)",
+      "rif": {
+        "sezione": "17. Offerta economica",
+        "pagina": 16
+      }
+    },
+    {
+      "busta": "economica",
+      "documento": "Scheda di dettaglio offerta economica (modello del Comune, una per lotto)",
+      "descrizione": "Da compilare in ogni parte: 1) sconto percentuale unico sui ricambi nuovi e originali; 2) costo orario forfettario della manodopera; 3) costo unitario forfettario delle pratiche di revisione.",
+      "obbligatorio": true,
+      "firma": "Come la domanda (par. 15.1)",
+      "rif": {
+        "sezione": "17. Offerta economica",
+        "pagina": 16
+      }
+    },
+    {
+      "busta": "economica",
+      "documento": "Dichiarazione di equivalenza delle tutele (art. 11, c. 4)",
+      "descrizione": "Solo se si applica un CCNL diverso dal C030. Se non anticipata non si è esclusi.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "17. Offerta economica",
+        "pagina": 16
+      }
+    },
+    {
+      "busta": "economica",
+      "documento": "Giustificazioni delle voci di prezzo e di costo",
+      "descrizione": "Da allegare con l'offerta economica; se non anticipate non si è esclusi, ma verranno chieste in caso di anomalia.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "23. Verifica di anomalia delle offerte",
+        "pagina": 18
+      }
+    },
+    {
+      "busta": "altro",
+      "documento": "Garanzia definitiva",
+      "descrizione": "Solo per l'aggiudicatario, alla stipula: calcolata sull'importo contrattuale secondo l'art. 117 del Codice.",
+      "obbligatorio": true,
+      "firma": "",
+      "rif": {
+        "sezione": "25. Aggiudicazione dell'appalto e stipula del contratto",
+        "pagina": 20
+      }
+    },
+    {
+      "busta": "altro",
+      "documento": "Contratti continuativi di cooperazione, servizio o fornitura",
+      "descrizione": "L'aggiudicatario li deposita prima o alla firma del contratto (art. 119, c. 3, lett. d); per ogni sub-contratto va comunicato importo, oggetto e nome del sub-contraente prima dell'inizio.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": {
+        "sezione": "25. Aggiudicazione dell'appalto e stipula del contratto",
+        "pagina": 20
+      }
+    },
+    {
+      "busta": "altro",
+      "documento": "Comunicazione del conto corrente dedicato",
+      "descrizione": "Estremi del conto dedicato, generalità e codice fiscale delle persone delegate a operarvi, entro 7 giorni. Sanzione da 500 a 3.000 euro se omessa o tardiva.",
+      "obbligatorio": true,
+      "firma": "Legale rappresentante o procuratore",
+      "rif": {
+        "sezione": "26. Obblighi relativi alla tracciabilità dei flussi finanziari",
+        "pagina": 20
+      }
+    }
+  ],
+  "garanzie_e_costi": [
+    {
+      "voce": "Garanzia provvisoria Lotto 1",
+      "importo": "€ 1.247,48",
+      "note": "2% del valore del lotto, al lordo delle riduzioni.",
+      "rif": {
+        "sezione": "10. Garanzia provvisoria",
+        "pagina": 10
+      }
+    },
+    {
+      "voce": "Garanzia provvisoria Lotto 2",
+      "importo": "€ 2.259,02",
+      "note": "2% del valore del lotto, al lordo delle riduzioni.",
+      "rif": {
+        "sezione": "10. Garanzia provvisoria",
+        "pagina": 10
+      }
+    },
+    {
+      "voce": "Garanzia provvisoria Lotto 3",
+      "importo": "€ 1.360,66",
+      "note": "2% del valore del lotto, al lordo delle riduzioni. Per più lotti: garanzie separate o una unica pari alla somma, con indicazione di lotti e importi.",
+      "rif": {
+        "sezione": "10. Garanzia provvisoria",
+        "pagina": 10
+      }
+    },
+    {
+      "voce": "Riduzione garanzia per certificazione ISO 9000",
+      "importo": "-30%",
+      "note": "In RTI solo se tutti i componenti sono certificati. Non cumulabile con la riduzione PMI del 50%.",
+      "rif": {
+        "sezione": "10. Garanzia provvisoria - Riduzioni",
+        "pagina": 10
+      }
+    },
+    {
+      "voce": "Riduzione garanzia per micro, piccole e medie imprese",
+      "importo": "-50%",
+      "note": "Non cumulabile con la riduzione del 30% per ISO 9000.",
+      "rif": {
+        "sezione": "10. Garanzia provvisoria - Riduzioni",
+        "pagina": 10
+      }
+    },
+    {
+      "voce": "Riduzione garanzia gestita su piattaforma certificata o verificabile online",
+      "importo": "-10%",
+      "note": "Cumulabile con le altre riduzioni.",
+      "rif": {
+        "sezione": "10. Garanzia provvisoria - Riduzioni",
+        "pagina": 11
+      }
+    },
+    {
+      "voce": "Riduzione garanzia per certificazione ambientale ISO 14001",
+      "importo": "-20%",
+      "note": "Cumulabile con le altre. In RTI basta che la possieda almeno un componente. Le certificazioni vanno dichiarate in domanda e inserite nel FVOE o allegate in copia.",
+      "rif": {
+        "sezione": "10. Garanzia provvisoria - Riduzioni",
+        "pagina": 11
+      }
+    },
+    {
+      "voce": "Contributo ANAC per singolo lotto",
+      "importo": "€ 0,00",
+      "note": "Dovuto per ciascun lotto a cui si partecipa, ma l'importo in tabella è zero per tutti e tre i lotti.",
+      "rif": {
+        "sezione": "12. Pagamento del contributo a favore dell'ANAC",
+        "pagina": 11
+      }
+    },
+    {
+      "voce": "Contributo ANAC per partecipazione a più lotti",
+      "importo": "€ 20,00",
+      "note": "Dovuto se si partecipa a più lotti con valore complessivo pari o superiore a € 150.000,00, tramite il Portale dei Pagamenti ANAC. Sommando gli importi a base di gara (nostro calcolo): si paga per qualsiasi combinazione che includa il Lotto 2; Lotti 1+3 insieme valgono € 130.406,90 e restano sotto soglia. Il mancato pagamento è sanabile con soccorso istruttorio.",
+      "rif": {
+        "sezione": "12. Pagamento del contributo a favore dell'ANAC",
+        "pagina": 11
+      }
+    },
+    {
+      "voce": "Imposta di bollo sulla domanda",
+      "importo": "€ 16,00",
+      "note": "Tramite F24, bollo virtuale, @e.bollo oppure marca da bollo con numero seriale indicato in domanda e copia .pdf allegata.",
+      "rif": {
+        "sezione": "15.1 Domanda di partecipazione ed eventuale procura",
+        "pagina": 13
+      }
+    },
+    {
+      "voce": "Garanzia definitiva",
+      "importo": "",
+      "note": "Calcolata sull'importo contrattuale secondo l'art. 117 del Codice; importo non indicato nel disciplinare.",
+      "rif": {
+        "sezione": "25. Aggiudicazione dell'appalto e stipula del contratto",
+        "pagina": 20
+      }
+    },
+    {
+      "voce": "Spese contrattuali, imposte e tasse di registro",
+      "importo": "",
+      "note": "Tutte a carico dell'aggiudicatario; contratto per scrittura privata. Importo non indicato.",
+      "rif": {
+        "sezione": "25. Aggiudicazione dell'appalto e stipula del contratto",
+        "pagina": 20
+      }
+    }
+  ],
+  "valutazione": {
+    "punteggio_tecnico": 60,
+    "punteggio_economico": 40,
+    "soglia_sbarramento": "",
+    "criteri": []
+  },
+  "attenzione": [
+    {
+      "livello": "esclusione",
+      "titolo": "Scadenza offerte: 27/04/2026 ore 12:00, solo su START",
+      "spiegazione": "Dopo quell'orario START non accetta l'offerta (irricevibile) e fa fede l'orario della piattaforma. Il caricamento è a rischio del concorrente: partire con anticipo, file massimo 150 MB ciascuno, solo formati statici (.pdf, .p7m, .zip, .rar).",
+      "rif": {
+        "sezione": "13. Modalità di presentazione dell'offerta",
+        "pagina": 11
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Requisiti tecnici e di iscrizione rimandati al Capitolato",
+      "spiegazione": "I par. 6.1 e 6.3 non indicano i requisiti ma rimandano al Capitolato speciale, mentre i par. 6.4 e 6.5 citano 'lett. a)' inesistenti nel disciplinare (iscrizione per autoriparazione e servizi analoghi di manutenzione veicoli, 'nel decennio precedente'). Importi e anni dei servizi analoghi non sono nel disciplinare: leggere il Capitolato e, in caso di dubbio, chiedere chiarimenti almeno 7 giorni prima della scadenza offerte. Chi partecipa a più lotti deve sommare i requisiti richiesti per ogni lotto.",
+      "rif": {
+        "sezione": "6. Requisiti di ordine speciale e mezzi di prova",
+        "pagina": 8
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Impegno 15% giovani e 15% donne nelle assunzioni",
+      "spiegazione": "L'impegno è richiesto a pena di esclusione e la sua omissione non si può sanare con il soccorso istruttorio. Va dichiarato nell'offerta tecnica.",
+      "rif": {
+        "sezione": "9. Condizioni di esecuzione / 14. Soccorso istruttorio",
+        "pagina": 10
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Garanzia provvisoria a pena di esclusione",
+      "spiegazione": "Serve per ogni lotto (2% del valore), con data certa prima della scadenza offerte e validità di almeno 180 giorni. Se è firmata da un soggetto non legittimato l'errore non è sanabile: verificare che il garante sia autorizzato (Comunicazione congiunta Banca d'Italia/IVASS/ANAC del 18 luglio 2025).",
+      "rif": {
+        "sezione": "10. Garanzia provvisoria",
+        "pagina": 10
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Nessun prezzo fuori dalla busta economica",
+      "spiegazione": "Se elementi di prezzo compaiono nella documentazione amministrativa o nell'offerta tecnica l'offerta è esclusa. Escluse anche offerte parziali, condizionate, alternative o in aumento sulla base d'asta.",
+      "rif": {
+        "sezione": "22. Valutazione delle offerte tecniche ed economiche",
+        "pagina": 18
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Offerta economica: elementi obbligatori e coerenza con la scheda di dettaglio",
+      "spiegazione": "Ribasso unico, oneri aziendali per la sicurezza e costi della manodopera sono richiesti a pena di esclusione. Il ribasso deve essere coerente con il prezzo che risulta dalla scheda di dettaglio (sconto ricambi, costo orario, costo revisioni). Errori nell'offerta non sono sanabili con soccorso istruttorio.",
+      "rif": {
+        "sezione": "17. Offerta economica",
+        "pagina": 16
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Offerta tecnica: documenti richiesti a pena di esclusione",
+      "spiegazione": "Scheda d'offerta con gli impegni tabellari, progetto di assorbimento del personale e dichiarazioni vanno caricati per ogni lotto. Ambiguità: anche le certificazioni ISO 9001, ISO 14001 e UNI/PdR 125:2022 sono elencate 'a pena di esclusione' pur servendo solo per i punti; chi non le ha dovrebbe chiedere chiarimento.",
+      "rif": {
+        "sezione": "16. Offerta tecnica",
+        "pagina": 16
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Patto di Integrità",
+      "spiegazione": "La mancata accettazione o il mancato rispetto del Patto di Integrità del Comune di Arezzo comporta l'esclusione.",
+      "rif": {
+        "sezione": "5. Altre cause di esclusione",
+        "pagina": 7
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Rapporto sul personale e relazione di genere",
+      "spiegazione": "Imprese con più di 50 dipendenti: caricare nel FVOE il rapporto sul personale (art. 46 D.Lgs. 198/2006) entro la presentazione dell'offerta. Imprese da 15 a 50 dipendenti: escluse se nei 12 mesi precedenti non hanno consegnato la relazione di genere su un precedente appalto.",
+      "rif": {
+        "sezione": "5. Altre cause di esclusione",
+        "pagina": 7
+      }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Partecipazione in più forme allo stesso lotto",
+      "spiegazione": "Vietato partecipare allo stesso lotto da soli e in RTI/consorzio/rete, o in più raggruppamenti: se le offerte risultano riconducibili a un unico centro decisionale si è esclusi (5 giorni per dimostrare il contrario). Vietato partecipare a più di un consorzio stabile. In caso di avvalimento premiale, ausiliaria e ausiliata non possono partecipare entrambe alla gara.",
+      "rif": {
+        "sezione": "4. Soggetti ammessi e condizioni di partecipazione",
+        "pagina": 6
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Officina entro 15 km entro 15 giorni dall'aggiudicazione",
+      "spiegazione": "Chi vince deve disporre entro 15 giorni dall'aggiudicazione di un'officina entro 15 km dalle sedi dell'autoparco comunale del lotto. Verificare subito le distanze: le sedi sono indicate nei documenti di lotto, non nel disciplinare.",
+      "rif": {
+        "sezione": "9. Condizioni di esecuzione",
+        "pagina": 10
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Criteri di punteggio non riportati nel disciplinare",
+      "spiegazione": "Il disciplinare indica solo 60 punti tecnica e 40 economica e rimanda per criteri, formule e metodo di calcolo alla 'Tabella dei criteri di valutazione' (Sezione C del progetto). I criteri sono solo quantitativi e tabellari (tempestività, garanzia, certificazioni): i punti si ottengono in automatico, quindi conta ogni impegno dichiarato. Non è indicata una soglia di sbarramento.",
+      "rif": {
+        "sezione": "18. Criterio di aggiudicazione",
+        "pagina": 17
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "CIG del Lotto 2 errato nella tabella ANAC",
+      "spiegazione": "Nella tabella del contributo ANAC il Lotto 2 riporta il CIG BB15B085EA, che è quello del Lotto 3; il CIG corretto del Lotto 2 indicato altrove è BB15B07517. Usare il CIG giusto per FVOE e pagamenti e, se serve, chiedere conferma.",
+      "rif": {
+        "sezione": "12. Pagamento del contributo a favore dell'ANAC",
+        "pagina": 11
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Contributo ANAC di € 20,00 se si partecipa a più lotti",
+      "spiegazione": "Per i singoli lotti il contributo è € 0,00, ma partecipando a più lotti con valore complessivo da € 150.000,00 in su si pagano € 20,00. In pratica succede per ogni combinazione che comprende il Lotto 2.",
+      "rif": {
+        "sezione": "12. Pagamento del contributo a favore dell'ANAC",
+        "pagina": 11
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Subappalto: va dichiarato e ci sono limiti; testo contraddittorio",
+      "spiegazione": "Se in domanda non si indicano le prestazioni da subappaltare, il subappalto è vietato. Vietato subappaltare la parte prevalente e il subappalto a cascata; impegno a dare almeno il 20% del subappaltato a PMI. Contraddizione: il par. 8 motiva il limite con 'servizi ad alta intensità di manodopera', mentre il par. 18 dice che l'appalto non è ad alta intensità di manodopera.",
+      "rif": {
+        "sezione": "8. Subappalto",
+        "pagina": 9
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Clausola sociale: assorbimento del personale uscente",
+      "spiegazione": "L'aggiudicatario deve assumere prioritariamente il personale dell'appaltatore uscente con le tutele del CCNL C030. L'elenco del personale è nell'Allegato D - Elenco Personale del progetto (nell'elenco documenti la Sezione D è invece il Quadro Economico: verificare quale documento contiene l'elenco). Valutare il costo prima di offrire.",
+      "rif": {
+        "sezione": "9. Condizioni di esecuzione",
+        "pagina": 10
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Anomalia dell'offerta",
+      "spiegazione": "È anomala l'offerta con punteggio prezzo e punteggio tecnico entrambi oltre i 4/5 del massimo (oltre 32 su 40 e oltre 48 su 60). In quel caso servono spiegazioni entro massimo 15 giorni; occhio ai costi della manodopera, stimati dal Comune a € 20,53/ora.",
+      "rif": {
+        "sezione": "23. Verifica di anomalia delle offerte",
+        "pagina": 18
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Importo non garantito e parco mezzi variabile",
+      "spiegazione": "Il contratto finisce prima se si esaurisce l'importo aggiudicato; il Comune può aumentare o ridurre il numero di veicoli senza indennizzi e imporre variazioni fino al quinto (Lotto 1 € 12.474,82, Lotto 2 € 22.590,16, Lotto 3 € 13.606,56).",
+      "rif": {
+        "sezione": "3.1 Durata / 3.3 Modifica del contratto",
+        "pagina": 5
+      }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Soccorso istruttorio: solo 5 giorni",
+      "spiegazione": "Errori nei documenti amministrativi (anche firma mancante, se si riconosce la provenienza) si possono sanare, ma la risposta va data entro 5 giorni, altrimenti esclusione. Offerta tecnica ed economica non sono sanabili.",
+      "rif": {
+        "sezione": "14. Soccorso istruttorio",
+        "pagina": 12
+      }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Revisione prezzi limitata",
+      "spiegazione": "I prezzi si aggiornano solo se la variazione dei costi supera il 5% dell'importo complessivo, nella misura dell'80% della variazione e solo dal secondo anno. I listini ricambi si aggiornano a fine annualità applicando lo sconto offerto.",
+      "rif": {
+        "sezione": "3.2 Revisione prezzi",
+        "pagina": 5
+      }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Date del contratto poco coerenti",
+      "spiegazione": "L'avvio è previsto 'presumibilmente dal 01/05/2026', ma la prima seduta è il 28/04/2026 e il contratto non può essere firmato prima di 32 giorni dall'aggiudicazione. La data della seduta è scritta con un refuso ('28(04/2026'). Prevedere un avvio più tardi.",
+      "rif": {
+        "sezione": "3.1 Durata / 20. Svolgimento delle operazioni di gara",
+        "pagina": 17
+      }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Inversione procedimentale possibile",
+      "spiegazione": "Il Comune può valutare prima offerte tecniche ed economiche e solo dopo la documentazione amministrativa del primo classificato.",
+      "rif": {
+        "sezione": "20. Svolgimento delle operazioni di gara",
+        "pagina": 17
+      }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Livello di identità digitale non uniforme nel testo",
+      "spiegazione": "Il par. 1.1 richiede identità digitale di livello LoA 3, il par. 1.2 ammette SPID di livello 2 o superiore. Per sicurezza usare CIE, CNS o SPID di livello adeguato e provare l'accesso a START per tempo.",
+      "rif": {
+        "sezione": "1.1 La piattaforma / 1.2 Dotazioni tecniche",
+        "pagina": 1
+      }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Offerta vincolante per 180 giorni",
+      "spiegazione": "L'offerta vincola per 180 giorni dalla scadenza; se la gara si allunga verrà chiesto di confermare offerta e garanzia: non rispondere in tempo equivale a rinunciare.",
+      "rif": {
+        "sezione": "13.1 Regole per la presentazione dell'offerta",
+        "pagina": 12
+      }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Documenti in italiano",
+      "spiegazione": "Tutta la documentazione va in italiano; i documenti in lingua straniera richiedono traduzione giurata.",
+      "rif": {
+        "sezione": "13.1 Regole per la presentazione dell'offerta",
+        "pagina": 12
+      }
+    }
+  ]
+}

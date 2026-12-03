@@ -1,0 +1,736 @@
+{
+  "gara": {
+    "oggetto": "Concessione del servizio di ristoro tramite 7 distributori automatici (3 di bevande calde, 3 di bevande fredde, 1 di snack e alimenti preconfezionati) presso la Scuola Telecomunicazioni FF.AA. di Chiavari (GE), a ridotto impatto ambientale (CAM, art. 57 D.Lgs. 36/2023), dal 01/10/2026 al 30/09/2030.",
+    "stazione_appaltante": "Ministero della Difesa – Scuola Telecomunicazioni FF.AA. (STELMILIT), Ufficio Amministrazione, Via Parma 34, 16043 Chiavari (GE) – PEC stelmilit@postacert.difesa.it",
+    "tipo_contratto": "concessione",
+    "procedura": "Procedura negoziata sottosoglia senza previa pubblicazione di bando, svolta come RdO aperta su MEPA n. 6493592 (D.Lgs. 36/2023)",
+    "criterio_aggiudicazione": "Offerta economicamente più vantaggiosa – miglior rapporto qualità/prezzo (60 tecnica / 40 economica), con punteggi tutti tabellari",
+    "cig": ["BCA87F8DC2"],
+    "cup": "",
+    "importo_base": "Valore stimato della concessione € 100.000,00 per quattro anni (€ 25.000,00 annui), al netto di IVA; comprende costi della manodopera € 2966,60 annui pari a € 11.866,40 per quattro anni, non soggetti a ribasso; oneri per la sicurezza da interferenze € 0,00. Le offerte si fanno sui prezzi dei singoli prodotti, entro i prezzi base palesi (Allegato n. 1).",
+    "durata": "4 anni, dal 01/10/2026 al 30/09/2030; la concessione non è prorogabile (art. 178, comma 5, D.Lgs. 36/2023)",
+    "lotti": [],
+    "piattaforma": "MEPA – Sistema di e-procurement Consip, www.acquistinretepa.it (RdO aperta n. 6493592)",
+    "sopralluogo": {
+      "previsto": true,
+      "obbligatorio": false,
+      "dettagli": "Facoltativo. Data e ora da concordare con il Capo Ufficio Comando Ten. Col. Luigi COMMISSIONE (tel. 0185/3334428, luigi-commissione@marina.difesa.it); l'istanza va poi inviata via PEC a stelmilit@postacert.difesa.it con oggetto “ISTANZA RICHIESTA SOPRALLUOGO PER PARTECIPAZIONE GARA CONCESSIONE DISTRIBUTORI AUTOMATICI STELMILIT CHIAVARI – ALL’ATT.NE TEN COL COMMISSIONE”. Si può fare di persona o a distanza. Può farlo il legale rappresentante, il procuratore o il direttore tecnico con documento d'identità, oppure un delegato con delega, proprio documento e copia di quello del delegante; un delegato non può rappresentare più concorrenti. Il disciplinare non fissa un termine ultimo per il sopralluogo."
+    }
+  },
+  "riassunto": "Concessione di quattro anni (01/10/2026–30/09/2030) per installare e gestire 7 distributori automatici di bevande e snack nella Scuola Telecomunicazioni FF.AA. di Chiavari, valore stimato € 100.000,00 IVA esclusa (€ 25.000,00 l'anno), con il rischio operativo tutto a carico del gestore. Si partecipa su MEPA (RdO aperta 6493592) entro le ore 18:00 del 12/09/2026: basta l'iscrizione alla Camera di Commercio per attività pertinenti, non sono richiesti fatturati minimi né esperienze pregresse, il sopralluogo è facoltativo e il contributo ANAC non è dovuto. Vince l'offerta economicamente più vantaggiosa 60/40 con punteggi tutti tabellari: pesano soprattutto lo sconto sui pagamenti cashless (fino a 25 punti), l'anno di fabbricazione dei distributori (10 punti) e le certificazioni ISO/TQS Vending (11 punti), mentre i 40 punti economici dipendono dal prezzo di ogni prodotto, mai sopra i prezzi massimi. Punti delicati: l'iscrizione richiesta con fascia di classificazione “B” del D.M. 274/1997 (insolita per il vending, da chiarire con un quesito) e lo sconto cashless valutato nell'offerta tecnica nonostante il divieto di inserire elementi di prezzo nella stessa.",
+  "scadenze": [
+    {
+      "evento": "Invio quesiti di chiarimento",
+      "data": "",
+      "ora": "",
+      "note": "Almeno 10 giorni prima della scadenza delle offerte, solo tramite l'area chiarimenti del MEPA e in italiano. Con scadenza offerte il 12/09/2026 il termine cade indicativamente il 02/09/2026: verificare la data esatta sulla RdO.",
+      "rif": { "sezione": "2.2 Chiarimenti", "pagina": 7 }
+    },
+    {
+      "evento": "Pubblicazione risposte ai chiarimenti",
+      "data": "",
+      "ora": "",
+      "note": "Almeno 6 giorni prima della scadenza delle offerte (indicativamente entro il 06/09/2026), nella documentazione della RdO.",
+      "rif": { "sezione": "2.2 Chiarimenti", "pagina": 7 }
+    },
+    {
+      "evento": "Sopralluogo facoltativo",
+      "data": "",
+      "ora": "",
+      "note": "Da concordare con il referente e richiedere via PEC; il disciplinare non indica un termine ultimo.",
+      "rif": { "sezione": "8. Sopralluogo", "pagina": 13 }
+    },
+    {
+      "evento": "Termine presentazione offerte",
+      "data": "2026-09-12",
+      "ora": "18:00",
+      "note": "Entro e non oltre, a pena di irricevibilità; fa fede l'orario della piattaforma MEPA. Il 12/09/2026 è un sabato.",
+      "rif": { "sezione": "10. Modalità di presentazione dell'offerta e sottoscrizione dei documenti di gara", "pagina": 14 }
+    },
+    {
+      "evento": "Richiesta di rettifica di errori materiali nell'offerta tecnica o economica",
+      "data": "",
+      "ora": "",
+      "note": "Possibile tramite piattaforma fino al giorno fissato per l'apertura; non può modificare l'offerta in modo sostanziale.",
+      "rif": { "sezione": "10.1 Regole per la presentazione dell'offerta", "pagina": 15 }
+    },
+    {
+      "evento": "Prima seduta (apertura documentazione amministrativa)",
+      "data": "2026-09-14",
+      "ora": "10:30",
+      "note": "Seduta telematica sul MEPA: si apre solo la busta amministrativa; offerte tecniche ed economiche restano chiuse.",
+      "rif": { "sezione": "17. Svolgimento delle operazioni di gara / 18. Verifica documentazione amministrativa", "pagina": 23 }
+    },
+    {
+      "evento": "Risposta al soccorso istruttorio",
+      "data": "",
+      "ora": "",
+      "note": "7 giorni dalla richiesta; se il termine scade inutilmente si è esclusi.",
+      "rif": { "sezione": "11. Soccorso istruttorio", "pagina": 15 }
+    },
+    {
+      "evento": "Prova che la partecipazione in più forme non ha influito sulla gara",
+      "data": "",
+      "ora": "",
+      "note": "Entro 5 giorni dalla comunicazione della stazione appaltante.",
+      "rif": { "sezione": "3.3 Soggetti ammessi in forma singola e associata e condizioni di partecipazione", "pagina": 9 }
+    },
+    {
+      "evento": "Sostituzione dell'impresa ausiliaria (avvalimento)",
+      "data": "",
+      "ora": "",
+      "note": "Entro 10 giorni dalla richiesta della stazione appaltante, pena l'esclusione.",
+      "rif": { "sezione": "5. Avvalimento", "pagina": 12 }
+    },
+    {
+      "evento": "Apertura offerte tecniche",
+      "data": "",
+      "ora": "",
+      "note": "Data e ora comunicate tramite piattaforma ai soli concorrenti ammessi.",
+      "rif": { "sezione": "19. Valutazione delle offerte tecniche ed economiche", "pagina": 24 }
+    },
+    {
+      "evento": "Risposta a richieste di chiarimento sull'offerta tecnica o economica",
+      "data": "",
+      "ora": "",
+      "note": "5 giorni; i chiarimenti non possono modificare l'offerta.",
+      "rif": { "sezione": "11. Soccorso istruttorio", "pagina": 15 }
+    },
+    {
+      "evento": "Offerta migliorativa in caso di parità",
+      "data": "",
+      "ora": "",
+      "note": "Entro 5 giorni dalla richiesta, solo se due o più offerte hanno stesso punteggio complessivo e stessi punteggi parziali.",
+      "rif": { "sezione": "19. Valutazione delle offerte tecniche ed economiche", "pagina": 24 }
+    },
+    {
+      "evento": "Giustificazioni per offerta anormalmente bassa",
+      "data": "",
+      "ora": "",
+      "note": "Termine non superiore a 15 giorni dal ricevimento della richiesta.",
+      "rif": { "sezione": "20. Verifica di anomalia delle offerte", "pagina": 25 }
+    },
+    {
+      "evento": "Validità dell'offerta",
+      "data": "",
+      "ora": "",
+      "note": "180 giorni dalla scadenza del termine di presentazione (indicativamente fino all'11/03/2027); se la gara è ancora in corso può essere chiesta una proroga, e non rispondere equivale a rinuncia.",
+      "rif": { "sezione": "10.1 Regole per la presentazione dell'offerta", "pagina": 14 }
+    },
+    {
+      "evento": "Stipula del contratto",
+      "data": "",
+      "ora": "",
+      "note": "Entro 60 giorni dall'aggiudicazione, salvo art. 18 comma 2 del Codice; alla stipula va presentata la garanzia definitiva.",
+      "rif": { "sezione": "21. Aggiudicazione dell'appalto e stipula del contratto", "pagina": 25 }
+    },
+    {
+      "evento": "Comunicazione del conto corrente dedicato",
+      "data": "",
+      "ora": "",
+      "note": "Entro 7 giorni dall'accensione del conto o dal suo primo utilizzo per la commessa; sanzione da 500 a 3.000 euro se omessa o tardiva.",
+      "rif": { "sezione": "22. Obblighi relativi alla tracciabilità dei flussi finanziari", "pagina": 26 }
+    },
+    {
+      "evento": "Inizio della concessione",
+      "data": "2026-10-01",
+      "ora": "",
+      "note": "Durata quadriennale.",
+      "rif": { "sezione": "Frontespizio", "pagina": 1 }
+    },
+    {
+      "evento": "Fine della concessione",
+      "data": "2030-09-30",
+      "ora": "",
+      "note": "Non prorogabile: si intende disdetta alla naturale scadenza.",
+      "rif": { "sezione": "Frontespizio / 3.1 Durata", "pagina": 1 }
+    }
+  ],
+  "requisiti": [
+    {
+      "categoria": "generale",
+      "requisito": "Assenza delle cause di esclusione automatica (art. 94 del Codice)",
+      "dettaglio": "Nessuna delle situazioni dell'art. 94, dichiarata per tutti i soggetti dell'art. 94 comma 3 (incluso l'eventuale amministratore di fatto). Richiesto a pena di esclusione.",
+      "dimostrazione": "Dichiarazioni nella domanda di partecipazione e nel DGUE; verifica della stazione appaltante tramite FVOE.",
+      "rif": { "sezione": "3.4 Requisiti di ordine generale e altre cause di esclusione", "pagina": 9 }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Assenza delle cause di esclusione non automatica (art. 95 del Codice)",
+      "dettaglio": "Vanno dichiarate le gravi infrazioni (art. 95 c.1 lett. a), gli atti dell'art. 98 c.6 e gli altri comportamenti dell'art. 98 commessi nei tre anni prima della pubblicazione del bando, anche se impugnati. Accertate in contraddittorio; possibile il self cleaning (non per irregolarità contributive e fiscali).",
+      "dimostrazione": "Dichiarazioni nella domanda di partecipazione e nel DGUE; verifica tramite FVOE.",
+      "rif": { "sezione": "12.1 Domanda di partecipazione ed eventuale procura", "pagina": 16 }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Divieto di pantouflage",
+      "dettaglio": "Esclusione se l'impresa ha dato incarichi, in violazione dell'art. 53 comma 16-ter del D.Lgs. 165/2001, a ex dipendenti che negli ultimi tre anni hanno esercitato poteri autoritativi o negoziali presso l'amministrazione.",
+      "dimostrazione": "",
+      "rif": { "sezione": "3.4 Requisiti di ordine generale e altre cause di esclusione", "pagina": 10 }
+    },
+    {
+      "categoria": "generale",
+      "requisito": "Accettazione e rispetto del Patto di integrità",
+      "dettaglio": "La mancata accettazione o il mancato rispetto del Patto di integrità (Allegato n. 5) è causa di esclusione (art. 83-bis D.Lgs. 159/2011).",
+      "dimostrazione": "Patto di integrità (Allegato n. 5) caricato nella busta amministrativa e accettazione dichiarata nella domanda.",
+      "rif": { "sezione": "3.4 Requisiti di ordine generale e altre cause di esclusione", "pagina": 10 }
+    },
+    {
+      "categoria": "idoneita_professionale",
+      "requisito": "Iscrizione al Registro delle Imprese o all'Albo delle Imprese artigiane",
+      "dettaglio": "Per attività pertinenti con l'oggetto della gara, con appartenenza almeno alla fascia di classificazione “B” di cui all'art. 3 del D.M. 7 luglio 1997, n. 274. Imprese di altri Stati UE: iscrizione in un registro dell'allegato II.11 del Codice. Non è ammesso l'avvalimento per questo requisito.",
+      "dimostrazione": "Da indicare nel DGUE; acquisita d'ufficio dalla stazione appaltante tramite FVOE.",
+      "rif": { "sezione": "4.1 Requisiti di idoneità professionale", "pagina": 10 }
+    },
+    {
+      "categoria": "idoneita_professionale",
+      "requisito": "Iscrizione per ciascun membro di RTI, consorzio ordinario, GEIE o rete",
+      "dettaglio": "L'iscrizione del punto 4.1 deve essere posseduta da ciascun componente del raggruppamento/consorzio/GEIE (anche da costituire) e dal GEIE stesso; nelle reti da ciascun retista e dall'organo comune se ha soggettività giuridica.",
+      "dimostrazione": "DGUE di ciascun componente; verifica tramite FVOE.",
+      "rif": { "sezione": "4.2 Indicazioni sui requisiti speciali nei raggruppamenti temporanei, consorzi ordinari, aggregazioni di imprese di rete, GEIE", "pagina": 11 }
+    },
+    {
+      "categoria": "idoneita_professionale",
+      "requisito": "Iscrizione per consorzi di cooperative, artigiani e consorzi stabili",
+      "dettaglio": "L'iscrizione del punto 4.1 deve essere posseduta dal consorzio e dai consorziati indicati come esecutori.",
+      "dimostrazione": "DGUE del consorzio e delle consorziate esecutrici; verifica tramite FVOE.",
+      "rif": { "sezione": "4.3 Indicazioni sui requisiti speciali nei consorzi di cooperative, consorzi di imprese artigiane, consorzi stabili", "pagina": 11 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Applicazione del CCNL indicato (condizione di esecuzione)",
+      "dettaglio": "Applicare ai lavoratori (anche in subappalto) il CCNL per i dipendenti da aziende del terziario, della distribuzione e dei servizi, oppure un contratto con tutele equivalenti. Chi usa un CCNL diverso deve allegare la dichiarazione di equivalenza nella busta tecnica. L'omessa indicazione delle modalità con cui si rispetteranno le condizioni dell'art. 7 non è sanabile.",
+      "dimostrazione": "Dichiarazione di equivalenza delle tutele (solo se CCNL diverso), verificata prima dell'aggiudicazione.",
+      "rif": { "sezione": "7. Requisiti di partecipazione e/o condizioni di esecuzione", "pagina": 12 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Impegno su pari opportunità e inclusione lavorativa",
+      "dettaglio": "L'aggiudicatario si impegna a rispettare il quadro normativo su pari opportunità generazionali, di genere e inclusione di persone con disabilità o svantaggiate.",
+      "dimostrazione": "",
+      "rif": { "sezione": "7. Requisiti di partecipazione e/o condizioni di esecuzione", "pagina": 12 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Divieto di partecipare in più forme",
+      "dettaglio": "Esclusione se le offerte risultano riconducibili a un unico centro decisionale: non si può partecipare in più RTI/consorzi/reti, né sia singolarmente sia in forma associata, né come consorziato esecutore che partecipa anche in altra forma.",
+      "dimostrazione": "Dichiarazione nella domanda di partecipazione.",
+      "rif": { "sezione": "3.3 Soggetti ammessi in forma singola e associata e condizioni di partecipazione", "pagina": 9 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Dotazioni digitali per partecipare",
+      "dettaglio": "SPID (o mezzo eIDAS), domicilio digitale iscritto negli indici previsti dal CAD e certificato di firma digitale valido del legale rappresentante o di chi ha poteri di firma.",
+      "dimostrazione": "",
+      "rif": { "sezione": "1.2 Dotazioni tecniche", "pagina": 5 }
+    },
+    {
+      "categoria": "altro",
+      "requisito": "Imprese in concordato preventivo con continuità aziendale",
+      "dettaglio": "Devono dichiarare gli estremi del provvedimento di ammissione e dell'autorizzazione a partecipare alle gare e presentare la relazione di un professionista che attesti la ragionevole capacità di adempimento. Tra il deposito della domanda (art. 40) e il decreto (art. 47) del codice della crisi è sempre necessario l'avvalimento.",
+      "dimostrazione": "Dichiarazione ai sensi degli artt. 46 e 47 DPR 445/2000 e relazione del professionista.",
+      "rif": { "sezione": "12.2 Dichiarazioni da rendere a cura degli operatori economici ammessi al concordato preventivo con continuità aziendale", "pagina": 17 }
+    }
+  ],
+  "documenti": [
+    {
+      "busta": "amministrativa",
+      "documento": "Domanda di partecipazione (Allegato n. 2)",
+      "descrizione": "Sul modello messo a disposizione in piattaforma. Contiene: lotto per cui si concorre, forma di partecipazione, dati dei soggetti art. 94 c.3, cause di esclusione art. 95/98 degli ultimi tre anni, misure di self cleaning, non partecipazione in più forme, consenso al trattamento dati via FVOE, accettazione di tutta la documentazione e del Patto di integrità.",
+      "obbligatorio": true,
+      "firma": "Firma digitale del legale rappresentante o di un procuratore; RTI/consorzio/GEIE costituito: mandataria/capofila; non costituito: tutti i componenti; consorzi art. 65 lett. b), c), d): il consorzio. Reti secondo i casi del punto 12.1.",
+      "rif": { "sezione": "12.1 Domanda di partecipazione ed eventuale procura", "pagina": 16 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "DGUE – Documento di Gara Unico Europeo (Allegato n. 4)",
+      "descrizione": "Dichiarazioni sui requisiti generali e sull'iscrizione camerale (inclusa la fascia di classificazione “B”); qui vanno indicate anche le eventuali cause di esclusione e le misure di self cleaning e, se serve, una diversa soglia di subappalto verso le PMI.",
+      "obbligatorio": true,
+      "firma": "Firma digitale (regola generale del punto 10)",
+      "rif": { "sezione": "12. Domanda di partecipazione e documentazione amministrativa", "pagina": 15 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Procura",
+      "descrizione": "Copia conforme all'originale, solo se firma un procuratore. Non serve se i poteri del procuratore risultano dalla visura camerale.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "12.1 Domanda di partecipazione ed eventuale procura", "pagina": 17 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Patto di integrità (Allegato n. 5)",
+      "descrizione": "Sul modello predisposto in piattaforma. La mancata accettazione è causa di esclusione.",
+      "obbligatorio": true,
+      "firma": "Firma digitale del legale rappresentante o procuratore",
+      "rif": { "sezione": "12. Domanda di partecipazione e documentazione amministrativa", "pagina": 16 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione conto corrente dedicato – tracciabilità flussi finanziari (Allegato n. 8)",
+      "descrizione": "Sul modello predisposto in piattaforma: estremi del conto dedicato e generalità e codice fiscale delle persone delegate a operare.",
+      "obbligatorio": true,
+      "firma": "Legale rappresentante o soggetto munito di procura",
+      "rif": { "sezione": "12. Domanda di partecipazione e documentazione amministrativa", "pagina": 16 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione di avvalimento – dichiarazione sostitutiva del soggetto ausiliario (Allegato n. 6)",
+      "descrizione": "Solo in caso di avvalimento, una per ciascuna ausiliaria, sul modello predisposto. L'ausiliaria presenta anche un proprio DGUE e si impegna a mettere a disposizione le risorse per tutta la durata del contratto.",
+      "obbligatorio": false,
+      "firma": "Impresa ausiliaria",
+      "rif": { "sezione": "12.3 Documentazione in caso di avvalimento", "pagina": 18 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Contratto di avvalimento",
+      "descrizione": "Solo in caso di avvalimento. Deve essere nativo digitale e indicare le risorse umane e strumentali messe a disposizione (se mancano, il contratto è nullo e non si può sanare) e se serve per un requisito, per migliorare l'offerta o per entrambi.",
+      "obbligatorio": false,
+      "firma": "Firma digitale di entrambe le parti",
+      "rif": { "sezione": "5. Avvalimento", "pagina": 12 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "DGUE dell'impresa ausiliaria",
+      "descrizione": "Solo in caso di avvalimento: dichiara i requisiti generali e quelli prestati, compilando le parti pertinenti.",
+      "obbligatorio": false,
+      "firma": "Impresa ausiliaria",
+      "rif": { "sezione": "5. Avvalimento", "pagina": 12 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Mandato collettivo irrevocabile con rappresentanza (RTI già costituito)",
+      "descrizione": "Copia del mandato conferito alla mandataria per atto pubblico o scrittura privata autenticata.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "12.4 Documentazione ulteriore per i soggetti associati", "pagina": 18 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Atto costitutivo e statuto (consorzio ordinario o GEIE già costituito)",
+      "descrizione": "Copia, con indicazione del soggetto designato come capofila.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "12.4 Documentazione ulteriore per i soggetti associati", "pagina": 18 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione di impegno a costituire RTI/consorzio/GEIE (non ancora costituito)",
+      "descrizione": "Resa da ciascun componente: a chi sarà conferito il mandato, impegno a rispettare l'art. 68 del Codice, parti del servizio eseguite da ciascuno.",
+      "obbligatorio": false,
+      "firma": "Ciascun componente",
+      "rif": { "sezione": "12.4 Documentazione ulteriore per i soggetti associati", "pagina": 18 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazione delle parti del servizio eseguite da ciascun componente",
+      "descrizione": "Per tutte le forme associate (RTI, consorzi ordinari, GEIE, reti): parti del servizio o percentuale in caso di servizio indivisibile.",
+      "obbligatorio": false,
+      "firma": "Per le reti con soggettività giuridica: firma digitale",
+      "rif": { "sezione": "12.4 Documentazione ulteriore per i soggetti associati", "pagina": 18 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Contratto di rete (e mandato all'organo comune o alla mandataria)",
+      "descrizione": "Solo per aggregazioni di imprese in rete: copia del contratto di rete, più copia del mandato collettivo o dichiarazioni di impegno secondo il tipo di rete, e indicazione delle imprese per cui la rete concorre.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "12.4 Documentazione ulteriore per i soggetti associati", "pagina": 18 }
+    },
+    {
+      "busta": "amministrativa",
+      "documento": "Dichiarazioni e relazione del professionista per imprese in concordato preventivo",
+      "descrizione": "Solo per imprese in concordato con continuità aziendale: estremi dei provvedimenti del tribunale e relazione di un professionista sulla capacità di adempiere.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "12.2 Dichiarazioni da rendere a cura degli operatori economici ammessi al concordato preventivo con continuità aziendale", "pagina": 17 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Relazione tecnica",
+      "descrizione": "Proposta tecnico-organizzativa che risponde a ciascun criterio della tabella del punto 15.1 (anno di fabbricazione, tempo di intervento, misure ambientali, sconto cashless, certificazioni), redatta secondo l'Allegato n. 3 e il Capitolato tecnico. Richiesta a pena di inammissibilità/esclusione. Non sono indicati limiti di pagine.",
+      "obbligatorio": true,
+      "firma": "Firma digitale secondo le modalità del punto 12.1",
+      "rif": { "sezione": "13. Offerta tecnica", "pagina": 19 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Documentazione sull'anno di fabbricazione dei distributori",
+      "descrizione": "I punti sono tabellari e si ottengono solo con documentazione attestante: l'anno vale per tutti e 7 i distributori, non sono ammesse dotazioni parziali.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Documentazione sull'uso di prodotti biologici “filiera corta” e/o “km 0”",
+      "descrizione": "Serve per ottenere 1 punto (una sola tipologia) o 2 punti (entrambe).",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Documentazione sull'impegno alla verifica dei contratti collettivi nazionali",
+      "descrizione": "Serve per ottenere 2 punti.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Documentazione sull'impegno per pari opportunità di genere, generazionali e inclusione lavorativa",
+      "descrizione": "2 punti per ciascuna categoria (genere, generazionale, inclusione), fino a 6 punti.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Certificato ISO 9001",
+      "descrizione": "Vale 1 punto.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Certificato ISO 14001",
+      "descrizione": "Vale 2 punti.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Certificato ISO 22000",
+      "descrizione": "Vale 3 punti.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Certificazione TQS Vending",
+      "descrizione": "Vale 4 punti.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Attestazione di servizi di distribuzione automatica in corso",
+      "descrizione": "Attestazione di svolgere, alla data di scadenza del bando, servizi di distribuzione automatica presso amministrazioni pubbliche e ditte private: vale 1 punto.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+    },
+    {
+      "busta": "tecnica",
+      "documento": "Dichiarazione di equivalenza delle tutele del CCNL",
+      "descrizione": "Solo se si applica un CCNL diverso da quello del terziario, distribuzione e servizi indicato al punto 3, con l'eventuale documentazione probatoria.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "13. Offerta tecnica", "pagina": 19 }
+    },
+    {
+      "busta": "economica",
+      "documento": "Offerta economica (PDF generato dal Sistema)",
+      "descrizione": "Si inseriscono a sistema, solo in cifre, i prezzi di ciascuna voce dell'Allegato B del Capitolato (generi dell'Allegato n. 1): prezzi “alla fessura” IVA 10% inclusa, con 2 decimali e multipli di 5 centesimi, mai sopra i prezzi base palesi. Va indicata anche la stima dei costi della manodopera. Prezzi e costi della manodopera sono richiesti a pena di esclusione. Il PDF va scaricato, firmato digitalmente e ricaricato.",
+      "obbligatorio": true,
+      "firma": "Firma digitale secondo le modalità del punto 12.1",
+      "rif": { "sezione": "14. Offerta economica", "pagina": 19 }
+    },
+    {
+      "busta": "economica",
+      "documento": "Giustificazioni anticipate delle voci di prezzo e di costo",
+      "descrizione": "Facoltative: si possono allegare all'offerta economica per la verifica di anomalia; la mancata presentazione non è causa di esclusione.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "20. Verifica di anomalia delle offerte", "pagina": 25 }
+    },
+    {
+      "busta": "altro",
+      "documento": "Contratti continuativi di cooperazione, servizio e/o fornitura (art. 119 c.3 lett. d)",
+      "descrizione": "Solo per l'aggiudicatario, da depositare prima o al momento della firma del contratto; per ogni sub-contratto che non è subappalto vanno comunicati importo, oggetto e nome del sub-contraente prima dell'inizio.",
+      "obbligatorio": false,
+      "firma": "",
+      "rif": { "sezione": "21. Aggiudicazione dell'appalto e stipula del contratto", "pagina": 25 }
+    }
+  ],
+  "garanzie_e_costi": [
+    {
+      "voce": "Contributo ANAC",
+      "importo": "Esente",
+      "note": "Gli operatori economici non devono versarlo perché l'importo è inferiore a 150.000,00 (delibera ANAC n. 598 del 30 dicembre 2024).",
+      "rif": { "sezione": "9. Pagamento del contributo a favore dell'ANAC", "pagina": 13 }
+    },
+    {
+      "voce": "Garanzia provvisoria",
+      "importo": "",
+      "note": "Il disciplinare non ne indica importo né modalità e non la elenca tra i documenti della busta amministrativa, ma la richiama (soccorso istruttorio, proroga di validità dell'offerta, incameramento in caso di verifiche negative). Verificare nella RdO/bando o chiedere chiarimento.",
+      "rif": { "sezione": "11. Soccorso istruttorio", "pagina": 15 }
+    },
+    {
+      "voce": "Garanzia definitiva",
+      "importo": "",
+      "note": "Da presentare alla stipula, calcolata sull'importo contrattuale secondo l'art. 117 del Codice; importo non indicato nel disciplinare.",
+      "rif": { "sezione": "21. Aggiudicazione dell'appalto e stipula del contratto", "pagina": 25 }
+    },
+    {
+      "voce": "Spese contrattuali e oneri fiscali",
+      "importo": "",
+      "note": "Tutte a carico dell'aggiudicatario, comprese le imposte di registro ove dovute. Contratto in forma elettronica mediante scrittura privata.",
+      "rif": { "sezione": "21. Aggiudicazione dell'appalto e stipula del contratto", "pagina": 26 }
+    },
+    {
+      "voce": "Costi della manodopera",
+      "importo": "€ 2966,60 annui pari a € 11.866,40 per quattro anni",
+      "note": "Stimati dalla stazione appaltante, compresi nel valore della concessione e non soggetti a ribasso. CCNL di riferimento: terziario, distribuzione e servizi.",
+      "rif": { "sezione": "3. Oggetto dell'appalto, importo e suddivisione in lotti", "pagina": 8 }
+    },
+    {
+      "voce": "Oneri per la sicurezza da interferenze",
+      "importo": "€ 0,00",
+      "note": "",
+      "rif": { "sezione": "3. Oggetto dell'appalto, importo e suddivisione in lotti", "pagina": 8 }
+    },
+    {
+      "voce": "Sanzione per mancata comunicazione del conto dedicato",
+      "importo": "da 500 a 3.000 euro",
+      "note": "Per comunicazione omessa, tardiva o incompleta; il mancato rispetto degli obblighi di tracciabilità comporta la risoluzione di diritto del contratto.",
+      "rif": { "sezione": "22. Obblighi relativi alla tracciabilità dei flussi finanziari", "pagina": 26 }
+    }
+  ],
+  "valutazione": {
+    "punteggio_tecnico": 60,
+    "punteggio_economico": 40,
+    "soglia_sbarramento": "6 punti (punteggio tecnico minimo di ammissione su 60)",
+    "criteri": [
+      {
+        "codice": "",
+        "criterio": "Aspetti tecnici/operativi – Anno di fabbricazione dei distributori (tutte le macchine): dal 2025 punti 10; 2024 punti 9; 2023 punti 8; 2022 punti 7; 2021 punti 6; 2020 punti 5. Non ammessi distributori fabbricati prima dell'01/01/2020.",
+        "punti": 10,
+        "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+      },
+      {
+        "codice": "",
+        "criterio": "Aspetti tecnici/operativi – Tempo di intervento per rifornimento/riparazioni: entro 4 ore punti 4; entro 8 ore punti 2; entro 12 ore punti 1.",
+        "punti": 4,
+        "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+      },
+      {
+        "codice": "",
+        "criterio": "Misure di gestione ambientale – Prodotti biologici “filiera corta” / “km 0”: una sola tipologia punti 1; entrambe punti 2.",
+        "punti": 2,
+        "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+      },
+      {
+        "codice": "",
+        "criterio": "Misure di gestione ambientale – Impegno alla verifica dei contratti collettivi nazionali.",
+        "punti": 2,
+        "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+      },
+      {
+        "codice": "",
+        "criterio": "Misure di gestione ambientale – Impegno per pari opportunità di genere, generazionali e inclusione lavorativa: 2 punti per categoria, max 6.",
+        "punti": 6,
+        "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+      },
+      {
+        "codice": "",
+        "criterio": "Migliorie chiavetta cashless – Sconto in euro sui pagamenti con chiavetta/cashless rispetto al prezzo in contanti, valido su tutti i prodotti: nessuno 0; € 0,01 punti 4; € 0,02 punti 6; € 0,03 punti 8; € 0,04 punti 10; € 0,05 punti 12; € 0,06 punti 14; € 0,07 punti 16; € 0,08 punti 18; € 0,09 punti 20; € 0,10 punti 22; da € 0,11 a € 0,15 punti 24; da € 0,16 in su punti 25.",
+        "punti": 25,
+        "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+      },
+      {
+        "codice": "",
+        "criterio": "Certificazioni – Certificato di qualità ISO 9001.",
+        "punti": 1,
+        "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+      },
+      {
+        "codice": "",
+        "criterio": "Certificazioni – Certificato ISO 14001.",
+        "punti": 2,
+        "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+      },
+      {
+        "codice": "",
+        "criterio": "Certificazioni – Certificato ISO 22000.",
+        "punti": 3,
+        "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+      },
+      {
+        "codice": "",
+        "criterio": "Certificazioni – Certificazione TQS Vending.",
+        "punti": 4,
+        "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+      },
+      {
+        "codice": "",
+        "criterio": "Attestazioni – Svolgimento, alla data di scadenza del bando, di servizi di distribuzione automatica presso amministrazioni pubbliche e ditte private.",
+        "punti": 1,
+        "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+      }
+    ]
+  },
+  "attenzione": [
+    {
+      "livello": "esclusione",
+      "titolo": "Scadenza offerte: sabato 12/09/2026 ore 18:00",
+      "spiegazione": "Dopo quell'ora il MEPA non accetta l'offerta (irricevibile) e fa fede solo l'orario della piattaforma. Il termine cade di sabato: caricare tutto e firmare digitalmente con giorni di anticipo, l'eventuale lentezza del sistema è a rischio del concorrente.",
+      "rif": { "sezione": "10. Modalità di presentazione dell'offerta e sottoscrizione dei documenti di gara", "pagina": 14 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Requisito insolito: iscrizione camerale con fascia di classificazione “B” (D.M. 274/1997)",
+      "spiegazione": "Oltre all'iscrizione per attività pertinenti, il disciplinare chiede almeno la fascia “B” dell'art. 3 del D.M. 7 luglio 1997 n. 274, che è la classificazione delle imprese di pulizia, non del vending. Un gestore di distributori potrebbe non averla: controllare la propria visura e inviare un quesito entro il termine dei chiarimenti (10 giorni prima della scadenza) per sapere se il requisito si applica davvero. Non è possibile coprirlo con l'avvalimento.",
+      "rif": { "sezione": "4.1 Requisiti di idoneità professionale", "pagina": 10 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Prezzi mai sopra i prezzi base palesi, in multipli di 5 centesimi",
+      "spiegazione": "Sono inammissibili offerte al rialzo sui prezzi base palesi (Allegato n. 1) o oltre gli importi a base d'asta. I prezzi sono “alla fessura” in contanti, IVA 10% inclusa, con 2 decimali e multipli di 5 centesimi (altrimenti vengono arrotondati al multiplo più vicino). Controllare ogni voce dell'Allegato B prima di generare il PDF.",
+      "rif": { "sezione": "14. Offerta economica", "pagina": 19 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Offerta economica: prezzi di ogni voce e costi della manodopera obbligatori",
+      "spiegazione": "A pena di esclusione l'offerta deve indicare il prezzo di ciascuna voce e la stima dei costi della manodopera (che non sono ribassabili). Il PDF generato dal Sistema va scaricato, firmato digitalmente e ricaricato.",
+      "rif": { "sezione": "14. Offerta economica", "pagina": 19 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Punteggio tecnico minimo di 6 punti",
+      "spiegazione": "Sotto i 6 punti tecnici su 60 si è esclusi. Bastano pochi elementi documentati (es. un certificato ISO o uno sconto cashless), ma senza documentazione allegata i punti tabellari non vengono attribuiti.",
+      "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 20 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Distributori fabbricati prima del 01/01/2020 non ammessi",
+      "spiegazione": "Non si possono proporre macchine con anno di fabbricazione anteriore all'01/01/2020 e l'offerta tecnica deve rispettare le caratteristiche minime dei documenti di gara, pena l'esclusione. I 7 distributori devono essere di tipo Floor Standing.",
+      "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Ambiguità: sconto cashless nell'offerta tecnica vs divieto di elementi di prezzo",
+      "spiegazione": "Lo sconto in euro sui pagamenti cashless (fino a 25 punti) è un criterio dell'offerta tecnica, ma l'offerta viene esclusa se si inseriscono elementi concernenti il prezzo nell'offerta tecnica. Chiedere con un quesito dove e come indicare lo sconto senza rischiare l'esclusione.",
+      "rif": { "sezione": "19. Valutazione delle offerte tecniche ed economiche", "pagina": 24 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Relazione tecnica obbligatoria e firmata digitalmente",
+      "spiegazione": "Senza relazione tecnica che risponda ai criteri del punto 15.1 l'offerta è inammissibile. Le carenze dell'offerta tecnica ed economica non si possono sanare con il soccorso istruttorio.",
+      "rif": { "sezione": "13. Offerta tecnica", "pagina": 19 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Condizioni di esecuzione del punto 7 (CCNL): omissione non sanabile",
+      "spiegazione": "L'omessa indicazione di come si garantirà il rispetto delle condizioni del punto 7 (applicazione del CCNL terziario o equivalente, pari opportunità) non si può sanare. Il disciplinare non dice in quale documento indicarle: inserirle esplicitamente nella domanda e, se il CCNL è diverso, allegare la dichiarazione di equivalenza nella busta tecnica.",
+      "rif": { "sezione": "11. Soccorso istruttorio", "pagina": 15 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Patto di integrità",
+      "spiegazione": "La mancata accettazione o il mancato rispetto del Patto di integrità (Allegato n. 5) comporta l'esclusione: caricarlo firmato nella busta amministrativa.",
+      "rif": { "sezione": "3.4 Requisiti di ordine generale e altre cause di esclusione", "pagina": 10 }
+    },
+    {
+      "livello": "esclusione",
+      "titolo": "Offerte parziali, condizionate, alternative o in aumento",
+      "spiegazione": "È esclusa l'offerta parziale, plurima, condizionata, alternativa, non conforme alle specifiche tecniche, anormalmente bassa o in aumento rispetto alla base di gara.",
+      "rif": { "sezione": "19. Valutazione delle offerte tecniche ed economiche", "pagina": 24 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Lo sconto cashless vale 25 punti su 60",
+      "spiegazione": "È il criterio più pesante: con uno sconto di almeno € 0,16 su tutti i prodotti si prendono 25 punti, tra € 0,11 e € 0,15 si prendono 24 punti. Lo sconto si applica a tutti i prodotti dell'Allegato B: valutarne l'effetto sui margini.",
+      "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Punti tecnici solo con documentazione attestante",
+      "spiegazione": "Tutti i punteggi sono tabellari e vengono dati solo se si allega la documentazione che li dimostra (certificati ISO 9001, 14001, 22000, TQS Vending, prova dell'anno di fabbricazione, impegni su CCNL e pari opportunità, prodotti km 0/filiera corta).",
+      "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 20 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Anno di fabbricazione: conta per tutte e 7 le macchine",
+      "spiegazione": "Il punteggio (da 5 punti per il 2020 a 10 punti dal 2025) si calcola sul numero totale delle macchine richieste: non sono ammesse dotazioni parziali, quindi conta l'anno della macchina più vecchia.",
+      "rif": { "sezione": "15.1 Criteri di valutazione dell'offerta tecnica", "pagina": 21 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Punteggio economico a soglie, prodotto per prodotto",
+      "spiegazione": "I 40 punti economici si assegnano per fasce di prezzo: Bevande calde 8 punti (caffè, latte e altre bevande calde max € 0,65, 4 punti a ≤ € 0,45; bevande arricchite max € 0,75, 4 punti a ≤ € 0,55). Bibite 14 punti (acqua PET 0,5 l max € 0,75, 3 punti a ≤ € 0,60; bevande PET 0,33 l max € 1,10, 3 punti a ≤ € 0,95; energetiche PET 0,5 l max € 1,20, 2 punti a ≤ € 1,10; lattine 0,33 l e succhi 200 ml max € 1,00, 3 punti a ≤ € 0,85; energetiche in lattina 250 ml max € 2,50, 3 punti a ≤ € 2,35). Snack 18 punti (salati max € 0,70, 3 punti a ≤ € 0,55; merendine max € 0,90, 3 punti a ≤ € 0,75; dolci max € 1,10, 3 punti a ≤ € 0,95; varie max € 1,20, 3 punti a ≤ € 0,85; tramezzino singolo max € 1,00, 2 punti a ≤ € 0,90; tramezzino doppio max € 2,00, 2 punti a ≤ € 1,90; panini, focacce, piadine, pizze max € 1,40, 2 punti a ≤ € 1,30). La tabella è un'immagine nel PDF (pagine 22-23): verificarla sull'originale.",
+      "rif": { "sezione": "15.2 Metodo di attribuzione del coefficiente per il calcolo del punteggio dell'offerta economica", "pagina": 22 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Garanzia provvisoria non definita",
+      "spiegazione": "Il disciplinare richiama la garanzia provvisoria (soccorso istruttorio, proroga di validità, incameramento) ma non ne indica importo né la elenca tra i documenti da caricare: verificare nella RdO/bando o chiedere chiarimento prima della scadenza.",
+      "rif": { "sezione": "21. Aggiudicazione dell'appalto e stipula del contratto", "pagina": 25 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Subappalto vietato se non dichiarato",
+      "spiegazione": "Se in offerta non si indicano le prestazioni da subappaltare, il subappalto è vietato. Non si può subappaltare l'intero servizio; almeno il 20% delle prestazioni subappaltabili va affidato a PMI, salvo diversa soglia motivata nella domanda o nel DGUE.",
+      "rif": { "sezione": "6. Subappalto", "pagina": 12 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Rischio operativo tutto a carico del concessionario",
+      "spiegazione": "È una concessione: l'incasso dipende dalle vendite effettive e non è garantito il recupero degli investimenti. Il valore di € 25.000,00 l'anno è una stima dell'amministrazione; il contratto non è prorogabile oltre il 30/09/2030.",
+      "rif": { "sezione": "3.2 Revisione piano economico-finanziario", "pagina": 8 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Termine per i quesiti",
+      "spiegazione": "I chiarimenti si chiedono solo sul MEPA almeno 10 giorni prima della scadenza (indicativamente entro il 02/09/2026). Visti i punti ambigui (fascia “B”, sconto cashless, garanzia provvisoria), conviene inviarli subito.",
+      "rif": { "sezione": "2.2 Chiarimenti", "pagina": 7 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Parità di punteggio",
+      "spiegazione": "A parità di totale vince chi ha il miglior punteggio tecnico e, se pari anche quello, chi ha più punti nelle misure di gestione ambientale; poi offerta migliorativa sul prezzo entro 5 giorni e infine sorteggio.",
+      "rif": { "sezione": "19. Valutazione delle offerte tecniche ed economiche", "pagina": 24 }
+    },
+    {
+      "livello": "importante",
+      "titolo": "Avvalimento: contratto completo e nativo digitale",
+      "spiegazione": "Il contratto deve essere nativo digitale, firmato da entrambe le parti e indicare le risorse messe a disposizione: se mancano non è sanabile. Se l'avvalimento serve a migliorare l'offerta, ausiliaria e concorrente non possono partecipare entrambi alla gara.",
+      "rif": { "sezione": "5. Avvalimento", "pagina": 12 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Incongruenze nel testo del disciplinare",
+      "spiegazione": "Il lotto è unico ma il punto 3.1 parla di “entrambi i lotti”; le Regole del sistema MEPA sono indicate come Allegato n. 5 (punti 1.1 e 1.2) ma nell'elenco sono l'Allegato n. 7 (l'Allegato 5 è il Patto di integrità); il punto 13 rimanda sia all'Allegato 3 sia all'“allegato n. 2” (che è la domanda); la tabella tecnica cita il CAM “decreto 06/11/2026” mentre le premesse indicano il D.M. 06 novembre 2023; il punto 15.2 parla di documentazione attestante anche per i punteggi economici. In caso di dubbio chiedere chiarimento.",
+      "rif": { "sezione": "3.1 Durata", "pagina": 8 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Sopralluogo facoltativo ma utile",
+      "spiegazione": "Non è obbligatorio e il disciplinare non fissa un termine. Serve a vedere i punti di installazione (Corpo di Guardia, Palazzine “G” e “C”): va concordato con il Ten. Col. Commissione e poi richiesto via PEC con l'oggetto indicato.",
+      "rif": { "sezione": "8. Sopralluogo", "pagina": 12 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Dati non presenti nel disciplinare",
+      "spiegazione": "Prezzi base palesi (Allegato n. 1), elenco prodotti (Allegato B del Capitolato), specifiche tecniche e condizioni contrattuali sono nel Progetto/Capitolato tecnico e negli allegati, non nel disciplinare: scaricarli dal MEPA. Il disciplinare non parla di canoni, rimborsi utenze o penali.",
+      "rif": { "sezione": "2.1 Documenti di gara", "pagina": 6 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Offerta vincolante per 180 giorni",
+      "spiegazione": "L'offerta resta valida 180 giorni dalla scadenza; se la gara si prolunga verrà chiesto di confermarla, e non rispondere equivale a rinunciare.",
+      "rif": { "sezione": "10.1 Regole per la presentazione dell'offerta", "pagina": 14 }
+    },
+    {
+      "livello": "nota",
+      "titolo": "Contributo ANAC non dovuto",
+      "spiegazione": "Per importi inferiori a 150.000,00 gli operatori economici sono esentati dal contributo ANAC.",
+      "rif": { "sezione": "9. Pagamento del contributo a favore dell'ANAC", "pagina": 13 }
+    }
+  ]
+}
